@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-28T22:39:06.754Z",
+  "generatedAt": "2026-11-29T08:19:25.546Z",
   "date": "2026-11-29",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "city": "서울",
-        "temperature": -2.5,
+        "temperature": 5.1,
         "condition": "맑음",
-        "max": 5.6,
-        "min": -2.5,
+        "max": 6,
+        "min": -2.7,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "city": "서울",
-        "pm10": 10,
+        "pm10": 14.3,
         "pm10Grade": "좋음",
-        "pm25": 9.8,
+        "pm25": 11.6,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "baseDate": "2026-11-27",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "items": [
           {
-            "title": "RTX 5090 소유자가 가정용 공기 분석기를 사용하여 케이블이 녹아내린 것을 발견했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdjR4XzVkb0M2OG9HaXhxVnRpZ1V0eEF1QzBiUnJ3STQ3ZXJTRHdrNFNRSTNUMEl4OXNyNUdvMXlJSEs2MENrNFlpQmlFc0VMeXBhVHRpZ19DR0Y1TjlkMVF1Sl9HZWpRMWdxS0JCdVZaT2VQbEJqcEJ4ZUhUdjM3UHNnLS1yY0VUbVo5bTVueTZZcVBvclh4MmhFeVBlZWhPZnI4b0xUeEozdS1Sb2hpMjY0eWlnZllVWS1CQjlvUXFNUzg?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-11-28T21:29:09.000Z"
+            "title": "[속보] 이 대통령 “핵심 지역 부동산 가격, 놀랄 정도로 하락…매물도 늘고 있어”",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10VTkwMUpBTVM2MjBPMlFEZURDeGtPZUhjdWtiLUZRREhsZzkzU2JySHRaZDZQak1LN2JNRGVSOUJMZjVaX2djLVBPM0VsWFFqVF9DRGhrbEhpdFE?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-11-29T07:38:00.000Z"
           },
           {
-            "title": "아프간 동부 학교 인근 폭발로 10명 사망·110명 부상",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PaEx1czFVN25zVUF6Ry1BNjBuV3YxYlI1emlLZWxYTGNYSF95bllVTnhUR3pRYzJSZFFCRTJsVlpUWElwMzk2SW5fdUpWS3hC0gFTQVVfeXFMTXcxVS1Ibk1vRklncU5KLVRsbXZ4RjJLa1IyUFVkbkt0bEhpN3VYMi1CbHMwZHk5NkJLQ2tUdkhkY2xHNl96ZHBaQXlIemhETFNFV28?oc=5",
-            "source": "VOA 한국어 홈페이지",
-            "publishedAt": "2026-11-28T21:19:05.000Z"
+            "title": "창문 영어로 부르는 표현과 집안 구조별 명칭의 차이",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85Nnl2OG4yUUFQTk4tWHBISkpXWmtRb0NjR1U5Mm11Ti1yN2R5QlZzVXVTM0hRLWtLTnhxVDBwRHRXVU50VExOZHhjMUE3RGNMakFmSDlCSWpTdjZ1ZTJGTUVGTW9PUjRneDJ6M0EtdUxZems?oc=5",
+            "source": "스페셜타임스",
+            "publishedAt": "2026-11-29T07:17:24.000Z"
           },
           {
-            "title": "\"수능 끝났으니 괜찮겠지? 오산\"...AI 부정행위 단속 본격화",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFd0RjbUFmNVZySnRidUhYb29fanlOaTluX1RWaVYwLVNJRnlZVlNyM2RFRkZZWUNQOFctak1nMHczakZJX3RKVkEwWXU4MWoxRVo2Zzhub2Q1ZlkxTFE?oc=5",
-            "source": "YTN",
-            "publishedAt": "2026-11-28T21:16:00.000Z"
+            "title": "밤에 관절통을 줄이는 데 도움이 되는 3가지 수면 자세",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWFJJY19WRTNGdjcwVUhoVGRFcE1MbmRhWVJqemVnSDcwWXBtSWdJZjUzTUdhamtLWTFRQkRFSGVEbzY5SWhjSjAtT3VkdkVCOVoxSzhTZEJSaUxEOVZqbUJGSFVuUGs3aV81VjE3amQtM1N1b083dHMwcUdlZjhwR2RpeldmWDczaExYNGVEcw?oc=5",
+            "source": "Laodong.vn",
+            "publishedAt": "2026-11-29T07:15:45.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-11-28T22:39:06.754Z",
+      "updatedAt": "2026-11-29T08:19:25.546Z",
       "data": {
         "items": [
           {
-            "title": "Argentina's bid to stop Falklands oil drilling rejected",
-            "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+            "title": "Polls open in Spanish general election",
+            "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-28T18:01:05.000Z"
+            "publishedAt": "2026-11-29T08:04:28.000Z"
           },
           {
-            "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-            "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+            "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-28T16:53:20.000Z"
+            "publishedAt": "2026-11-29T07:19:21.000Z"
           },
           {
-            "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-            "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+            "title": "Google halts 'illegal construction' of Belgian AI data centre",
+            "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-28T16:18:58.000Z"
+            "publishedAt": "2026-11-29T02:28:05.000Z"
           }
         ]
       }
