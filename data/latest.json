@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-29T22:42:54.223Z",
+  "generatedAt": "2026-11-30T08:48:41.938Z",
   "date": "2026-11-30",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "city": "서울",
-        "temperature": 4.4,
-        "condition": "구름 조금",
-        "max": 14.4,
+        "temperature": 12.7,
+        "condition": "대체로 맑음",
+        "max": 14.2,
         "min": 3.4,
-        "precipitationChance": 0
+        "precipitationChance": 8
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "city": "서울",
-        "pm10": 13.9,
-        "pm10Grade": "좋음",
-        "pm25": 12.1,
-        "pm25Grade": "좋음"
+        "pm10": 37.1,
+        "pm10Grade": "보통",
+        "pm25": 29.2,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "baseDate": "2026-11-27",
         "rates": {
@@ -52,21 +52,20 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7182.78,
-            "previousClose": 7201.09,
-            "change": -18.31,
-            "changePct": -0.25,
-            "date": "2026-11-25",
-            "asOf": null,
+            "price": 7297.49,
+            "previousClose": 7182.78,
+            "change": 114.71,
+            "changePct": 1.6,
+            "date": "2026-11-27",
+            "asOf": "2026-11-27T18:38:39.000Z",
             "closed": true,
-            "via": "FRED",
-            "fallbackReason": "HTTP 429: https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d"
+            "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
@@ -76,42 +75,39 @@
             "change": 679.49,
             "changePct": 2.61,
             "date": "2026-11-27",
-            "asOf": null,
+            "asOf": "2026-11-27T19:15:59.000Z",
             "closed": true,
-            "via": "FRED",
-            "fallbackReason": "HTTP 429: https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=5d&interval=1d"
+            "via": "Yahoo Finance"
           }
         ]
       }
     },
     "indicesKR": {
-      "ok": false,
-      "error": "KOSPI: HTTP 429: https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=5d&interval=1d; KOSDAQ: HTTP 429: https://query1.finance.yahoo.com/v8/finance/chart/%5EKQ11?range=5d&interval=1d",
-      "failedAt": "2026-11-29T22:42:54.223Z",
-      "updatedAt": "2026-11-29T08:19:25.546Z",
+      "ok": true,
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 4915.68,
-            "previousClose": 4711.21,
-            "change": 204.47,
-            "changePct": 4.34,
-            "date": "2026-11-27",
-            "asOf": "2026-11-27T11:05:40.000Z",
+            "price": 5221.17,
+            "previousClose": 4915.68,
+            "change": 305.49,
+            "changePct": 6.21,
+            "date": "2026-11-30",
+            "asOf": "2026-11-30T06:32:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 708.99,
-            "previousClose": 655.71,
-            "change": 53.28,
-            "changePct": 8.13,
-            "date": "2026-11-27",
-            "asOf": "2026-11-27T11:05:40.000Z",
+            "price": 736.55,
+            "previousClose": 708.99,
+            "change": 27.56,
+            "changePct": 3.89,
+            "date": "2026-11-30",
+            "asOf": "2026-11-30T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -120,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "items": [
           {
-            "title": "[인도軍 탐방] 포병학교서 K-방산 위용…실사격에 외신 관심 집중",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WdnBVdUE1UUxsUkJicXBhc3JaeHpVTzVFNUo4SHcwclFkWE5IZm9SdUhfOEN3ZUN6R2d0ZGFoV0Y5T0xLd0JGdmRRaUFpLVl6OHk0U3M3c0wtbzDSAWBBVV95cUxPT0NaZ0d1cW92TjBzVnB3anVFSWNaT2tzVnBsTHdoeEU4RmQ5SEpfdzZ4UjJDYWJJWF8zOUE5R3Q0U3BMcmNCeDZlR0htaWFjWm14VWRNT0d1UGJZam1HX2U?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-11-29T22:21:04.000Z"
-          },
-          {
-            "title": "아침 쌀쌀, 낮 최고 20도 ‘포근’… “큰 일교차 유의”",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RbV9NLUVIdUZ0dDFITW1OT016NXhjMlZ3andQbENMaGdPbjNlWHRfNWk5MFdKaVdSYTBiWGoyS3EwTzFSNEIwRUMxZjdJYmxlX3BfbjBkWW8xY0tqVmpoLThnNGNBS1hUUXVKeHN0ME1ZUQ?oc=5",
+            "title": "박지원 “정성호 ‘조희대 탄핵’ 우려, 이 대통령 심정 실린 듯”",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNE5ITlg3T0NSQnJ4YnhDLUFqWGN5Ym56UUpRQWd3eWU4eWpGeHdaSFRudnpkTzV1WEFCMXV1eUZTRGdRRlRwaUNMeTA1amZ1UDVuZnpOZE9DN09RcXF5T3d3ZFFGNGR4dS11Qk1rVWc3ZEt6?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-11-29T22:12:00.000Z"
+            "publishedAt": "2026-11-30T08:13:00.000Z"
           },
           {
-            "title": "“MRI 속 작은 혈관 손상이 기억력 저하의 원인”",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxS2w5Uno1eU1jbkx4Qk05dDFuNHg5STBaMUZ3aHFpaXNKWDZESXlDdHZ5clRiQ1I3OXJScm45VGFaZkhyX2p2MGF4VjdDU1d0M1oxOVFvbzBMLU5tZU1wU1pXTkx1WDFpblBJZw?oc=5",
-            "source": "메드월드뉴스",
-            "publishedAt": "2026-11-29T21:53:58.000Z"
+            "title": "송승환·유준상, ’제자 성폭행 혐의’ 남경주 선처 탄원서 제출",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNTNncHQtUE1wTVlSYXFlbkpXYTMyandGTGU0T1R0VGxNdDZweGt1QlNOR2Z2ZkIzX3l5Y3FIZFJfYkkyQl9WZWtxcFpqZjB5b0hXbXBENXRoY3BzUGRUMnJ2UXkwdnM?oc=5",
+            "source": "연합뉴스TV",
+            "publishedAt": "2026-11-30T07:55:00.000Z"
+          },
+          {
+            "title": "[속보] 법관대표회의, 사법권 독립 관련 안건 상정…논의 시작",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGRid29OeE40bnJ1a05pWnRVQld5X2s2MGllSmhFbzlXdm03QTdSRXhET2wyVzZaMFhyTEozR2tWM3RKZmhfQ1BGUWVUanhjSER0NXRoWWlTcFVVS08zT243N2c0bzR1Y29VNFEydlN4c04wcU5lRF9waUd4cjN5dG4zdzNENmc?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-11-30T07:32:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-11-29T22:42:54.223Z",
+      "updatedAt": "2026-11-30T08:48:41.938Z",
       "data": {
         "items": [
           {
-            "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-            "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+            "title": "Brazil legend Neymar passes 500 career goals",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-29T21:25:49.000Z"
+            "publishedAt": "2026-11-30T08:07:46.000Z"
           },
           {
-            "title": "Harry Styles fan injured after falling from balcony at concert",
-            "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+            "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-29T21:00:57.000Z"
+            "publishedAt": "2026-11-30T07:52:13.000Z"
           },
           {
-            "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-            "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+            "title": "Kim Jong Un to visit China, says state media",
+            "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-29T17:36:28.000Z"
+            "publishedAt": "2026-11-30T06:37:43.000Z"
           }
         ]
       }
