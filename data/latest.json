@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-11-30T08:48:41.938Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T23:04:19.191Z",
+  "date": "2026-12-01",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "city": "서울",
-        "temperature": 12.7,
+        "temperature": 6.2,
         "condition": "대체로 맑음",
-        "max": 14.2,
-        "min": 3.4,
-        "precipitationChance": 8
+        "max": 12.1,
+        "min": 2.8,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "city": "서울",
-        "pm10": 37.1,
+        "pm10": 57.3,
         "pm10Grade": "보통",
-        "pm25": 29.2,
-        "pm25Grade": "보통"
+        "pm25": 49,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
-        "baseDate": "2026-11-27",
+        "baseDate": "2026-11-30",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1334.9
+            "krw": 1330.89
           },
           "JPY": {
             "unit": 100,
-            "krw": 836.72
+            "krw": 833.68
           },
           "EUR": {
             "unit": 1,
-            "krw": 1462.65
+            "krw": 1449.87
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.6
+            "krw": 200.06
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7297.49,
-            "previousClose": 7182.78,
-            "change": 114.71,
-            "changePct": 1.6,
-            "date": "2026-11-27",
-            "asOf": "2026-11-27T18:38:39.000Z",
+            "price": 7344.73,
+            "previousClose": 7297.49,
+            "change": 47.24,
+            "changePct": 0.65,
+            "date": "2026-11-30",
+            "asOf": "2026-11-30T21:41:30.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26726.39,
-            "previousClose": 26046.9,
-            "change": 679.49,
-            "changePct": 2.61,
-            "date": "2026-11-27",
-            "asOf": "2026-11-27T19:15:59.000Z",
+            "price": 27065.43,
+            "previousClose": 26726.39,
+            "change": 339.04,
+            "changePct": 1.27,
+            "date": "2026-11-30",
+            "asOf": "2026-11-30T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5221.17,
-            "previousClose": 4915.68,
-            "change": 305.49,
-            "changePct": 6.21,
-            "date": "2026-11-30",
-            "asOf": "2026-11-30T06:32:40.000Z",
+            "price": 4915.68,
+            "previousClose": 4711.21,
+            "change": 204.47,
+            "changePct": 4.34,
+            "date": "2026-11-27",
+            "asOf": "2026-11-30T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 736.55,
-            "previousClose": 708.99,
-            "change": 27.56,
-            "changePct": 3.89,
-            "date": "2026-11-30",
-            "asOf": "2026-11-30T06:32:50.000Z",
+            "price": 708.99,
+            "previousClose": 655.71,
+            "change": 53.28,
+            "changePct": 8.13,
+            "date": "2026-11-27",
+            "asOf": "2026-11-30T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "items": [
           {
-            "title": "박지원 “정성호 ‘조희대 탄핵’ 우려, 이 대통령 심정 실린 듯”",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YNE5ITlg3T0NSQnJ4YnhDLUFqWGN5Ym56UUpRQWd3eWU4eWpGeHdaSFRudnpkTzV1WEFCMXV1eUZTRGdRRlRwaUNMeTA1amZ1UDVuZnpOZE9DN09RcXF5T3d3ZFFGNGR4dS11Qk1rVWc3ZEt6?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-11-30T08:13:00.000Z"
+            "title": "강원 강릉 산불 강풍에 확산…주민 대피령",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zN2NDcVVCQ1ZBVnBjUml3U2ozLVdVU1d1R2Yyb1QzbzFqbjJrR0hHWk1HQzVkUWc5ZWZxQ1ZfcHhNcU45RGlJMUxvLU1WSFYwOXdpSW5UYVk0anM?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-11-30T22:43:00.000Z"
           },
           {
-            "title": "송승환·유준상, ’제자 성폭행 혐의’ 남경주 선처 탄원서 제출",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNTNncHQtUE1wTVlSYXFlbkpXYTMyandGTGU0T1R0VGxNdDZweGt1QlNOR2Z2ZkIzX3l5Y3FIZFJfYkkyQl9WZWtxcFpqZjB5b0hXbXBENXRoY3BzUGRUMnJ2UXkwdnM?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-11-30T07:55:00.000Z"
+            "title": "[잇슈 컬처] 배우 김민, 산불 초기 진화 도와 ‘표창’",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMmdkai1RSHBjWWF1czJMc1hTUUFmU0s0dFFHSTVhN3R6ZVI3aFo0dnppNmpOb19IWEg4ZUc3cnBFR083VFZuM01LY3hwZHRhSTQ5V3RDM1BMTDVDU0dYZkFJTFRqdw?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-11-30T21:53:00.000Z"
           },
           {
-            "title": "[속보] 법관대표회의, 사법권 독립 관련 안건 상정…논의 시작",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGRid29OeE40bnJ1a05pWnRVQld5X2s2MGllSmhFbzlXdm03QTdSRXhET2wyVzZaMFhyTEozR2tWM3RKZmhfQ1BGUWVUanhjSER0NXRoWWlTcFVVS08zT243N2c0bzR1Y29VNFEydlN4c04wcU5lRF9waUd4cjN5dG4zdzNENmc?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-11-30T07:32:00.000Z"
+            "title": "나스닥 1.45%↑‥앤트로픽, 상장 이후 최고가",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WcVpSNVZWZU0zZ2xsX2d1LWh1VHJSbGNHWFpSeGN3X3otelJ2SW1aVFhIc19VNEtOQ1ptWm1uZlVhZW9TLXJXT05CeWF0MDAyb1hleGlWZXg1Y1BfQjZobTYyWVprZnJhTnZNcVYydF84YmVv0gF0QVVfeXFMT01vT1BYVlktM21UNkNWbDY2QzRGOTFsVGZlMGdhQnA2RWV5VVJXaDZwM0R6STZ2RlIyMnVYUS1FTG03U0dIMXpkNnFwX0JCX3JDbmVwaTRYUTV5UjZsQUZUOVRVVzBLaUxlTnd0aVlPRGMwNGw?oc=5",
+            "source": "MBC 뉴스",
+            "publishedAt": "2026-11-30T21:45:55.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-11-30T08:48:41.938Z",
+      "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "items": [
-          {
-            "title": "Brazil legend Neymar passes 500 career goals",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-11-30T08:07:46.000Z"
-          },
-          {
-            "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-11-30T07:52:13.000Z"
-          },
           {
             "title": "Kim Jong Un to visit China, says state media",
             "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-30T06:37:43.000Z"
+            "publishedAt": "2026-11-30T22:11:04.000Z"
+          },
+          {
+            "title": "Estonia's border shutdown with Russia poses dilemma for families",
+            "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-11-30T22:03:24.000Z"
+          },
+          {
+            "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+            "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-11-30T20:25:07.000Z"
           }
         ]
       }
