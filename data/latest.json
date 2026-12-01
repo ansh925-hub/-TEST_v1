@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-11-30T23:04:19.191Z",
+  "generatedAt": "2026-12-01T09:42:07.503Z",
   "date": "2026-12-01",
   "sources": {
     "weather": {
-      "ok": true,
+      "ok": false,
+      "error": "fetch failed",
+      "failedAt": "2026-12-01T09:42:07.503Z",
       "updatedAt": "2026-11-30T23:04:19.191Z",
       "data": {
         "city": "서울",
@@ -16,18 +18,18 @@
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "city": "서울",
-        "pm10": 57.3,
-        "pm10Grade": "보통",
-        "pm25": 49,
-        "pm25Grade": "나쁨"
+        "pm10": 24.7,
+        "pm10Grade": "좋음",
+        "pm25": 23.5,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "baseDate": "2026-11-30",
         "rates": {
@@ -52,7 +54,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "items": [
           {
@@ -84,30 +86,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 4915.68,
-            "previousClose": 4711.21,
-            "change": 204.47,
-            "changePct": 4.34,
-            "date": "2026-11-27",
-            "asOf": "2026-11-30T11:05:40.000Z",
+            "price": 5284.58,
+            "previousClose": 5221.17,
+            "change": 63.41,
+            "changePct": 1.21,
+            "date": "2026-12-01",
+            "asOf": "2026-12-01T06:30:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 708.99,
-            "previousClose": 655.71,
-            "change": 53.28,
-            "changePct": 8.13,
-            "date": "2026-11-27",
-            "asOf": "2026-11-30T11:05:40.000Z",
+            "price": 731.72,
+            "previousClose": 736.55,
+            "change": -4.83,
+            "changePct": -0.66,
+            "date": "2026-12-01",
+            "asOf": "2026-12-01T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +118,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "items": [
           {
-            "title": "강원 강릉 산불 강풍에 확산…주민 대피령",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zN2NDcVVCQ1ZBVnBjUml3U2ozLVdVU1d1R2Yyb1QzbzFqbjJrR0hHWk1HQzVkUWc5ZWZxQ1ZfcHhNcU45RGlJMUxvLU1WSFYwOXdpSW5UYVk0anM?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-11-30T22:43:00.000Z"
+            "title": "김정은 베이징 도착... 김일성 이후 첫 국빈방문",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHN4QjFZY01qZG0yYUNBZldOWElpNVdNcHVZOTdwbkhLYW02N1dVTjlZNHdYclVCLUEtWXNEQ1RMa01PWFBCd2UxUkxCLXRQY3o3TnoyRDMtWFlEWG5zbzRKSlZJSkEzMk9vVTBmMkpyZjMwQURfTDh4YWtJcTBObFBPMlV2WWs?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-12-01T09:33:45.000Z"
           },
           {
-            "title": "[잇슈 컬처] 배우 김민, 산불 초기 진화 도와 ‘표창’",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMmdkai1RSHBjWWF1czJMc1hTUUFmU0s0dFFHSTVhN3R6ZVI3aFo0dnppNmpOb19IWEg4ZUc3cnBFR083VFZuM01LY3hwZHRhSTQ5V3RDM1BMTDVDU0dYZkFJTFRqdw?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-11-30T21:53:00.000Z"
+            "title": "'돌풍' 변상일, 시바노에 불계패…농심신라면배 5연승 마감(종합)",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3B2MkJvU0IzMXNlWU5WcVNxYWZQU1l4cG4xY3lWdENxdHdZUDk1ZFZLakw2X2NvR0VkT2ZRdEdBVHFnZGkxWWFsQ0dxd1FpcW80ZWFOcUJaMknSAWBBVV95cUxNRkF6bkF0RGpZZ3RCRWw5aWhXOW51LWVNeVJoSF9LdS13QmI4OUt3cjhqQ3UzSWUzX3J2OUdzRkEwQkZYYldTc3UyTlhCaV9tYW5IMjgwUERvNkxmSl8yVlc?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-01T09:19:11.000Z"
           },
           {
-            "title": "나스닥 1.45%↑‥앤트로픽, 상장 이후 최고가",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WcVpSNVZWZU0zZ2xsX2d1LWh1VHJSbGNHWFpSeGN3X3otelJ2SW1aVFhIc19VNEtOQ1ptWm1uZlVhZW9TLXJXT05CeWF0MDAyb1hleGlWZXg1Y1BfQjZobTYyWVprZnJhTnZNcVYydF84YmVv0gF0QVVfeXFMT01vT1BYVlktM21UNkNWbDY2QzRGOTFsVGZlMGdhQnA2RWV5VVJXaDZwM0R6STZ2RlIyMnVYUS1FTG03U0dIMXpkNnFwX0JCX3JDbmVwaTRYUTV5UjZsQUZUOVRVVzBLaUxlTnd0aVlPRGMwNGw?oc=5",
-            "source": "MBC 뉴스",
-            "publishedAt": "2026-11-30T21:45:55.000Z"
+            "title": "이 대통령 \"5극3특 중심 지방 주도 성장…초광역권 단위 국토 재설계\"",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXdQdjl0b3p3YktZZU5QVjZZY25oYjNOb0ktVm1WRGV4OHhZY1Z2a00zYk1lX0VqTng0dW92RmJxWHBOWGZKdzg1WDNnZ1ZaY3dreWZPamg3Y2hiZC1WWWFwOEFSdGQtSHpEXzRRaEthbG42aU5HNExIMXYzdWM1TDdCU2JlWUE4VjlqMw?oc=5",
+            "source": "대한민국 정책브리핑",
+            "publishedAt": "2026-12-01T09:15:37.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "items": [
           {
-            "title": "Kim Jong Un to visit China, says state media",
-            "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+            "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-30T22:11:04.000Z"
+            "publishedAt": "2026-12-01T09:19:50.000Z"
           },
           {
-            "title": "Estonia's border shutdown with Russia poses dilemma for families",
-            "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+            "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-30T22:03:24.000Z"
+            "publishedAt": "2026-12-01T07:59:30.000Z"
           },
           {
-            "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-            "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+            "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+            "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-11-30T20:25:07.000Z"
+            "publishedAt": "2026-12-01T07:33:52.000Z"
           }
         ]
       }
