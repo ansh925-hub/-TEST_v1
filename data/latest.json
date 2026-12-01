@@ -1,83 +1,81 @@
 {
-  "generatedAt": "2026-12-01T09:42:07.503Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T23:40:02.246Z",
+  "date": "2026-12-02",
   "sources": {
     "weather": {
-      "ok": false,
-      "error": "fetch failed",
-      "failedAt": "2026-12-01T09:42:07.503Z",
-      "updatedAt": "2026-11-30T23:04:19.191Z",
+      "ok": true,
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
         "city": "서울",
-        "temperature": 6.2,
-        "condition": "대체로 맑음",
-        "max": 12.1,
-        "min": 2.8,
-        "precipitationChance": 0
+        "temperature": 2.7,
+        "condition": "구름 조금",
+        "max": 10.4,
+        "min": 1.5,
+        "precipitationChance": 41
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
         "city": "서울",
-        "pm10": 24.7,
-        "pm10Grade": "좋음",
-        "pm25": 23.5,
-        "pm25Grade": "보통"
+        "pm10": 43.8,
+        "pm10Grade": "보통",
+        "pm25": 43.4,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
-        "baseDate": "2026-11-30",
+        "baseDate": "2026-12-01",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1330.89
+            "krw": 1327.45
           },
           "JPY": {
             "unit": 100,
-            "krw": 833.68
+            "krw": 830.33
           },
           "EUR": {
             "unit": 1,
-            "krw": 1449.87
+            "krw": 1447.85
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.06
+            "krw": 199.18
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7344.73,
-            "previousClose": 7297.49,
-            "change": 47.24,
-            "changePct": 0.65,
-            "date": "2026-11-30",
-            "asOf": "2026-11-30T21:41:30.000Z",
+            "price": 7404.2,
+            "previousClose": 7344.73,
+            "change": 59.47,
+            "changePct": 0.81,
+            "date": "2026-12-01",
+            "asOf": "2026-12-01T21:50:35.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27065.43,
-            "previousClose": 26726.39,
-            "change": 339.04,
-            "changePct": 1.27,
-            "date": "2026-11-30",
-            "asOf": "2026-11-30T22:15:59.000Z",
+            "price": 27523.77,
+            "previousClose": 27065.43,
+            "change": 458.34,
+            "changePct": 1.69,
+            "date": "2026-12-01",
+            "asOf": "2026-12-01T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -86,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5284.58,
-            "previousClose": 5221.17,
-            "change": 63.41,
-            "changePct": 1.21,
-            "date": "2026-12-01",
-            "asOf": "2026-12-01T06:30:40.000Z",
+            "price": 5221.17,
+            "previousClose": 4915.68,
+            "change": 305.49,
+            "changePct": 6.21,
+            "date": "2026-11-30",
+            "asOf": "2026-12-01T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 731.72,
-            "previousClose": 736.55,
-            "change": -4.83,
-            "changePct": -0.66,
-            "date": "2026-12-01",
-            "asOf": "2026-12-01T06:32:50.000Z",
+            "price": 736.55,
+            "previousClose": 708.99,
+            "change": 27.56,
+            "changePct": 3.89,
+            "date": "2026-11-30",
+            "asOf": "2026-12-01T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -117,7 +115,9 @@
       }
     },
     "newsDomestic": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP 503: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
+      "failedAt": "2026-12-01T23:40:02.246Z",
       "updatedAt": "2026-12-01T09:42:07.503Z",
       "data": {
         "items": [
@@ -144,26 +144,26 @@
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "updatedAt": "2026-12-01T23:40:02.246Z",
       "data": {
         "items": [
           {
-            "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
-            "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+            "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+            "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-01T09:19:50.000Z"
+            "publishedAt": "2026-12-01T22:32:29.000Z"
           },
           {
-            "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-            "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-01T07:59:30.000Z"
+            "publishedAt": "2026-12-01T21:10:26.000Z"
           },
           {
-            "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-            "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+            "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+            "link": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-01T07:33:52.000Z"
+            "publishedAt": "2026-12-01T19:24:34.000Z"
           }
         ]
       }
