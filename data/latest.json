@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-02T09:37:10.976Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T23:51:12.487Z",
+  "date": "2026-12-03",
   "sources": {
     "weather": {
-      "ok": true,
+      "ok": false,
+      "error": "fetch failed",
+      "failedAt": "2026-12-02T23:51:12.487Z",
       "updatedAt": "2026-12-02T09:37:10.976Z",
       "data": {
         "city": "서울",
@@ -16,66 +18,66 @@
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
         "city": "서울",
-        "pm10": 66.8,
+        "pm10": 31.8,
         "pm10Grade": "보통",
-        "pm25": 58,
-        "pm25Grade": "나쁨"
+        "pm25": 29.3,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
-        "baseDate": "2026-12-01",
+        "baseDate": "2026-12-02",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1327.45
+            "krw": 1327.39
           },
           "JPY": {
             "unit": 100,
-            "krw": 830.33
+            "krw": 822.63
           },
           "EUR": {
             "unit": 1,
-            "krw": 1447.85
+            "krw": 1441.01
           },
           "CNY": {
             "unit": 1,
-            "krw": 199.18
+            "krw": 199.29
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7404.2,
-            "previousClose": 7344.73,
-            "change": 59.47,
-            "changePct": 0.81,
-            "date": "2026-12-01",
-            "asOf": "2026-12-01T21:50:35.000Z",
+            "price": 7401.26,
+            "previousClose": 7404.2,
+            "change": -2.94,
+            "changePct": -0.04,
+            "date": "2026-12-02",
+            "asOf": "2026-12-02T21:29:45.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27523.77,
-            "previousClose": 27065.43,
-            "change": 458.34,
-            "changePct": 1.69,
-            "date": "2026-12-01",
-            "asOf": "2026-12-01T22:15:59.000Z",
+            "price": 27367.55,
+            "previousClose": 27523.77,
+            "change": -156.22,
+            "changePct": -0.57,
+            "date": "2026-12-02",
+            "asOf": "2026-12-02T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +86,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5348.86,
-            "previousClose": 5284.58,
-            "change": 64.28,
-            "changePct": 1.22,
-            "date": "2026-12-02",
-            "asOf": "2026-12-02T06:32:50.000Z",
+            "price": 5284.58,
+            "previousClose": 5221.17,
+            "change": 63.41,
+            "changePct": 1.21,
+            "date": "2026-12-01",
+            "asOf": "2026-12-02T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 732.2,
-            "previousClose": 731.72,
-            "change": 0.48,
-            "changePct": 0.07,
-            "date": "2026-12-02",
-            "asOf": "2026-12-02T06:33:00.000Z",
+            "price": 731.72,
+            "previousClose": 736.55,
+            "change": -4.83,
+            "changePct": -0.66,
+            "date": "2026-12-01",
+            "asOf": "2026-12-02T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -115,55 +117,53 @@
       }
     },
     "newsDomestic": {
-      "ok": false,
-      "error": "HTTP 429: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
-      "failedAt": "2026-12-02T09:37:10.976Z",
-      "updatedAt": "2026-12-01T09:42:07.503Z",
+      "ok": true,
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
         "items": [
           {
-            "title": "김정은 베이징 도착... 김일성 이후 첫 국빈방문",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHN4QjFZY01qZG0yYUNBZldOWElpNVdNcHVZOTdwbkhLYW02N1dVTjlZNHdYclVCLUEtWXNEQ1RMa01PWFBCd2UxUkxCLXRQY3o3TnoyRDMtWFlEWG5zbzRKSlZJSkEzMk9vVTBmMkpyZjMwQURfTDh4YWtJcTBObFBPMlV2WWs?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-12-01T09:33:45.000Z"
+            "title": "[내란재판 특집 판결비평⑤] 위헌적인 명령이라도 일단 따르고 몰랐다고 하면 된다?",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05b0h6cFVPNTYtQWkzZ0UyN25vWERmendUSUZlblFjN1dLdnU5aDh6WHh6Z3d5dXRnWktJZEtZSmlFUzNtY0M1cGs4ZURtOEE4TXF5c013?oc=5",
+            "source": "참여연대",
+            "publishedAt": "2026-12-02T23:30:57.000Z"
           },
           {
-            "title": "'돌풍' 변상일, 시바노에 불계패…농심신라면배 5연승 마감(종합)",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ma3B2MkJvU0IzMXNlWU5WcVNxYWZQU1l4cG4xY3lWdENxdHdZUDk1ZFZLakw2X2NvR0VkT2ZRdEdBVHFnZGkxWWFsQ0dxd1FpcW80ZWFOcUJaMknSAWBBVV95cUxNRkF6bkF0RGpZZ3RCRWw5aWhXOW51LWVNeVJoSF9LdS13QmI4OUt3cjhqQ3UzSWUzX3J2OUdzRkEwQkZYYldTc3UyTlhCaV9tYW5IMjgwUERvNkxmSl8yVlc?oc=5",
+            "title": "초가공식품 많이 먹는 성인, 허벅지 근육 작고 무릎 근력 낮아",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sU0VaU09ReUhJMk9qcXJzMWFYWG02dkhxazJyZlNhbUR6TlU2MVVaTGwyOVV6Q21oNjVtNXRpOHcxTExxNExxWFlvb0ZuWk14OU51ZXZqM0VTRGJpbDNDZGZSTERmZkVmU1RPeA?oc=5",
+            "source": "메디컬투데이",
+            "publishedAt": "2026-12-02T23:27:09.000Z"
+          },
+          {
+            "title": "축구협회 선거제도 개혁 들여다 볼 FIFA·AFC 실사단 오늘 입국",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNFUzUURHbGxQbG5CVVFRZEhmY2c2czNBeEhDY19JVjBzQjBXa0JsZHFRY0h4ci01bWVxM1BCNXozVEdCOHIwd2FDQUF1LU5BVFQyOEFxU3FCRmvSAWBBVV95cUxQZG53MFlEbHJER01HU09sYW1QQWQ2OFRQTjY2TXlWVGYwU05JaUxRVmd5cEdNU01kZ1F5VDgzN01WbG95eHhNbGNLWVM4REplVXZ3QzF5bHN6VHEyckdXX28?oc=5",
             "source": "연합뉴스",
-            "publishedAt": "2026-12-01T09:19:11.000Z"
-          },
-          {
-            "title": "이 대통령 \"5극3특 중심 지방 주도 성장…초광역권 단위 국토 재설계\"",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXdQdjl0b3p3YktZZU5QVjZZY25oYjNOb0ktVm1WRGV4OHhZY1Z2a00zYk1lX0VqTng0dW92RmJxWHBOWGZKdzg1WDNnZ1ZaY3dreWZPamg3Y2hiZC1WWWFwOEFSdGQtSHpEXzRRaEthbG42aU5HNExIMXYzdWM1TDdCU2JlWUE4VjlqMw?oc=5",
-            "source": "대한민국 정책브리핑",
-            "publishedAt": "2026-12-01T09:15:37.000Z"
+            "publishedAt": "2026-12-02T23:16:22.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "updatedAt": "2026-12-02T23:51:12.487Z",
       "data": {
         "items": [
           {
-            "title": "Ugandan music legend Jose Chameleone dies aged 47",
-            "link": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T09:25:26.000Z"
+            "publishedAt": "2026-12-02T23:41:16.000Z"
           },
           {
-            "title": "Chinese cuisine gains Unesco cultural heritage status",
-            "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+            "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+            "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T08:23:26.000Z"
+            "publishedAt": "2026-12-02T23:01:50.000Z"
           },
           {
-            "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
-            "link": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+            "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+            "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T07:19:41.000Z"
+            "publishedAt": "2026-12-02T22:23:32.000Z"
           }
         ]
       }
