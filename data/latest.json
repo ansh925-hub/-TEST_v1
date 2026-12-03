@@ -1,35 +1,33 @@
 {
-  "generatedAt": "2026-12-02T23:51:12.487Z",
+  "generatedAt": "2026-12-03T09:46:45.978Z",
   "date": "2026-12-03",
   "sources": {
     "weather": {
-      "ok": false,
-      "error": "fetch failed",
-      "failedAt": "2026-12-02T23:51:12.487Z",
-      "updatedAt": "2026-12-02T09:37:10.976Z",
+      "ok": true,
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "city": "서울",
-        "temperature": 8.7,
-        "condition": "대체로 맑음",
-        "max": 10.4,
-        "min": 1.5,
-        "precipitationChance": 55
+        "temperature": 6.7,
+        "condition": "맑음",
+        "max": 10.8,
+        "min": 2.6,
+        "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "city": "서울",
-        "pm10": 31.8,
+        "pm10": 34.3,
         "pm10Grade": "보통",
-        "pm25": 29.3,
+        "pm25": 30.2,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "baseDate": "2026-12-02",
         "rates": {
@@ -54,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "items": [
           {
@@ -72,9 +70,9 @@
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27367.55,
+            "price": 27367.56,
             "previousClose": 27523.77,
-            "change": -156.22,
+            "change": -156.21,
             "changePct": -0.57,
             "date": "2026-12-02",
             "asOf": "2026-12-02T22:15:59.000Z",
@@ -86,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5284.58,
-            "previousClose": 5221.17,
-            "change": 63.41,
-            "changePct": 1.21,
-            "date": "2026-12-01",
-            "asOf": "2026-12-02T11:05:40.000Z",
+            "price": 5518.27,
+            "previousClose": 5348.86,
+            "change": 169.41,
+            "changePct": 3.17,
+            "date": "2026-12-03",
+            "asOf": "2026-12-03T06:30:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 731.72,
-            "previousClose": 736.55,
-            "change": -4.83,
-            "changePct": -0.66,
-            "date": "2026-12-01",
-            "asOf": "2026-12-02T11:05:40.000Z",
+            "price": 756.13,
+            "previousClose": 732.2,
+            "change": 23.93,
+            "changePct": 3.27,
+            "date": "2026-12-03",
+            "asOf": "2026-12-03T06:32:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -118,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "items": [
           {
-            "title": "[내란재판 특집 판결비평⑤] 위헌적인 명령이라도 일단 따르고 몰랐다고 하면 된다?",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05b0h6cFVPNTYtQWkzZ0UyN25vWERmendUSUZlblFjN1dLdnU5aDh6WHh6Z3d5dXRnWktJZEtZSmlFUzNtY0M1cGs4ZURtOEE4TXF5c013?oc=5",
-            "source": "참여연대",
-            "publishedAt": "2026-12-02T23:30:57.000Z"
+            "title": "서울 아파트값 1년9개월만에 상승세 멈춰…본격 하락장은 미지수",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWmZhS3lhRlFjLWkwWGhVN3FVMDlJRzdBYXFTeDN2c2FNU2hsZHN3alJWWnAtQVZLMWR0Q2RiZmdJb0lEY1lkZFpIQmZjbFNNVk9GemI5djZKN0dxZHljdlRrenVOTjlf?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-03T09:03:00.000Z"
           },
           {
-            "title": "초가공식품 많이 먹는 성인, 허벅지 근육 작고 무릎 근력 낮아",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sU0VaU09ReUhJMk9qcXJzMWFYWG02dkhxazJyZlNhbUR6TlU2MVVaTGwyOVV6Q21oNjVtNXRpOHcxTExxNExxWFlvb0ZuWk14OU51ZXZqM0VTRGJpbDNDZGZSTERmZkVmU1RPeA?oc=5",
-            "source": "메디컬투데이",
-            "publishedAt": "2026-12-02T23:27:09.000Z"
+            "title": "별들 사이 숨은 휴면 블랙홀 23개 더 찾았다... 우리은하 정밀 지도 공개",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wc3Bnb1Mwa3VDem5zYUdnVHJ3Z1VhclV1eGVKc3NoNE0xc0pfMkZWRGNpUHpzcFBUcXVIdENkOEZXeDQzS1dQNG1pVldIOHVmcmJGZTY5dGZEbG5NRnFlSk1qM3lSY0NiQktmWkVn0gFzQVVfeXFMT2tzLUxMbWktY01yOGNCcGJPMklRMzUtWVZxZkphWmx4RFpQNzNFWXpnc0phN0dZWHpESGtrSl9ja0R5c0xOUVdHdXZqejJiM3BNa2ZseGxCdU9VNGNkbXZrbm44alQ0OUd3ZFpIeWRLd2oxTQ?oc=5",
+            "source": "한국일보",
+            "publishedAt": "2026-12-03T08:25:00.000Z"
           },
           {
-            "title": "축구협회 선거제도 개혁 들여다 볼 FIFA·AFC 실사단 오늘 입국",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNFUzUURHbGxQbG5CVVFRZEhmY2c2czNBeEhDY19JVjBzQjBXa0JsZHFRY0h4ci01bWVxM1BCNXozVEdCOHIwd2FDQUF1LU5BVFQyOEFxU3FCRmvSAWBBVV95cUxQZG53MFlEbHJER01HU09sYW1QQWQ2OFRQTjY2TXlWVGYwU05JaUxRVmd5cEdNU01kZ1F5VDgzN01WbG95eHhNbGNLWVM4REplVXZ3QzF5bHN6VHEyckdXX28?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-02T23:16:22.000Z"
+            "title": "'산타걸' 카리나 가슴·허벅지 품평..성형외과 원장 발언에 \"성희롱\" 맹비난 [Oh!쎈 이슈]",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1d2NzRzbG9ITXBaaHZJb18zMHEzWUkxYXg4NFBMWV9QQjRsVnEtX0YtU1gtY1ltTkI4SXlhZnMtUXQwdkFnRnVaaWZFX2Z4aUNyaTJOOFZuS25jMER3WkowYVhycmc5WXZSZF9hV1c3LV85NFZTRDJNVGFtLWJuelhEUlp2dkQ4aVRDYTJQOXI3Q2_SAacBQVVfeXFMTlJRWFFmWVBrS1ljSWN1R2k4djhqZU5jZFRfelZZRm9OamZIUHhQNDI1eEdmODBPMnpfZnd4NmZhNlUzTGJrYTRfTnZjOHl0Z1diczZIWHltWFFnMVFFbWwyX2xKVEhXSmRLdFMzTE9Ra2w4SzZVem9obTNaZk5hc2tYazJJdFNyY2lTSGc1NnZGQ2RWblA2YXk1NnB3NEpGN2gzSEZaUVE?oc=5",
+            "source": "Chosunbiz",
+            "publishedAt": "2026-12-03T08:03:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-02T23:51:12.487Z",
+      "updatedAt": "2026-12-03T09:46:45.978Z",
       "data": {
         "items": [
           {
-            "title": "Rubio warns Ukraine war risks spreading into other countries",
-            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+            "title": "Nepal confirms thousands more deaths from August floods",
+            "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T23:41:16.000Z"
+            "publishedAt": "2026-12-03T09:28:18.000Z"
           },
           {
-            "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-            "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+            "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+            "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T23:01:50.000Z"
+            "publishedAt": "2026-12-03T09:25:15.000Z"
           },
           {
-            "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-            "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+            "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+            "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-02T22:23:32.000Z"
+            "publishedAt": "2026-12-03T08:42:30.000Z"
           }
         ]
       }
