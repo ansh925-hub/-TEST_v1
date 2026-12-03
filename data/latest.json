@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-03T09:46:45.978Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T23:40:32.221Z",
+  "date": "2026-12-04",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "city": "서울",
-        "temperature": 6.7,
+        "temperature": 0.5,
         "condition": "맑음",
-        "max": 10.8,
-        "min": 2.6,
-        "precipitationChance": 100
+        "max": 9.8,
+        "min": -0.4,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "city": "서울",
-        "pm10": 34.3,
+        "pm10": 63.6,
         "pm10Grade": "보통",
-        "pm25": 30.2,
-        "pm25Grade": "보통"
+        "pm25": 62.4,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
-        "baseDate": "2026-12-02",
+        "baseDate": "2026-12-03",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1327.39
+            "krw": 1321.5
           },
           "JPY": {
             "unit": 100,
-            "krw": 822.63
+            "krw": 824.13
           },
           "EUR": {
             "unit": 1,
-            "krw": 1441.01
+            "krw": 1430.78
           },
           "CNY": {
             "unit": 1,
-            "krw": 199.29
+            "krw": 198.46
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7401.26,
-            "previousClose": 7404.2,
-            "change": -2.94,
-            "changePct": -0.04,
-            "date": "2026-12-02",
-            "asOf": "2026-12-02T21:29:45.000Z",
+            "price": 7405.98,
+            "previousClose": 7401.26,
+            "change": 4.72,
+            "changePct": 0.06,
+            "date": "2026-12-03",
+            "asOf": "2026-12-03T21:39:21.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27367.56,
-            "previousClose": 27523.77,
-            "change": -156.21,
-            "changePct": -0.57,
-            "date": "2026-12-02",
-            "asOf": "2026-12-02T22:15:59.000Z",
+            "price": 27610.99,
+            "previousClose": 27367.56,
+            "change": 243.43,
+            "changePct": 0.89,
+            "date": "2026-12-03",
+            "asOf": "2026-12-03T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5518.27,
-            "previousClose": 5348.86,
-            "change": 169.41,
-            "changePct": 3.17,
-            "date": "2026-12-03",
-            "asOf": "2026-12-03T06:30:40.000Z",
+            "price": 5348.86,
+            "previousClose": 5284.58,
+            "change": 64.28,
+            "changePct": 1.22,
+            "date": "2026-12-02",
+            "asOf": "2026-12-03T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 756.13,
-            "previousClose": 732.2,
-            "change": 23.93,
-            "changePct": 3.27,
-            "date": "2026-12-03",
-            "asOf": "2026-12-03T06:32:40.000Z",
+            "price": 732.2,
+            "previousClose": 731.72,
+            "change": 0.48,
+            "changePct": 0.07,
+            "date": "2026-12-02",
+            "asOf": "2026-12-03T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "items": [
           {
-            "title": "서울 아파트값 1년9개월만에 상승세 멈춰…본격 하락장은 미지수",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWmZhS3lhRlFjLWkwWGhVN3FVMDlJRzdBYXFTeDN2c2FNU2hsZHN3alJWWnAtQVZLMWR0Q2RiZmdJb0lEY1lkZFpIQmZjbFNNVk9GemI5djZKN0dxZHljdlRrenVOTjlf?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-03T09:03:00.000Z"
+            "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUEYwYkVXUkhUQXJnNDUtU1BpOVdjTFZRaTYyV2tBUjBVSlZBdHpMOGhHNHdnT2Z0eGlFZ2dEWm5mZVNvOGVsTzBMdVJVcmotOVNydGdoamxFZ1BRSENBbE9RTHlXS1RBWEZJYVoyZjQ?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-03T23:18:40.000Z"
           },
           {
-            "title": "별들 사이 숨은 휴면 블랙홀 23개 더 찾았다... 우리은하 정밀 지도 공개",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wc3Bnb1Mwa3VDem5zYUdnVHJ3Z1VhclV1eGVKc3NoNE0xc0pfMkZWRGNpUHpzcFBUcXVIdENkOEZXeDQzS1dQNG1pVldIOHVmcmJGZTY5dGZEbG5NRnFlSk1qM3lSY0NiQktmWkVn0gFzQVVfeXFMT2tzLUxMbWktY01yOGNCcGJPMklRMzUtWVZxZkphWmx4RFpQNzNFWXpnc0phN0dZWHpESGtrSl9ja0R5c0xOUVdHdXZqejJiM3BNa2ZseGxCdU9VNGNkbXZrbm44alQ0OUd3ZFpIeWRLd2oxTQ?oc=5",
-            "source": "한국일보",
-            "publishedAt": "2026-12-03T08:25:00.000Z"
+            "title": "국제성모병원 송유민 전공의, 신경병증성 통증 동물실험 논문 게재",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQbXBjSF9wbnRjYXhhd3h0Tmh2V3RYalVmYmh5R2NUVGRtLUV3SzRxdTVlSnFhb09XVjVpNk1MYmIwNWNlWHloeVN0NWNhcXdQVzNVa0d6RQ?oc=5",
+            "source": "MEDI:GATE NEWS",
+            "publishedAt": "2026-12-03T23:08:00.000Z"
           },
           {
-            "title": "'산타걸' 카리나 가슴·허벅지 품평..성형외과 원장 발언에 \"성희롱\" 맹비난 [Oh!쎈 이슈]",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1d2NzRzbG9ITXBaaHZJb18zMHEzWUkxYXg4NFBMWV9QQjRsVnEtX0YtU1gtY1ltTkI4SXlhZnMtUXQwdkFnRnVaaWZFX2Z4aUNyaTJOOFZuS25jMER3WkowYVhycmc5WXZSZF9hV1c3LV85NFZTRDJNVGFtLWJuelhEUlp2dkQ4aVRDYTJQOXI3Q2_SAacBQVVfeXFMTlJRWFFmWVBrS1ljSWN1R2k4djhqZU5jZFRfelZZRm9OamZIUHhQNDI1eEdmODBPMnpfZnd4NmZhNlUzTGJrYTRfTnZjOHl0Z1diczZIWHltWFFnMVFFbWwyX2xKVEhXSmRLdFMzTE9Ra2w4SzZVem9obTNaZk5hc2tYazJJdFNyY2lTSGc1NnZGQ2RWblA2YXk1NnB3NEpGN2gzSEZaUVE?oc=5",
-            "source": "Chosunbiz",
-            "publishedAt": "2026-12-03T08:03:00.000Z"
+            "title": "'가능한 사랑' 아카데미상 청신호...\"경쟁 상대 없다\"",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOTW5FTXY5RG9VSldTeU9DX2lnRWxwZTk5cnVMOHZNYTZmVVdiTGVEeU9oeWYxVUJEWDhVa01sZ1lIWHpKMXcyYzNBakJHc2dTc2xwaGNqcnd6dWJYRWc?oc=5",
+            "source": "YTN",
+            "publishedAt": "2026-12-03T22:46:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-03T09:46:45.978Z",
+      "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "items": [
           {
-            "title": "Nepal confirms thousands more deaths from August floods",
-            "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+            "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+            "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-03T09:28:18.000Z"
+            "publishedAt": "2026-12-03T23:15:32.000Z"
           },
           {
-            "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-            "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-03T09:25:15.000Z"
+            "publishedAt": "2026-12-03T23:02:31.000Z"
           },
           {
-            "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-            "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+            "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+            "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-03T08:42:30.000Z"
+            "publishedAt": "2026-12-03T22:59:13.000Z"
           }
         ]
       }
