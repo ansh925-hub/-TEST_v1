@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-03T23:40:32.221Z",
+  "generatedAt": "2026-12-04T08:34:57.091Z",
   "date": "2026-12-04",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "city": "서울",
-        "temperature": 0.5,
-        "condition": "맑음",
-        "max": 9.8,
-        "min": -0.4,
+        "temperature": 7.5,
+        "condition": "대체로 맑음",
+        "max": 9.6,
+        "min": -0.3,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "city": "서울",
-        "pm10": 63.6,
-        "pm10Grade": "보통",
-        "pm25": 62.4,
-        "pm25Grade": "나쁨"
+        "pm10": 28.8,
+        "pm10Grade": "좋음",
+        "pm25": 22.8,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "baseDate": "2026-12-03",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "items": [
           {
@@ -63,7 +63,7 @@
             "change": 4.72,
             "changePct": 0.06,
             "date": "2026-12-03",
-            "asOf": "2026-12-03T21:39:21.000Z",
+            "asOf": "2026-12-03T21:00:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5348.86,
-            "previousClose": 5284.58,
-            "change": 64.28,
-            "changePct": 1.22,
-            "date": "2026-12-02",
-            "asOf": "2026-12-03T11:05:40.000Z",
+            "price": 5241.55,
+            "previousClose": 5518.27,
+            "change": -276.72,
+            "changePct": -5.01,
+            "date": "2026-12-04",
+            "asOf": "2026-12-04T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 732.2,
-            "previousClose": 731.72,
-            "change": 0.48,
-            "changePct": 0.07,
-            "date": "2026-12-02",
-            "asOf": "2026-12-03T11:05:40.000Z",
+            "price": 711.39,
+            "previousClose": 756.13,
+            "change": -44.74,
+            "changePct": -5.92,
+            "date": "2026-12-04",
+            "asOf": "2026-12-04T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -115,7 +115,9 @@
       }
     },
     "newsDomestic": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP 503: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
+      "failedAt": "2026-12-04T08:34:57.091Z",
       "updatedAt": "2026-12-03T23:40:32.221Z",
       "data": {
         "items": [
@@ -142,26 +144,26 @@
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "updatedAt": "2026-12-04T08:34:57.091Z",
       "data": {
         "items": [
-          {
-            "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-            "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-03T23:15:32.000Z"
-          },
           {
             "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
             "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-03T23:02:31.000Z"
+            "publishedAt": "2026-12-04T07:16:32.000Z"
           },
           {
-            "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
-            "link": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+            "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+            "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-03T22:59:13.000Z"
+            "publishedAt": "2026-12-04T07:12:22.000Z"
+          },
+          {
+            "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+            "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-04T05:10:30.000Z"
           }
         ]
       }
