@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-04T08:34:57.091Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T22:50:28.359Z",
+  "date": "2026-12-05",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "city": "서울",
-        "temperature": 7.5,
-        "condition": "대체로 맑음",
-        "max": 9.6,
-        "min": -0.3,
-        "precipitationChance": 0
+        "temperature": 3.4,
+        "condition": "구름 조금",
+        "max": 8.8,
+        "min": 3.2,
+        "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "city": "서울",
-        "pm10": 28.8,
-        "pm10Grade": "좋음",
-        "pm25": 22.8,
-        "pm25Grade": "보통"
+        "pm10": 46,
+        "pm10Grade": "보통",
+        "pm25": 42,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
-        "baseDate": "2026-12-03",
+        "baseDate": "2026-12-04",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1321.5
+            "krw": 1319.85
           },
           "JPY": {
             "unit": 100,
-            "krw": 824.13
+            "krw": 819.53
           },
           "EUR": {
             "unit": 1,
-            "krw": 1430.78
+            "krw": 1425.57
           },
           "CNY": {
             "unit": 1,
-            "krw": 198.46
+            "krw": 197.86
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7405.98,
-            "previousClose": 7401.26,
-            "change": 4.72,
-            "changePct": 0.06,
-            "date": "2026-12-03",
-            "asOf": "2026-12-03T21:00:00.000Z",
+            "price": 7297.07,
+            "previousClose": 7405.98,
+            "change": -108.91,
+            "changePct": -1.47,
+            "date": "2026-12-04",
+            "asOf": "2026-12-04T21:45:25.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27610.99,
-            "previousClose": 27367.56,
-            "change": 243.43,
-            "changePct": 0.89,
-            "date": "2026-12-03",
-            "asOf": "2026-12-03T22:15:59.000Z",
+            "price": 26895.39,
+            "previousClose": 27610.99,
+            "change": -715.6,
+            "changePct": -2.59,
+            "date": "2026-12-04",
+            "asOf": "2026-12-04T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5241.55,
-            "previousClose": 5518.27,
-            "change": -276.72,
-            "changePct": -5.01,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T06:32:50.000Z",
+            "price": 5518.27,
+            "previousClose": 5348.86,
+            "change": 169.41,
+            "changePct": 3.17,
+            "date": "2026-12-03",
+            "asOf": "2026-12-04T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 711.39,
-            "previousClose": 756.13,
-            "change": -44.74,
-            "changePct": -5.92,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T06:33:00.000Z",
+            "price": 756.13,
+            "previousClose": 732.2,
+            "change": 23.93,
+            "changePct": 3.27,
+            "date": "2026-12-03",
+            "asOf": "2026-12-04T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -115,55 +115,53 @@
       }
     },
     "newsDomestic": {
-      "ok": false,
-      "error": "HTTP 503: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
-      "failedAt": "2026-12-04T08:34:57.091Z",
-      "updatedAt": "2026-12-03T23:40:32.221Z",
+      "ok": true,
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "items": [
           {
-            "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUEYwYkVXUkhUQXJnNDUtU1BpOVdjTFZRaTYyV2tBUjBVSlZBdHpMOGhHNHdnT2Z0eGlFZ2dEWm5mZVNvOGVsTzBMdVJVcmotOVNydGdoamxFZ1BRSENBbE9RTHlXS1RBWEZJYVoyZjQ?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-03T23:18:40.000Z"
-          },
-          {
-            "title": "국제성모병원 송유민 전공의, 신경병증성 통증 동물실험 논문 게재",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQbXBjSF9wbnRjYXhhd3h0Tmh2V3RYalVmYmh5R2NUVGRtLUV3SzRxdTVlSnFhb09XVjVpNk1MYmIwNWNlWHloeVN0NWNhcXdQVzNVa0d6RQ?oc=5",
-            "source": "MEDI:GATE NEWS",
-            "publishedAt": "2026-12-03T23:08:00.000Z"
-          },
-          {
-            "title": "'가능한 사랑' 아카데미상 청신호...\"경쟁 상대 없다\"",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOTW5FTXY5RG9VSldTeU9DX2lnRWxwZTk5cnVMOHZNYTZmVVdiTGVEeU9oeWYxVUJEWDhVa01sZ1lIWHpKMXcyYzNBakJHc2dTc2xwaGNqcnd6dWJYRWc?oc=5",
+            "title": "뉴스START 12월 05일 06:50 ~ 07:31",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JS1JPWEc2WXpiX3Y0XzRYUnJZYlRjeGk1TG1MZjFXcE9KNmFUdThnYms2bkxtRW1JQ2h1VDJLR0pIZVY3TDk1emNMRmhtaVRtWVlsRXpvX1YxZlhvUlh6YVdsbVlxdw?oc=5",
             "source": "YTN",
-            "publishedAt": "2026-12-03T22:46:00.000Z"
+            "publishedAt": "2026-12-04T22:36:15.000Z"
+          },
+          {
+            "title": "Googlebook 12월 업데이트, 크롬북에 있던 기본 기능이 이제야 돌아왔다",
+            "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMlM1YldWWHVzNWdIZDNMZ1ZlUVNsUUFYNkJxNUdldm96eVJITjk5M2I3N28yQnRvNU05MzZDTkZhclFBYmlIYkF3bTFFR3dSVnJQaG4tVHJNcDlUVG13SGFfOVFZZXM4bmVwZEZCRjlIZTdSa1JTLVpmYUhtdlphLWhPdGdLYm5GWW1pdU9TTU1vWEFRTS0zNlFGUEd3dERXVEhBY1ZvQkNXVjJoYVhjSVRYWk41a25xV1ZCTDlvaUd3MmY3Q3BCcFN1bjMzRGdFWDNKYXhpTzhuVkl2aW1UTEdtS2I0WWZFc0JWQ2hyMG0xMlFEM2VranRXUUFNNnZ2ZGFzbWVlUFhPdENGWVQyZVFuQ3BsM0JPREtKZzJJN1hUMTBSdUd5c3RnRTY0ZzBvTHl4VGdBS2RERUVCN085aQ?oc=5",
+            "source": "Martin Cid Magazine",
+            "publishedAt": "2026-12-04T22:19:09.000Z"
+          },
+          {
+            "title": "배터리 14% 늘고 카메라 가로로…갤S27 윤곽",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFazJZWkhyZXVVTkNwM2l3OEFld3VzOTJ1Wk01MkhXakxic252MjRQdU5fZE1scEoxSEZfMjNtby1YNzJvTjJoTmdrYlBKODYtMy1uX3J2eXgyc3dYVlg1OWZ4MmI0N3ZBcVRNbjdJNVHSAXRBVV95cUxPc0M4U3pETERYc1pBWlZhUnJLMUtWZ1E5bFY5REg3UnoyZ2VMRmlaNE1wVG4xSjZmX1hrSm14eXA2M0FLalE2dDlvX1UzMGxkazZLdlpTcWVCQmIySUJyODFGa3U0YUJBRGhyVVdzOTlTSjQ2dg?oc=5",
+            "source": "IT조선",
+            "publishedAt": "2026-12-04T22:00:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-04T08:34:57.091Z",
+      "updatedAt": "2026-12-04T22:50:28.359Z",
       "data": {
         "items": [
           {
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+            "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-04T07:16:32.000Z"
+            "publishedAt": "2026-12-04T22:26:29.000Z"
           },
           {
-            "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+            "title": "Trump posthumously pardons jazz legend Billie Holiday",
+            "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-04T21:55:57.000Z"
+          },
+          {
+            "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
             "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-04T07:12:22.000Z"
-          },
-          {
-            "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-            "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-04T05:10:30.000Z"
+            "publishedAt": "2026-12-04T21:32:30.000Z"
           }
         ]
       }
