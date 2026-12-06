@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-06T08:18:59.871Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T22:42:22.363Z",
+  "date": "2026-12-07",
   "sources": {
     "weather": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP 429: https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=1",
+      "failedAt": "2026-12-06T22:42:22.363Z",
       "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "city": "서울",
@@ -16,18 +18,18 @@
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "city": "서울",
-        "pm10": 6.3,
+        "pm10": 4,
         "pm10Grade": "좋음",
-        "pm25": 6.1,
+        "pm25": 3.9,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "baseDate": "2026-12-04",
         "rates": {
@@ -52,7 +54,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "items": [
           {
@@ -84,7 +86,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "items": [
           {
@@ -116,52 +118,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "items": [
           {
-            "title": "[뉴스분석]연말까지 각 지법에서 “여권의 탄핵 추진 반대” 선언 들끓을까",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cFp5cFd6RlVRUEszTUcwRFJFS2xJMEtPc3lxV2V0MXVSVHlRRlU0UmZlT1ZqNDhQZUFsM3ptb25BR1lrZ3F0UWdMb25ncXczeWxrd1pEY0U2UdIBX0FVX3lxTFBfM3JpTTF4M0RuaURfbTZVaVQxZktkbTk5T3FJQ1g0UHgzRXcxOGxVRnE3bVlSZTkzTkwtRTZYaFFmbU12NWtFWUQwQnk0VVMyT2RBOGZrLUNzOEJza1FB?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-06T07:44:00.000Z"
+            "title": "콘텐츠의 풍요, 관계의 빈곤",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJczBhNklaRzRCMzU4eHMxQ3RkRXNNdkdLZXVBMm9raEhFWmVZYmlLdFprU1NwdWlwNGxkTXRaeFBFcU00aXB6UmM2dW42eDNxTGJMZV9OOHMxZFhZMUpWNTVZMEYtaldEcmJVVnF3?oc=5",
+            "source": "오픈애즈",
+            "publishedAt": "2026-12-06T22:30:00.000Z"
           },
           {
-            "title": "전무송·김태리, 故이호재 빈소 조문…연극·방송계 추모 물결(종합)",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VOHdBdl9ndzMtcmFSdDBUVFpGNl9yUmx6YmFvd3FYYVVHb2s4cjBGQ3M5TXIyMkN4LVg0YncwWE5TeEtGUng5SGpFQkNyTHZYX01MMUZLNWJMMmPSAWBBVV95cUxOTDA0R180RE1nU1RHX0t4d043MDNNdDl6NXZSdGcyaWVpQ2t2d3ZHS2JVczIwdE0xN1hfUldyb2ozbjh5R0xyX01ETk03WjhzZ2padTMwajRFcXdzSXZtLTg?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-06T07:14:52.000Z"
+            "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
+            "source": "JTBC",
+            "publishedAt": "2026-12-06T22:02:00.000Z"
           },
           {
-            "title": "뉴욕은 왜 폐변기 도자기로 굴 서식지를 만들었나",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQM3NrSnhZNDEyY2o0cmROX0xGZ0lWdXlib2h5MmNjUTNNV1lpRTMybHgxMWNPTUUxdklUMDFpUnMzOGNHSlNINHJ3cHpLNEJvellMWWxoTmFRckVEMmE1OU4wVzBMdw?oc=5",
-            "source": "비건뉴스",
-            "publishedAt": "2026-12-06T07:08:50.000Z"
+            "title": "[잇슈 컬처] ‘제자 성폭행 혐의’ 남경주, 항소심 간다…탄원 철회도 이어져",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WFFsbmVYVDNSUUZpSFVMaEVNdHNfY3A4Wk5TcGJDRXJsSHo0aDVyTFhXTS1CV2ItUm50Nkh5ckhRc081aEswekJTRmJyMnNWbzNTVDVQdEZ3aEwwREZPaEpuREttQQ?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-12-06T21:52:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "updatedAt": "2026-12-06T22:42:22.363Z",
       "data": {
         "items": [
           {
-            "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-            "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+            "title": "Watch: Destruction as tornadoes hit southern US states",
+            "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T08:13:55.000Z"
+            "publishedAt": "2026-12-06T21:27:27.000Z"
           },
           {
-            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-            "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "title": "Runner hurt in Colombia crash improving, say team",
+            "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T03:21:21.000Z"
+            "publishedAt": "2026-12-06T19:42:03.000Z"
           },
           {
-            "title": "Surfer dies in shark attack in eastern Australia",
-            "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+            "title": "Gambian president wins third term in tight election",
+            "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T03:04:45.000Z"
+            "publishedAt": "2026-12-06T18:53:33.000Z"
           }
         ]
       }
