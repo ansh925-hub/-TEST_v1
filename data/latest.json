@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-05T22:42:43.647Z",
+  "generatedAt": "2026-12-06T08:18:59.871Z",
   "date": "2026-12-06",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "city": "서울",
-        "temperature": 9.2,
+        "temperature": 10.2,
         "condition": "흐림",
-        "max": 10.5,
-        "min": 9,
-        "precipitationChance": 96
+        "max": 10.7,
+        "min": 8.9,
+        "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "city": "서울",
-        "pm10": 3.8,
+        "pm10": 6.3,
         "pm10Grade": "좋음",
-        "pm25": 3.7,
+        "pm25": 6.1,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "baseDate": "2026-12-04",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "items": [
           {
-            "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00b1RIem5RV05mNTJVMEdGVFBMdEkzczlTSXo1SFI0T0xhVnVHOGZaaTlvb2E4YWRabDNzOVdLLVhGQkJTRVFydXBWTmFYM3Y5YzM0aURhdGhzRVHSAWBBVV95cUxOUzJ5TGFRb0wtdHg1RTkweFZvYnl6Y3hEb0NVbmgyWmtwUmpZcTBac3ItbEVSWDZ4V08xMEZWU3dwMDA1T3ZxSElBSnl5MzZIdHAtQjNHMm16VG9pUGduX0I?oc=5",
+            "title": "[뉴스분석]연말까지 각 지법에서 “여권의 탄핵 추진 반대” 선언 들끓을까",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cFp5cFd6RlVRUEszTUcwRFJFS2xJMEtPc3lxV2V0MXVSVHlRRlU0UmZlT1ZqNDhQZUFsM3ptb25BR1lrZ3F0UWdMb25ncXczeWxrd1pEY0U2UdIBX0FVX3lxTFBfM3JpTTF4M0RuaURfbTZVaVQxZktkbTk5T3FJQ1g0UHgzRXcxOGxVRnE3bVlSZTkzTkwtRTZYaFFmbU12NWtFWUQwQnk0VVMyT2RBOGZrLUNzOEJza1FB?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-06T07:44:00.000Z"
+          },
+          {
+            "title": "전무송·김태리, 故이호재 빈소 조문…연극·방송계 추모 물결(종합)",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VOHdBdl9ndzMtcmFSdDBUVFpGNl9yUmx6YmFvd3FYYVVHb2s4cjBGQ3M5TXIyMkN4LVg0YncwWE5TeEtGUng5SGpFQkNyTHZYX01MMUZLNWJMMmPSAWBBVV95cUxOTDA0R180RE1nU1RHX0t4d043MDNNdDl6NXZSdGcyaWVpQ2t2d3ZHS2JVczIwdE0xN1hfUldyb2ozbjh5R0xyX01ETk03WjhzZ2padTMwajRFcXdzSXZtLTg?oc=5",
             "source": "연합뉴스",
-            "publishedAt": "2026-12-05T21:55:01.000Z"
+            "publishedAt": "2026-12-06T07:14:52.000Z"
           },
           {
-            "title": "비트코인 4만 달러선까지 급락‥양자 공포에 한 달 만에 반토막",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoaWpyVURFbUFLUnd5VXg2SmY1WWdzLVV3SGIxTkRCN0ZsMUdiNEJqams1QjlwX0FvVmhyYy1abnRaSlB6RVVRNFA4N0VoeVV3UDF4V3FybENJeHBES1lpRGRoclFhQVRTV015eEJiOElSa2NW0gF0QVVfeXFMT2dhTVAwbjBKOC1fMjYtM2o0VzNCWGZwdjZiTUxPdlpBekc3X2xQR1ZLMktQdXo2N2Ytd0dURWZDN3VFUW10WjZBODR2THRGQnJRc0QybDlucjV5RWtRelhkN2g3alhKQVpjSEh6NFE0bGhXMlI?oc=5",
-            "source": "MBC 뉴스",
-            "publishedAt": "2026-12-05T21:39:41.000Z"
-          },
-          {
-            "title": "PC용 GTA VI 팬 포트는 '낮음'에서 '...'까지의 설정값을 받았습니다. Ultra RX 6700 XT에서는 23 FPS가 나옵니다.",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFkxb2JEWWl0LV9id0NIenU0TkxaX3BfOUZ1ejIyaUg1VkRuczRBNFJpdGZoT1dKNEdkU1ZLSFY2cklNU2ZaOGJ0NU5HRXVfamZ2V2JKQ0VCanZHU2xoeDluZlpmdlliYVF1Q3ptVThwWW1rOUh0aVh3Y2RZWk9md0p3THZobktFdzdURE9DVy0tRmhSZlNMbUh3V3VJZnJUbVFtVHM1UlIyaTlCbVRwZ216Snhid3hCOXc?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-05T21:35:11.000Z"
+            "title": "뉴욕은 왜 폐변기 도자기로 굴 서식지를 만들었나",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQM3NrSnhZNDEyY2o0cmROX0xGZ0lWdXlib2h5MmNjUTNNV1lpRTMybHgxMWNPTUUxdklUMDFpUnMzOGNHSlNINHJ3cHpLNEJvellMWWxoTmFRckVEMmE1OU4wVzBMdw?oc=5",
+            "source": "비건뉴스",
+            "publishedAt": "2026-12-06T07:08:50.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-05T22:42:43.647Z",
+      "updatedAt": "2026-12-06T08:18:59.871Z",
       "data": {
         "items": [
+          {
+            "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+            "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-06T08:13:55.000Z"
+          },
           {
             "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
             "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-05T22:02:07.000Z"
+            "publishedAt": "2026-12-06T03:21:21.000Z"
           },
           {
-            "title": "US military executes Fort Hood attacker by firing squad",
-            "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+            "title": "Surfer dies in shark attack in eastern Australia",
+            "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-05T21:48:29.000Z"
-          },
-          {
-            "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-            "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-05T20:46:13.000Z"
+            "publishedAt": "2026-12-06T03:04:45.000Z"
           }
         ]
       }
