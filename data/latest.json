@@ -1,35 +1,33 @@
 {
-  "generatedAt": "2026-12-06T22:42:22.363Z",
+  "generatedAt": "2026-12-07T08:47:33.051Z",
   "date": "2026-12-07",
   "sources": {
     "weather": {
-      "ok": false,
-      "error": "HTTP 429: https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=1",
-      "failedAt": "2026-12-06T22:42:22.363Z",
-      "updatedAt": "2026-12-06T08:18:59.871Z",
+      "ok": true,
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "city": "서울",
-        "temperature": 10.2,
-        "condition": "흐림",
-        "max": 10.7,
-        "min": 8.9,
+        "temperature": 8.6,
+        "condition": "약한 비",
+        "max": 12.1,
+        "min": 7.5,
         "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "city": "서울",
-        "pm10": 4,
+        "pm10": 13.6,
         "pm10Grade": "좋음",
-        "pm25": 3.9,
+        "pm25": 13.5,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "baseDate": "2026-12-04",
         "rates": {
@@ -54,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "items": [
           {
@@ -86,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5241.55,
-            "previousClose": 5518.27,
-            "change": -276.72,
-            "changePct": -5.01,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T11:05:40.000Z",
+            "price": 5223.94,
+            "previousClose": 5241.55,
+            "change": -17.61,
+            "changePct": -0.34,
+            "date": "2026-12-07",
+            "asOf": "2026-12-07T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 711.39,
-            "previousClose": 756.13,
-            "change": -44.74,
-            "changePct": -5.92,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T11:05:40.000Z",
+            "price": 707.27,
+            "previousClose": 711.39,
+            "change": -4.12,
+            "changePct": -0.58,
+            "date": "2026-12-07",
+            "asOf": "2026-12-07T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -118,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "items": [
           {
-            "title": "콘텐츠의 풍요, 관계의 빈곤",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJczBhNklaRzRCMzU4eHMxQ3RkRXNNdkdLZXVBMm9raEhFWmVZYmlLdFprU1NwdWlwNGxkTXRaeFBFcU00aXB6UmM2dW42eDNxTGJMZV9OOHMxZFhZMUpWNTVZMEYtaldEcmJVVnF3?oc=5",
-            "source": "오픈애즈",
-            "publishedAt": "2026-12-06T22:30:00.000Z"
+            "title": "이 대통령 \"수도권만으론 부족…'5대 골든 루트' 지역 관광 활성화\"",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LN3JBLXNrcFZSU1lUX2RSb053TUdycTc1QnJOdEJ3ZXVJbDltX1hBSVViU2QySndMWGVMSzJqLVVOdHZIV1ZXcWJKdk5FMDMzYUdYRVg1ZHBWNk8xNE5jelpPR3BKU0FqS2JNVg?oc=5",
+            "source": "대한민국 정책브리핑",
+            "publishedAt": "2026-12-07T08:26:20.000Z"
           },
           {
-            "title": "트럼프, 대문자로 \"미 금리 너무 높은 건 연준 잘못…대폭 인하해야\"",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMa1Mwc1NVVEFXTXpRVnFSLV91RWhKakJyUldiMGFDcHpWWS1vUklXaG1NUjV0REhkVzZVQmlWVG1mT1dNSVNZQXc2Y2JwcDZaNDJmLQ?oc=5",
-            "source": "JTBC",
-            "publishedAt": "2026-12-06T22:02:00.000Z"
+            "title": "“자전거 20분 탄 뒤, 뇌에 무슨 일이?”...기억·학습 관련 신호 늘었다",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5dTBfQWN3ZlFEd0ZONXRsT2pJYlZsbFprOW9qVWpvd0tlSm54X0VTTFY5aXdhclVEb0hzU3ZxbzROLVpVR3EwVlFqdlBTcFhHZl93V2QwSXZ6c2dkRk9QaWNlOVR6RmVfd1E?oc=5",
+            "source": "하이닥",
+            "publishedAt": "2026-12-07T08:00:00.000Z"
           },
           {
-            "title": "[잇슈 컬처] ‘제자 성폭행 혐의’ 남경주, 항소심 간다…탄원 철회도 이어져",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0WFFsbmVYVDNSUUZpSFVMaEVNdHNfY3A4Wk5TcGJDRXJsSHo0aDVyTFhXTS1CV2ItUm50Nkh5ckhRc081aEswekJTRmJyMnNWbzNTVDVQdEZ3aEwwREZPaEpuREttQQ?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-12-06T21:52:00.000Z"
+            "title": "프로야구 FA 포수 김태군, 3년 총액 25억원에 KIA 잔류",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wenZ5QlhBV3BONXpVZ2wtQmk5WlNnX0p0M29qLXFvc0F4YlVqQ2VCSWFUOVMxSUtMR210c2RIZ1ZwYjJ0T1NyTnFuYVBqTDZ3WkQ2TnR2ZHBOaDDSAWBBVV95cUxQWjVGb2hmUkZDRW5HeS00MXRzLVlPVktrMnVvU3JscFNDbVFtdWdYQ3pYVWNnbDloTTF2VUNEajhhSlMxLUxnQ1kxelc3Q180d1FheWdxcDZBeXl6YU05RFo?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-07T07:40:22.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-06T22:42:22.363Z",
+      "updatedAt": "2026-12-07T08:47:33.051Z",
       "data": {
         "items": [
           {
-            "title": "Watch: Destruction as tornadoes hit southern US states",
-            "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+            "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T21:27:27.000Z"
+            "publishedAt": "2026-12-07T08:36:25.000Z"
           },
           {
-            "title": "Runner hurt in Colombia crash improving, say team",
-            "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+            "title": "Zelensky warns UK that Russia 'hates you'",
+            "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T19:42:03.000Z"
+            "publishedAt": "2026-12-07T07:41:57.000Z"
           },
           {
-            "title": "Gambian president wins third term in tight election",
-            "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+            "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+            "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-06T18:53:33.000Z"
+            "publishedAt": "2026-12-07T07:39:15.000Z"
           }
         ]
       }
