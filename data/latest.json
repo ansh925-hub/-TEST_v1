@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-07T08:47:33.051Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T22:57:50.692Z",
+  "date": "2026-12-08",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "city": "서울",
-        "temperature": 8.6,
+        "temperature": 6.6,
         "condition": "약한 비",
-        "max": 12.1,
-        "min": 7.5,
+        "max": 7.9,
+        "min": 6.4,
         "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "city": "서울",
-        "pm10": 13.6,
+        "pm10": 4.6,
         "pm10Grade": "좋음",
-        "pm25": 13.5,
+        "pm25": 4.5,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
-        "baseDate": "2026-12-04",
+        "baseDate": "2026-12-07",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1319.85
+            "krw": 1312.32
           },
           "JPY": {
             "unit": 100,
-            "krw": 819.53
+            "krw": 818
           },
           "EUR": {
             "unit": 1,
-            "krw": 1425.57
+            "krw": 1425.83
           },
           "CNY": {
             "unit": 1,
-            "krw": 197.86
+            "krw": 196.88
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7297.07,
-            "previousClose": 7405.98,
-            "change": -108.91,
-            "changePct": -1.47,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T21:45:25.000Z",
+            "price": 7222.54,
+            "previousClose": 7297.07,
+            "change": -74.53,
+            "changePct": -1.02,
+            "date": "2026-12-07",
+            "asOf": "2026-12-07T21:37:39.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26895.39,
-            "previousClose": 27610.99,
-            "change": -715.6,
-            "changePct": -2.59,
-            "date": "2026-12-04",
-            "asOf": "2026-12-04T22:15:59.000Z",
+            "price": 26454.18,
+            "previousClose": 26895.39,
+            "change": -441.21,
+            "changePct": -1.64,
+            "date": "2026-12-07",
+            "asOf": "2026-12-07T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5223.94,
-            "previousClose": 5241.55,
-            "change": -17.61,
-            "changePct": -0.34,
-            "date": "2026-12-07",
-            "asOf": "2026-12-07T06:32:50.000Z",
+            "price": 5241.55,
+            "previousClose": 5518.27,
+            "change": -276.72,
+            "changePct": -5.01,
+            "date": "2026-12-04",
+            "asOf": "2026-12-07T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 707.27,
-            "previousClose": 711.39,
-            "change": -4.12,
-            "changePct": -0.58,
-            "date": "2026-12-07",
-            "asOf": "2026-12-07T06:33:00.000Z",
+            "price": 711.39,
+            "previousClose": 756.13,
+            "change": -44.74,
+            "changePct": -5.92,
+            "date": "2026-12-04",
+            "asOf": "2026-12-07T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "items": [
           {
-            "title": "이 대통령 \"수도권만으론 부족…'5대 골든 루트' 지역 관광 활성화\"",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LN3JBLXNrcFZSU1lUX2RSb053TUdycTc1QnJOdEJ3ZXVJbDltX1hBSVViU2QySndMWGVMSzJqLVVOdHZIV1ZXcWJKdk5FMDMzYUdYRVg1ZHBWNk8xNE5jelpPR3BKU0FqS2JNVg?oc=5",
-            "source": "대한민국 정책브리핑",
-            "publishedAt": "2026-12-07T08:26:20.000Z"
+            "title": "‘제자 성폭행 혐의’ 남경주, 1심 징역 1년6개월에 불복 항소",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tSUQ1YUpOTkc3ckt1ZnF6YWhSZDdjUWxFeTV3YXE0bVRVUDRSZVAxQm5KaDJTVFJ6MGtQdUdraXZGc1g2Wlp5SXNnNy1kTEF4ZXUzbDdYWDlmSE0?oc=5",
+            "source": "경기일보",
+            "publishedAt": "2026-12-07T22:42:30.000Z"
           },
           {
-            "title": "“자전거 20분 탄 뒤, 뇌에 무슨 일이?”...기억·학습 관련 신호 늘었다",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5dTBfQWN3ZlFEd0ZONXRsT2pJYlZsbFprOW9qVWpvd0tlSm54X0VTTFY5aXdhclVEb0hzU3ZxbzROLVpVR3EwVlFqdlBTcFhHZl93V2QwSXZ6c2dkRk9QaWNlOVR6RmVfd1E?oc=5",
-            "source": "하이닥",
-            "publishedAt": "2026-12-07T08:00:00.000Z"
+            "title": "민주당, 오늘 의총서 조희대 탄핵안 공유…발의·처리 시점 논의할 듯",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zbDF4NVFDX2FqcVM4SjFGei1jRGdmYnFsOXNFUjI4QlZxVjJMMmZ3MHF4Y2JnT3JOdTFjaHdiNzlueHlyeTc5WVNlMDdBMU9kbDRJYklDSFV4QdIBX0FVX3lxTE5DMDZyaU1LZEIyTUVTRTBTQ2lsb0QzczVvcVpDU3UyUDdKT3RtWXM3V1pqbm5XOXp2YWFTd2Z5ekxhdzM4U1NZMWJxM2djX3dpQ3piSW5nelBFcEZTazY0?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-07T22:34:00.000Z"
           },
           {
-            "title": "프로야구 FA 포수 김태군, 3년 총액 25억원에 KIA 잔류",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wenZ5QlhBV3BONXpVZ2wtQmk5WlNnX0p0M29qLXFvc0F4YlVqQ2VCSWFUOVMxSUtMR210c2RIZ1ZwYjJ0T1NyTnFuYVBqTDZ3WkQ2TnR2ZHBOaDDSAWBBVV95cUxQWjVGb2hmUkZDRW5HeS00MXRzLVlPVktrMnVvU3JscFNDbVFtdWdYQ3pYVWNnbDloTTF2VUNEajhhSlMxLUxnQ1kxelc3Q180d1FheWdxcDZBeXl6YU05RFo?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-07T07:40:22.000Z"
+            "title": "트럼프 “셧다운 발생하면 아시아·유럽서 미군 철수”…민주당 압박",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1odUdUeFpjRXpUZGZGSGp6eG1sanY0MVhiRWV4REdLdmIwOEs3MDVDTEczTlZmclBsQm9jdWFtdlJlQWpyRmZhUWNIb0E5Q2lzQ2F2ZnEzbkJvSDZrcHpNeVRNUWpCR3BnZXptVWllRQ?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-07T21:38:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-07T08:47:33.051Z",
+      "updatedAt": "2026-12-07T22:57:50.692Z",
       "data": {
         "items": [
           {
-            "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-            "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+            "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+            "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-07T08:36:25.000Z"
+            "publishedAt": "2026-12-07T21:16:30.000Z"
           },
           {
-            "title": "Zelensky warns UK that Russia 'hates you'",
-            "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+            "title": "White House uses $300m in settlement funds for Trump's DC projects",
+            "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-07T07:41:57.000Z"
+            "publishedAt": "2026-12-07T20:59:09.000Z"
           },
           {
-            "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-            "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+            "title": "What we know about New York subway killing of chef Liang Jie Cai",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-07T07:39:15.000Z"
+            "publishedAt": "2026-12-07T20:04:54.000Z"
           }
         ]
       }
