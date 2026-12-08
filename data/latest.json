@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-08T08:32:38.015Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T22:54:40.984Z",
+  "date": "2026-12-09",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "city": "서울",
-        "temperature": 7.3,
+        "temperature": 5.5,
         "condition": "흐림",
-        "max": 8,
-        "min": 6.1,
-        "precipitationChance": 100
+        "max": 6.8,
+        "min": 4.6,
+        "precipitationChance": 92
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "city": "서울",
-        "pm10": 8.9,
+        "pm10": 4.5,
         "pm10Grade": "좋음",
-        "pm25": 8.8,
+        "pm25": 4.4,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
-        "baseDate": "2026-12-07",
+        "baseDate": "2026-12-08",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1312.32
+            "krw": 1318.96
           },
           "JPY": {
             "unit": 100,
-            "krw": 818
+            "krw": 820.96
           },
           "EUR": {
             "unit": 1,
-            "krw": 1425.83
+            "krw": 1430.54
           },
           "CNY": {
             "unit": 1,
-            "krw": 196.88
+            "krw": 197.64
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7222.54,
-            "previousClose": 7297.07,
-            "change": -74.53,
-            "changePct": -1.02,
-            "date": "2026-12-07",
-            "asOf": "2026-12-07T21:00:00.000Z",
+            "price": 7257.08,
+            "previousClose": 7222.54,
+            "change": 34.54,
+            "changePct": 0.48,
+            "date": "2026-12-08",
+            "asOf": "2026-12-08T21:27:48.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26454.18,
-            "previousClose": 26895.39,
-            "change": -441.21,
-            "changePct": -1.64,
-            "date": "2026-12-07",
-            "asOf": "2026-12-07T22:15:59.000Z",
+            "price": 26691.38,
+            "previousClose": 26454.18,
+            "change": 237.2,
+            "changePct": 0.9,
+            "date": "2026-12-08",
+            "asOf": "2026-12-08T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5328.41,
-            "previousClose": 5223.94,
-            "change": 104.47,
-            "changePct": 2,
-            "date": "2026-12-08",
-            "asOf": "2026-12-08T06:30:40.000Z",
+            "price": 5223.94,
+            "previousClose": 5241.55,
+            "change": -17.61,
+            "changePct": -0.34,
+            "date": "2026-12-07",
+            "asOf": "2026-12-08T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 729.53,
-            "previousClose": 707.27,
-            "change": 22.26,
-            "changePct": 3.15,
-            "date": "2026-12-08",
-            "asOf": "2026-12-08T06:32:40.000Z",
+            "price": 707.27,
+            "previousClose": 711.39,
+            "change": -4.12,
+            "changePct": -0.58,
+            "date": "2026-12-07",
+            "asOf": "2026-12-08T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "items": [
           {
-            "title": "[속보] 민주, 9일 조희대 탄핵안 발의한다…처리 방식도 최종결정",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VE1yV0RjTDRYRFpoOTRDYVU2UjVMYWhHVmVERl9XQjFwNXRHVEd3RHIzbkJuRlY4UVBWdDdJemdDdWNFblFGWVg5b09qN1hKZGJFUXJHd0VrbldjTE1CSWt3b0tJdzRVVVFNbUFfSF90a0Zh?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-08T08:16:00.000Z"
+            "title": "웅상보건소, 에이즈 예방·인식개선 캠페인",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmcGluOXVQQi1jVGVhM3ZwU2c5QW5zQVl0SEtfV0NpSU1idldpUHA2OUJJbFItWEdmbURVUGVYSkhmd3FEd1VMbmZFQjlSMHJtSlFBLWQta05IS05Qb2xLNUtNSGpOUXVSTmFfc2VlOA?oc=5",
+            "source": "양산신문",
+            "publishedAt": "2026-12-08T22:40:00.000Z"
           },
           {
-            "title": "[사진]삼성 강민호와 SSG 구자욱, '골든글러브에서 반갑게'",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEtkZVR0TGJvYVF6V0VETlcxUFVXUElGUW5TYkNEb3dieHg4MmdhZ3Nxekh4eGJuSHZVNVRLQmQxV0xsU1RzTFM2SHRuWGlHLVpLZTZsdW5tRUhabVJaSjhXV3Vhb2c1YWdXS2N5eDV3RlNuTjRvTzFWcnhOZmdkTzJ3MGZPSGhU?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-12-08T08:13:00.000Z"
+            "title": "'두번째 시그널' 조진웅, \"죗값 받게 할 것\"…시청률 상승 5.9% [종합]",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92T29IUndlRFFmbnN6aUJMdXNKaEJBTnVzYlZONW9mWmNxUldFQXpTaVUzMTBqZ241NzZJVzFST3JQU3pvVzA2aFhsOE0zVkZEWVFQbF9mNXRpSmIxMjU2TUFZOTd6N0RDUDFDQm1LMWRDem_SAXhBVV95cUxQdzBlUGR6Wl9qb2VFVWg1OUd1M3ppSXhsZUNLMzdhb0puNmxMaTJtUUd2bnM5THhPYVRaNzVoVHRTTjZ4MEkyYWVvSktNaThzc0xnd2l2bTNNY1JQZDRlNko4MVFOMl9mTUYwU0t3VHItNXRCV294M0I?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-08T22:30:23.000Z"
           },
           {
-            "title": "우박에 제주 감귤밭·축사·태양광 발전시설까지 피해…대책은?",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBXzhvYldUM3FvOFBZVHNySFNLcFNQWmJ4YS1tall3TkpkMzdXWG9rZ2VtYkJ0bmdFcm5mb3JGZWhZbTZ3cE9vemdrTTFOV1RzNjNiR00wQjhrUzRPWHVna0JPRU9Jdw?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-12-08T07:56:00.000Z"
+            "title": "'308억' 구자욱, 삼성 팬들에 눈물의 손편지…\"서운하게 해 죄송\"",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBacE5wM01kSmFtMzhsQ3l2UlVKSllSWXVKekQ1VUotTXJ5bzhWbk05MDNJQ1N0Q1JUUENVdC13dUs3MGV3OUVwYkUtbE9GNjI3WjhkemU5VkFraHlyRk1YODBqaHlqbFQ0M1HSAW9BVV95cUxQaXJDc1oyd1JNSl84XzBOR0Y0LVJhd20yNXFxRGV3bDM2YjRLVUJWOHdUNThwbk9ibjZBN3VlT2NqYmVsc2lWQ01FSTR2WXp5cE1fMjRtRnVkb1NtdDhNTUhRWWxRdkpIcGVJVmNFV1E?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-08T21:53:09.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-08T08:32:38.015Z",
+      "updatedAt": "2026-12-08T22:54:40.984Z",
       "data": {
         "items": [
           {
-            "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-            "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+            "title": "What we know about New York subway killing of chef Liang Jie Cai",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-08T08:04:14.000Z"
+            "publishedAt": "2026-12-08T21:42:10.000Z"
           },
           {
-            "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-            "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+            "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+            "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-08T06:52:29.000Z"
+            "publishedAt": "2026-12-08T19:31:06.000Z"
           },
           {
-            "title": "Two years after Assad, optimism gives way to realism in Syria",
-            "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+            "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+            "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-08T05:53:15.000Z"
+            "publishedAt": "2026-12-08T19:15:56.000Z"
           }
         ]
       }
