@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-09T09:07:12.917Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T23:07:52.910Z",
+  "date": "2026-12-10",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "city": "서울",
-        "temperature": 4.9,
-        "condition": "흐림",
-        "max": 6.8,
-        "min": 4.8,
+        "temperature": 2.8,
+        "condition": "약한 비",
+        "max": 5.2,
+        "min": 2.8,
         "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "city": "서울",
-        "pm10": 8.9,
+        "pm10": 6.8,
         "pm10Grade": "좋음",
-        "pm25": 8.8,
+        "pm25": 6.7,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
-        "baseDate": "2026-12-08",
+        "baseDate": "2026-12-09",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1318.96
+            "krw": 1319.41
           },
           "JPY": {
             "unit": 100,
-            "krw": 820.96
+            "krw": 818.54
           },
           "EUR": {
             "unit": 1,
-            "krw": 1430.54
+            "krw": 1435.51
           },
           "CNY": {
             "unit": 1,
-            "krw": 197.64
+            "krw": 197.68
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7257.08,
-            "previousClose": 7222.54,
-            "change": 34.54,
-            "changePct": 0.48,
-            "date": "2026-12-08",
-            "asOf": "2026-12-08T21:27:48.000Z",
+            "price": 7258.07,
+            "previousClose": 7257.08,
+            "change": 0.99,
+            "changePct": 0.01,
+            "date": "2026-12-09",
+            "asOf": "2026-12-09T21:52:42.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26691.38,
-            "previousClose": 26454.18,
-            "change": 237.2,
-            "changePct": 0.9,
-            "date": "2026-12-08",
-            "asOf": "2026-12-08T22:15:59.000Z",
+            "price": 26852.44,
+            "previousClose": 26691.38,
+            "change": 161.06,
+            "changePct": 0.6,
+            "date": "2026-12-09",
+            "asOf": "2026-12-09T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5260.88,
-            "previousClose": 5328.41,
-            "change": -67.53,
-            "changePct": -1.27,
-            "date": "2026-12-09",
-            "asOf": "2026-12-09T06:32:50.000Z",
+            "price": 5328.41,
+            "previousClose": 5223.94,
+            "change": 104.47,
+            "changePct": 2,
+            "date": "2026-12-08",
+            "asOf": "2026-12-09T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 724.63,
-            "previousClose": 729.53,
-            "change": -4.9,
-            "changePct": -0.67,
-            "date": "2026-12-09",
-            "asOf": "2026-12-09T06:33:00.000Z",
+            "price": 729.53,
+            "previousClose": 707.27,
+            "change": 22.26,
+            "changePct": 3.15,
+            "date": "2026-12-08",
+            "asOf": "2026-12-09T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "items": [
           {
-            "title": "한준호 ‘지인 법카로 회식비’ 의혹 고발당해…사무실 ‘무상 이용’ 의혹도",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1maFI2SlVlem5ic1c1dTh0S0FIVnE0RE4ydFgwRW5iVUhpT3RYUTVxdUNwTkRpT2QydDk5OExOYTV4S05TVnhSUEM5MXJfbDBjdVhOMlVxWkVnYzRrNDJycTQ1TGgzSUJpamNKbE10WDVmUQ?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-09T08:50:00.000Z"
+            "title": "‘이력 부풀리기’ 의혹 한준호, 오늘 인사청문회…잇단 의혹 해소될까",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYkdFU3RPZS11UkhkWURnNlZmZGxyMF9jWWFicTY3R28ycl9WTG5famdzVm9rSlFkdklKRUZfN3lTZGowWXZvS3NzS1NqY0tlUTM5ZTRMb2dLUQ?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-09T22:31:00.000Z"
           },
           {
-            "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5",
-            "source": "정책브리핑",
-            "publishedAt": "2026-12-09T08:48:45.000Z"
+            "title": "‘22억 계약→타율 최하위’ 김재환, 삼성이 보상선수로 뽑는다면 손해…지명타자 중복, SSG만 좋아할텐데",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93TnhrMFF6SU81bHZJV0M2Z2F3WmNfdHVnUXBZVTlud1ljeUlRbm1CQ2NKb0VZQnc4aEV2VmMxMXN6MGxUTGx0dVEtZmkyRVlJeXRTNmQwbk5KS3hpN2NmR0tIZGk2b1hLV0HSAW9BVV95cUxNWUwtU3pZVUxpUXQxa3dranRVOWFiSEJQMHdoR1dNcDFHd2pWOHdsX002STZGMlZRaTJRcmNvTVFEcU1UdGdsOWJNUEpUaDZhWTRtOXpRM0pFd0JGd19nVHQyWU5RMThjb0ZLQlJfUGs?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-09T22:12:00.000Z"
           },
           {
-            "title": "내일까지 전국 대부분 비…강원산지 최대 30cm 이상 눈",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKY2RxZWZkdG9KdGx0c0pCSk1PeWctU2xZOTM5eDBIMlBzZTNHdld3YVY4ZHgxZWoxUkhqWWI4QmZoUG5wOGllR3dZajZhYnlOYndQbHJGdGpoR0k?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-12-09T08:33:00.000Z"
+            "title": "미군 태평양사령부 \"북한 미사일 발사 인지‥동맹과 긴밀 협의\"",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pZWRKWTZVbUdFOXdmVDZpLTBKUVlJdjhfcDIzZ21xMjNnMFV0a1FBUmZVYXRwdUlEbVdTb0NOX0hNMEVRUjRhZENtRzNDUVVtUDdJWjBrYlZEOGh6eXA2ZnhlYS1XVTFaVmoxeERwTjBBTUhH0gF0QVVfeXFMTWpjSkNLTG8tNmtSQ2p6VGVZWDRaUDRIYWhFdzFNbmNOeGptMlpZOGMxMDNuel8wVjhtTTJRbks0LTlCVlkzM0t0Tk4ySVppLWNqMkM4dTlQLWRmaG5OdmV0dE5KZ0dVdWFNNnNJRWozSU96ZkY?oc=5",
+            "source": "MBC 뉴스",
+            "publishedAt": "2026-12-09T21:29:51.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-09T09:07:12.917Z",
+      "updatedAt": "2026-12-09T23:07:52.910Z",
       "data": {
         "items": [
           {
-            "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-            "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+            "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+            "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-09T08:23:34.000Z"
+            "publishedAt": "2026-12-09T21:41:34.000Z"
           },
           {
-            "title": "Iran in public shutdown over flu outbreak and gas shortages",
-            "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+            "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+            "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-09T07:55:55.000Z"
+            "publishedAt": "2026-12-09T21:02:37.000Z"
           },
           {
-            "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-            "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+            "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+            "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-09T05:54:58.000Z"
+            "publishedAt": "2026-12-09T19:29:10.000Z"
           }
         ]
       }
