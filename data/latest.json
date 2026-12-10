@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-10T09:14:12.179Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T23:12:18.796Z",
+  "date": "2026-12-11",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "city": "서울",
-        "temperature": 4.2,
-        "condition": "흐림",
-        "max": 5.1,
-        "min": 2.4,
-        "precipitationChance": 100
+        "temperature": 1.9,
+        "condition": "대체로 맑음",
+        "max": 6.6,
+        "min": 0.3,
+        "precipitationChance": 45
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "city": "서울",
-        "pm10": 16.3,
-        "pm10Grade": "좋음",
-        "pm25": 16.1,
+        "pm10": 32.8,
+        "pm10Grade": "보통",
+        "pm25": 32.1,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
-        "baseDate": "2026-12-09",
+        "baseDate": "2026-12-10",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1319.41
+            "krw": 1322.24
           },
           "JPY": {
             "unit": 100,
-            "krw": 818.54
+            "krw": 820.25
           },
           "EUR": {
             "unit": 1,
-            "krw": 1435.51
+            "krw": 1435.3
           },
           "CNY": {
             "unit": 1,
-            "krw": 197.68
+            "krw": 198.17
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7258.07,
-            "previousClose": 7257.08,
-            "change": 0.99,
-            "changePct": 0.01,
-            "date": "2026-12-09",
-            "asOf": "2026-12-09T21:00:00.000Z",
+            "price": 7046.57,
+            "previousClose": 7258.07,
+            "change": -211.5,
+            "changePct": -2.91,
+            "date": "2026-12-10",
+            "asOf": "2026-12-10T21:26:47.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26852.44,
-            "previousClose": 26691.38,
-            "change": 161.06,
-            "changePct": 0.6,
-            "date": "2026-12-09",
-            "asOf": "2026-12-09T22:15:59.000Z",
+            "price": 25980.12,
+            "previousClose": 26852.44,
+            "change": -872.32,
+            "changePct": -3.25,
+            "date": "2026-12-10",
+            "asOf": "2026-12-10T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5351.09,
-            "previousClose": 5260.88,
-            "change": 90.21,
-            "changePct": 1.71,
-            "date": "2026-12-10",
-            "asOf": "2026-12-10T06:32:50.000Z",
+            "price": 5260.88,
+            "previousClose": 5328.41,
+            "change": -67.53,
+            "changePct": -1.27,
+            "date": "2026-12-09",
+            "asOf": "2026-12-10T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 733.78,
-            "previousClose": 724.63,
-            "change": 9.15,
-            "changePct": 1.26,
-            "date": "2026-12-10",
-            "asOf": "2026-12-10T06:32:40.000Z",
+            "price": 724.63,
+            "previousClose": 729.53,
+            "change": -4.9,
+            "changePct": -0.67,
+            "date": "2026-12-09",
+            "asOf": "2026-12-10T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "items": [
           {
-            "title": "‘카타르 월드컵 16강’ 벤투, 전북 현대 지휘봉 잡는다…2028년까지 계약",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmNU42U0RfcXZrSzVha3d0Y0VNVzNDRVdoa2pyakFVbzd0Z012Z2dZYlg3LTZ0MWc4bzFFaEo0U1h3Mkc0c3ZWWUgzUTN1Z3ExWUZyUkZydkFBbjA?oc=5",
-            "source": "경기일보",
-            "publishedAt": "2026-12-10T09:02:30.000Z"
+            "title": "환자들 맞는 주사액에 락스·세제 섞은 방사선사…“도주 우려”에 구속",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiT0JOMlJXUzBhdXBKNkpxaVJGWkJlVFFncFo5X2xoRVJ0OFV0VE54d25MeEt2cjRyRmpYczEwNmxHR2NPek1mRzF0Qm9pRlF3SVZnNnAzMF9BQQ?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-10T22:50:00.000Z"
           },
           {
-            "title": "북한, 연이틀 단거리 탄도미사일 도발…\"평양서 동해로 여러 발 발사\"",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GaUFiZ3Q2ZUNnZk1nTEFfQzdVNW1iUUJIT09YNUIyZWdJZWpiU0FLN2w1WnRseTN0OUFIZVFJdGFPN0hHSmlyQnhfa2tZMjJHalZ3c0NVTFo0bTJ4a3lDWERzM0tfUGc?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-12-10T08:24:00.000Z"
+            "title": "‘자비란 없다!’ 초반에 고전한 안세영, 미야자키 꺾고 57연승 질주!",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IdVZJME5Jc2piREU4LTlRSEh1NDY0a0F3VjJfdV9sSnpqakZiVlIzVkQtV19mV1FQQnNFSG1HZlN4Y1l0MGhFSTlHRHdqRkV6Tl9EeVFBTDhUZVdXQnAyUWl1a25tdw?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-12-10T22:42:00.000Z"
           },
           {
-            "title": "이 대통령, G20 참석·페루 공식 방문…핵심광물·방산 협력 강화",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5weTIwdGRuSGZjRk0tUkl4Y0drUnMyUzdpUVBiUHVxR1hSb29xbl9YUTl2dzdPZG9lcjJxNUhfdmFwUWRxZW1JQ3BKVTEyaXZ4MlRqZk9ZOHhBTVRVMUlCZHZBXzRxRmZ0a1BkcA?oc=5",
-            "source": "정책브리핑",
-            "publishedAt": "2026-12-10T08:11:17.000Z"
+            "title": "후티 공격에 파손된 사우디 랜드마크 리야드 킹덤타워",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlMZHh3QXZyallIeWl3LWJ6RjhocjFEMWlqN05tcW52SWVVRElhSTJSTnlFNVZsT3phZUZpUzU1eE1TVG15eVY0eU5NT2lodVVUUGZCazlqa3lnSjY3NG9fd2pBX0VoNlUtaEhZTXJJUGZITC1GUGNMdWNRcFkxSGRRa3VkeDlHV0dZdG9QWlJ3dWhVM1F5WUtR?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-10T22:41:23.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-10T09:14:12.179Z",
+      "updatedAt": "2026-12-10T23:12:18.796Z",
       "data": {
         "items": [
           {
-            "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-            "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+            "title": "Looking back at the career of American Pie singer Don McLean",
+            "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T07:27:46.000Z"
+            "publishedAt": "2026-12-10T22:16:10.000Z"
           },
           {
-            "title": "Indian state races to fight spread of deadly Nipah virus",
-            "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+            "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+            "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T07:08:53.000Z"
+            "publishedAt": "2026-12-10T21:51:00.000Z"
           },
           {
-            "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-            "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+            "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+            "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T06:07:39.000Z"
+            "publishedAt": "2026-12-10T21:05:53.000Z"
           }
         ]
       }
