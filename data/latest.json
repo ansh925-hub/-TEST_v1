@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-10T23:12:18.796Z",
+  "generatedAt": "2026-12-11T08:59:12.589Z",
   "date": "2026-12-11",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "city": "서울",
-        "temperature": 1.9,
-        "condition": "대체로 맑음",
-        "max": 6.6,
-        "min": 0.3,
-        "precipitationChance": 45
+        "temperature": 5.1,
+        "condition": "맑음",
+        "max": 6.9,
+        "min": 0.9,
+        "precipitationChance": 80
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "city": "서울",
-        "pm10": 32.8,
-        "pm10Grade": "보통",
-        "pm25": 32.1,
-        "pm25Grade": "보통"
+        "pm10": 14.3,
+        "pm10Grade": "좋음",
+        "pm25": 14,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "baseDate": "2026-12-10",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5260.88,
-            "previousClose": 5328.41,
-            "change": -67.53,
-            "changePct": -1.27,
-            "date": "2026-12-09",
-            "asOf": "2026-12-10T11:05:40.000Z",
+            "price": 5064.32,
+            "previousClose": 5351.09,
+            "change": -286.77,
+            "changePct": -5.36,
+            "date": "2026-12-11",
+            "asOf": "2026-12-11T06:32:30.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 724.63,
-            "previousClose": 729.53,
-            "change": -4.9,
-            "changePct": -0.67,
-            "date": "2026-12-09",
-            "asOf": "2026-12-10T11:05:40.000Z",
+            "price": 707.88,
+            "previousClose": 733.78,
+            "change": -25.9,
+            "changePct": -3.53,
+            "date": "2026-12-11",
+            "asOf": "2026-12-11T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "items": [
           {
-            "title": "환자들 맞는 주사액에 락스·세제 섞은 방사선사…“도주 우려”에 구속",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiT0JOMlJXUzBhdXBKNkpxaVJGWkJlVFFncFo5X2xoRVJ0OFV0VE54d25MeEt2cjRyRmpYczEwNmxHR2NPek1mRzF0Qm9pRlF3SVZnNnAzMF9BQQ?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-10T22:50:00.000Z"
-          },
-          {
-            "title": "‘자비란 없다!’ 초반에 고전한 안세영, 미야자키 꺾고 57연승 질주!",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IdVZJME5Jc2piREU4LTlRSEh1NDY0a0F3VjJfdV9sSnpqakZiVlIzVkQtV19mV1FQQnNFSG1HZlN4Y1l0MGhFSTlHRHdqRkV6Tl9EeVFBTDhUZVdXQnAyUWl1a25tdw?oc=5",
+            "title": "현대차 울산공장서 50대 직원 끼임 사고…병원 치료 중",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZnI2TEItQ1Y0Q1Jkc1UwWm8zakFWQmc5MHAyMTBsYnoya2ZxRmh0VEVmS3BMenAwVzduS0gtWnp5b3BUZ3FET01Qa0xjYVNVNEhXemxPUVR0LUU?oc=5",
             "source": "KBS 뉴스",
-            "publishedAt": "2026-12-10T22:42:00.000Z"
+            "publishedAt": "2026-12-11T08:35:00.000Z"
           },
           {
-            "title": "후티 공격에 파손된 사우디 랜드마크 리야드 킹덤타워",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnlMZHh3QXZyallIeWl3LWJ6RjhocjFEMWlqN05tcW52SWVVRElhSTJSTnlFNVZsT3phZUZpUzU1eE1TVG15eVY0eU5NT2lodVVUUGZCazlqa3lnSjY3NG9fd2pBX0VoNlUtaEhZTXJJUGZITC1GUGNMdWNRcFkxSGRRa3VkeDlHV0dZdG9QWlJ3dWhVM1F5WUtR?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-10T22:41:23.000Z"
+            "title": "‘푸틴과 함께 하는 한 해의 성과’ 무엇?···전쟁 지속 의지 보이는 푸틴에 국민은 “전쟁 언제 끝나나”",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSNVJBNUcyalJpWjBGbFhhMDMyTk9LTFpudWtna2dOYk95elY3X3hiUmJnU0UwQUc3aUxKRGZ5Q0VtbUttX284dzBRakQzVDB5Q21RdUppd3QtUQ?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-11T08:25:00.000Z"
+          },
+          {
+            "title": "한준호, 민주 의원들에 문자 “잘못된 부분 바로잡고, 책임 있게 소명”",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWi13NHpxMmtMSlc3TzZxbkVST2ZXc01vT1FybVMxajZuNkNiUWFlaTJYWWVtS2VPVnpIS29BYVIyVVptSTVlb1BSclJ6VjY2UHFpbkxQTVhKRFQ5WFR5T2QxUlJlNHF4amJJS21sSWV3NVQ4?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-11T08:11:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-10T23:12:18.796Z",
+      "updatedAt": "2026-12-11T08:59:12.589Z",
       "data": {
         "items": [
           {
-            "title": "Looking back at the career of American Pie singer Don McLean",
-            "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+            "title": "Cubans' mental health at breaking point as US blockade bites",
+            "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T22:16:10.000Z"
+            "publishedAt": "2026-12-11T06:03:06.000Z"
           },
           {
-            "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-            "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "title": "Africa's $10bn startup boom in question as firms close shop",
+            "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T21:51:00.000Z"
+            "publishedAt": "2026-12-11T04:57:17.000Z"
           },
           {
-            "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-            "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+            "title": "Who is Time Person of The Year Dario Amodei?",
+            "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-10T21:05:53.000Z"
+            "publishedAt": "2026-12-11T04:44:15.000Z"
           }
         ]
       }
