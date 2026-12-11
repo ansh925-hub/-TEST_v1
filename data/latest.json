@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-11T08:59:12.589Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T23:00:53.437Z",
+  "date": "2026-12-12",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "city": "서울",
-        "temperature": 5.1,
+        "temperature": -2.1,
         "condition": "맑음",
-        "max": 6.9,
-        "min": 0.9,
-        "precipitationChance": 80
+        "max": 4.8,
+        "min": -2.1,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "city": "서울",
-        "pm10": 14.3,
-        "pm10Grade": "좋음",
-        "pm25": 14,
-        "pm25Grade": "좋음"
+        "pm10": 47.8,
+        "pm10Grade": "보통",
+        "pm25": 46.7,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
-        "baseDate": "2026-12-10",
+        "baseDate": "2026-12-11",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1322.24
+            "krw": 1325.5
           },
           "JPY": {
             "unit": 100,
-            "krw": 820.25
+            "krw": 822.27
           },
           "EUR": {
             "unit": 1,
-            "krw": 1435.3
+            "krw": 1434.2
           },
           "CNY": {
             "unit": 1,
-            "krw": 198.17
+            "krw": 198.41
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7046.57,
-            "previousClose": 7258.07,
-            "change": -211.5,
-            "changePct": -2.91,
-            "date": "2026-12-10",
-            "asOf": "2026-12-10T21:26:47.000Z",
+            "price": 7066.17,
+            "previousClose": 7046.57,
+            "change": 19.6,
+            "changePct": 0.28,
+            "date": "2026-12-11",
+            "asOf": "2026-12-11T21:39:52.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 25980.12,
-            "previousClose": 26852.44,
-            "change": -872.32,
-            "changePct": -3.25,
-            "date": "2026-12-10",
-            "asOf": "2026-12-10T22:15:59.000Z",
+            "price": 26312.85,
+            "previousClose": 25980.12,
+            "change": 332.73,
+            "changePct": 1.28,
+            "date": "2026-12-11",
+            "asOf": "2026-12-11T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5064.32,
-            "previousClose": 5351.09,
-            "change": -286.77,
-            "changePct": -5.36,
-            "date": "2026-12-11",
-            "asOf": "2026-12-11T06:32:30.000Z",
+            "price": 5351.09,
+            "previousClose": 5260.88,
+            "change": 90.21,
+            "changePct": 1.71,
+            "date": "2026-12-10",
+            "asOf": "2026-12-11T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 707.88,
-            "previousClose": 733.78,
-            "change": -25.9,
-            "changePct": -3.53,
-            "date": "2026-12-11",
-            "asOf": "2026-12-11T06:33:00.000Z",
+            "price": 733.78,
+            "previousClose": 724.63,
+            "change": 9.15,
+            "changePct": 1.26,
+            "date": "2026-12-10",
+            "asOf": "2026-12-11T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "items": [
           {
-            "title": "현대차 울산공장서 50대 직원 끼임 사고…병원 치료 중",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12ZnI2TEItQ1Y0Q1Jkc1UwWm8zakFWQmc5MHAyMTBsYnoya2ZxRmh0VEVmS3BMenAwVzduS0gtWnp5b3BUZ3FET01Qa0xjYVNVNEhXemxPUVR0LUU?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-12-11T08:35:00.000Z"
+            "title": "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xWldlMWR5clUxYk9USXpNQWx2SDJkSFFQZFNicm1OV09yRUVOTW9NaTBHMEtNM21DWEcwR3Vsbng4QXQyRllTaEdvVktjSHRwNTNVVzJPX0hVVV9NSlNUYmJ0bDlkU1k?oc=5",
+            "source": "연합뉴스TV",
+            "publishedAt": "2026-12-11T22:44:00.000Z"
           },
           {
-            "title": "‘푸틴과 함께 하는 한 해의 성과’ 무엇?···전쟁 지속 의지 보이는 푸틴에 국민은 “전쟁 언제 끝나나”",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSNVJBNUcyalJpWjBGbFhhMDMyTk9LTFpudWtna2dOYk95elY3X3hiUmJnU0UwQUc3aUxKRGZ5Q0VtbUttX284dzBRakQzVDB5Q21RdUppd3QtUQ?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-11T08:25:00.000Z"
+            "title": "[수면의 미래①] 한국인 건강 관심 1위 '수면'…하루 6.3시간에 그친 잠",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhTm40SVAxV3diVmtDd0MxZktVRlV4NnNrbUNuQkV5ZXo3bUE1NFUxUk8xOC1SUXNLb2hqb1R6eVdkRF9fNXdzRzVUc1BmNy1xVHBpNGtlODZRNEF6ZGd3N0wzSFd3YllpdGx4bDk5Yw?oc=5",
+            "source": "케이트렌디뉴스",
+            "publishedAt": "2026-12-11T22:41:59.000Z"
           },
           {
-            "title": "한준호, 민주 의원들에 문자 “잘못된 부분 바로잡고, 책임 있게 소명”",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWi13NHpxMmtMSlc3TzZxbkVST2ZXc01vT1FybVMxajZuNkNiUWFlaTJYWWVtS2VPVnpIS29BYVIyVVptSTVlb1BSclJ6VjY2UHFpbkxQTVhKRFQ5WFR5T2QxUlJlNHF4amJJS21sSWV3NVQ4?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-11T08:11:00.000Z"
+            "title": "AI 문명 기반도 바다에…해수부 직원이 쓴 해저케이블 교양서",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Z3haSG1HUWdkOW15LWV4dVl4Nk1kcTlrNFZnVWg3S1NRb3NPSDlJcEd2ajJWTHlxblBIQ3I3X0VnNlRTa28wdTB2UTA1ZTBiZjUycXRHcDZkZFnSAWBBVV95cUxPSXdQSUxWVFhqUHNHem1VYklMdGlEZVhuSm9GUW5NMGt0cDBWMGpVRC1lcGN5Y0VnSDAwT1JqMldRSXRpWU9vbW1PYTZ3RE9tdEFoX19SajFJOFpSVnhBRkM?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-11T22:30:01.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-11T08:59:12.589Z",
+      "updatedAt": "2026-12-11T23:00:53.437Z",
       "data": {
         "items": [
           {
-            "title": "Cubans' mental health at breaking point as US blockade bites",
-            "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+            "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+            "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-11T06:03:06.000Z"
+            "publishedAt": "2026-12-11T22:21:56.000Z"
           },
           {
-            "title": "Africa's $10bn startup boom in question as firms close shop",
-            "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+            "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+            "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-11T04:57:17.000Z"
+            "publishedAt": "2026-12-11T22:08:16.000Z"
           },
           {
-            "title": "Who is Time Person of The Year Dario Amodei?",
-            "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-11T04:44:15.000Z"
+            "publishedAt": "2026-12-11T20:56:01.000Z"
           }
         ]
       }
