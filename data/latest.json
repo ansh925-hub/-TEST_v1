@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-11T23:00:53.437Z",
+  "generatedAt": "2026-12-12T08:51:03.092Z",
   "date": "2026-12-12",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "city": "서울",
-        "temperature": -2.1,
-        "condition": "맑음",
-        "max": 4.8,
-        "min": -2.1,
+        "temperature": 3.9,
+        "condition": "구름 조금",
+        "max": 5.3,
+        "min": -2.2,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "city": "서울",
-        "pm10": 47.8,
+        "pm10": 30.7,
         "pm10Grade": "보통",
-        "pm25": 46.7,
-        "pm25Grade": "나쁨"
+        "pm25": 30.2,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "baseDate": "2026-12-11",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "items": [
           {
@@ -84,17 +84,17 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5351.09,
-            "previousClose": 5260.88,
-            "change": 90.21,
-            "changePct": 1.71,
-            "date": "2026-12-10",
+            "price": 5064.32,
+            "previousClose": 5351.09,
+            "change": -286.77,
+            "changePct": -5.36,
+            "date": "2026-12-11",
             "asOf": "2026-12-11T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -102,11 +102,11 @@
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 733.78,
-            "previousClose": 724.63,
-            "change": 9.15,
-            "changePct": 1.26,
-            "date": "2026-12-10",
+            "price": 707.88,
+            "previousClose": 733.78,
+            "change": -25.9,
+            "changePct": -3.53,
+            "date": "2026-12-11",
             "asOf": "2026-12-11T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "items": [
           {
-            "title": "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xWldlMWR5clUxYk9USXpNQWx2SDJkSFFQZFNicm1OV09yRUVOTW9NaTBHMEtNM21DWEcwR3Vsbng4QXQyRllTaEdvVktjSHRwNTNVVzJPX0hVVV9NSlNUYmJ0bDlkU1k?oc=5",
+            "title": "[단독]‘박사논문 표절 의혹’ 홍익표 “사실인데, 인용출처 미표기”…野 “이중잣대, 장관 결격사유”",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ubzh1Q09GclJpZ0hwQmdJUFlRLThRb3ZlUER1Z19DNlFtYjhmbS02VlMzWGpucUNHUmJXMFhMWTRZRTNJRC1NS3NSelc4M2Z0?oc=5",
+            "source": "문화일보",
+            "publishedAt": "2026-12-12T08:30:45.000Z"
+          },
+          {
+            "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWFpnQXdGNVBiTXFLMjAzTTYyS09XdFBqWEE5dTEzemhrd1dYV1pvalhneVpadUlxX0dtdjA5ZGpVdllfWHpsZGI0QjJPYkJ3MTJNa0U4ZDRHX1BaX3ljY1ZZUUpjWDA?oc=5",
             "source": "연합뉴스TV",
-            "publishedAt": "2026-12-11T22:44:00.000Z"
+            "publishedAt": "2026-12-12T08:21:00.000Z"
           },
           {
-            "title": "[수면의 미래①] 한국인 건강 관심 1위 '수면'…하루 6.3시간에 그친 잠",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhTm40SVAxV3diVmtDd0MxZktVRlV4NnNrbUNuQkV5ZXo3bUE1NFUxUk8xOC1SUXNLb2hqb1R6eVdkRF9fNXdzRzVUc1BmNy1xVHBpNGtlODZRNEF6ZGd3N0wzSFd3YllpdGx4bDk5Yw?oc=5",
-            "source": "케이트렌디뉴스",
-            "publishedAt": "2026-12-11T22:41:59.000Z"
-          },
-          {
-            "title": "AI 문명 기반도 바다에…해수부 직원이 쓴 해저케이블 교양서",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80Z3haSG1HUWdkOW15LWV4dVl4Nk1kcTlrNFZnVWg3S1NRb3NPSDlJcEd2ajJWTHlxblBIQ3I3X0VnNlRTa28wdTB2UTA1ZTBiZjUycXRHcDZkZFnSAWBBVV95cUxPSXdQSUxWVFhqUHNHem1VYklMdGlEZVhuSm9GUW5NMGt0cDBWMGpVRC1lcGN5Y0VnSDAwT1JqMldRSXRpWU9vbW1PYTZ3RE9tdEFoX19SajFJOFpSVnhBRkM?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-11T22:30:01.000Z"
+            "title": "[책으로 만나는 의학] 잘라낸 팔에서 통증을 느끼는 남자…‘환상통’은 왜 생길까",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MEd3M0NtV3FkQXhsZEMzNl9Vd3NibVlzOW43S21aMG5nNWg3dDhmTWl6Wm01aWt1R2JoUmVUQkVmQTJ6aS1GeVZIb3RzdUw4d0p1LVVDZ2NpMk5EN1o0YUtoaEdjRGM?oc=5",
+            "source": "헬스코리아뉴스",
+            "publishedAt": "2026-12-12T08:15:15.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-11T23:00:53.437Z",
+      "updatedAt": "2026-12-12T08:51:03.092Z",
       "data": {
         "items": [
           {
-            "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-            "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-11T22:21:56.000Z"
+            "publishedAt": "2026-12-12T07:42:08.000Z"
+          },
+          {
+            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-12T07:37:42.000Z"
           },
           {
             "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
             "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-11T22:08:16.000Z"
-          },
-          {
-            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-            "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-11T20:56:01.000Z"
+            "publishedAt": "2026-12-12T06:02:14.000Z"
           }
         ]
       }
