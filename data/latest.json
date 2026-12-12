@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-12T08:51:03.092Z",
-  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T22:58:13.558Z",
+  "date": "2026-12-13",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "city": "서울",
-        "temperature": 3.9,
-        "condition": "구름 조금",
-        "max": 5.3,
-        "min": -2.2,
-        "precipitationChance": 0
+        "temperature": 0.3,
+        "condition": "대체로 맑음",
+        "max": 6.2,
+        "min": 0.2,
+        "precipitationChance": 23
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "city": "서울",
-        "pm10": 30.7,
-        "pm10Grade": "보통",
-        "pm25": 30.2,
+        "pm10": 28.4,
+        "pm10Grade": "좋음",
+        "pm25": 28.3,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "baseDate": "2026-12-11",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "items": [
           {
-            "title": "[단독]‘박사논문 표절 의혹’ 홍익표 “사실인데, 인용출처 미표기”…野 “이중잣대, 장관 결격사유”",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ubzh1Q09GclJpZ0hwQmdJUFlRLThRb3ZlUER1Z19DNlFtYjhmbS02VlMzWGpucUNHUmJXMFhMWTRZRTNJRC1NS3NSelc4M2Z0?oc=5",
-            "source": "문화일보",
-            "publishedAt": "2026-12-12T08:30:45.000Z"
+            "title": "흐린 일요일, 남부·제주에 비… 강원 산지엔 ‘습하고 무거운 눈’ 최대 30㎝",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWjIxY2E1eFk4VjBQRFVmUFpBdkp0NEVSZllPWHdMYjdneUltRWlkcmJYUTQzQjBEYWRtNnJobnUxb0FHQktCZVpzVW1ITVpYNFNUTEpxajBYd2pZSTF4bXR5Q3p2UlNETWszbEJ2Z1l3Zw?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-12T22:44:00.000Z"
           },
           {
-            "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWFpnQXdGNVBiTXFLMjAzTTYyS09XdFBqWEE5dTEzemhrd1dYV1pvalhneVpadUlxX0dtdjA5ZGpVdllfWHpsZGI0QjJPYkJ3MTJNa0U4ZDRHX1BaX3ljY1ZZUUpjWDA?oc=5",
+            "title": "코트 곁에서 본 '최강' 안세영…이현일 코치가 짚은 독주의 비결",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqZlJuOE95Q0s0YnJwMU1wN0c0c0ZxRVRmWHR2RGRRYzhmdTJoZTZkTnliVmhTam1NdDctb1p2SEN0WHZxVkZPVUNBaTdCODR5b1JldWlLNWlHcVnSAWBBVV95cUxPY2JnaXJSV3ZrMEN1aV9WZkN5R05xNUlpU2luejl5ejlDd1ZadWxnVV9qMEJHNXcxdmt6V0xxT3YxMVg5a19QcUsxc3pnTEg0dHMySk1Ba2JIYXFVZl9vY1c?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-12T22:00:00.000Z"
+          },
+          {
+            "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTY01DS2tseXBXX2REWnZCU19hVWtNeG1YTzl5YVgwZzhDWUladXZjN19iWXF5TUlZUy1VbW0wcDg1eGd5bHpzcnhhb2I5U2RvRzVnNnZWQ09Ha2MtOHhZaDBhMGVtdms?oc=5",
             "source": "연합뉴스TV",
-            "publishedAt": "2026-12-12T08:21:00.000Z"
-          },
-          {
-            "title": "[책으로 만나는 의학] 잘라낸 팔에서 통증을 느끼는 남자…‘환상통’은 왜 생길까",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84MEd3M0NtV3FkQXhsZEMzNl9Vd3NibVlzOW43S21aMG5nNWg3dDhmTWl6Wm01aWt1R2JoUmVUQkVmQTJ6aS1GeVZIb3RzdUw4d0p1LVVDZ2NpMk5EN1o0YUtoaEdjRGM?oc=5",
-            "source": "헬스코리아뉴스",
-            "publishedAt": "2026-12-12T08:15:15.000Z"
+            "publishedAt": "2026-12-12T21:58:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-12T08:51:03.092Z",
+      "updatedAt": "2026-12-12T22:58:13.558Z",
       "data": {
         "items": [
           {
-            "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+            "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T07:42:08.000Z"
+            "publishedAt": "2026-12-12T21:08:28.000Z"
           },
           {
-            "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+            "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+            "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T07:37:42.000Z"
+            "publishedAt": "2026-12-12T19:36:43.000Z"
           },
           {
-            "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-            "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+            "title": "Belgium's prime minister resigns after failed budget negotiations",
+            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T06:02:14.000Z"
+            "publishedAt": "2026-12-12T19:03:04.000Z"
           }
         ]
       }
