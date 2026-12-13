@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-12T22:58:13.558Z",
+  "generatedAt": "2026-12-13T08:59:11.515Z",
   "date": "2026-12-13",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "city": "서울",
-        "temperature": 0.3,
-        "condition": "대체로 맑음",
-        "max": 6.2,
-        "min": 0.2,
-        "precipitationChance": 23
+        "temperature": 5.3,
+        "condition": "구름 조금",
+        "max": 5.7,
+        "min": 0.1,
+        "precipitationChance": 51
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "city": "서울",
-        "pm10": 28.4,
+        "pm10": 21.1,
         "pm10Grade": "좋음",
-        "pm25": 28.3,
+        "pm25": 20,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "baseDate": "2026-12-11",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "items": [
           {
-            "title": "흐린 일요일, 남부·제주에 비… 강원 산지엔 ‘습하고 무거운 눈’ 최대 30㎝",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWjIxY2E1eFk4VjBQRFVmUFpBdkp0NEVSZllPWHdMYjdneUltRWlkcmJYUTQzQjBEYWRtNnJobnUxb0FHQktCZVpzVW1ITVpYNFNUTEpxajBYd2pZSTF4bXR5Q3p2UlNETWszbEJ2Z1l3Zw?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-12T22:44:00.000Z"
+            "title": "월드투어 파이널스 2026: 김원호-서승재, 천보양-류이 꺾고 남자 복식 2연패 달성 – 결승전 결과",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFpvOXdzX25sMHFpdEVLRHZtYk0td0JPbm9RNVByRElXal9tT2dQME4zbDZQUzRFbEI5Q21kZmhFcVctTUp0dDhzV2ZHQjhhMkI4QkZCRmRPMFkwOEJKa2xrQkJJcnBEM25VdmZLbU55Qm0xQUV1cUt2eTFzS2JXTFlfY3NBdkNibjhwamZsMHZyVUwyNC1tUmVUaG4tTEtuY2dkQU1iWWlhcTlHZzdMWWNBVnlET2lSNHVqRFdiUE1BQzg?oc=5",
+            "source": "Olympic Channel",
+            "publishedAt": "2026-12-13T08:39:50.000Z"
           },
           {
-            "title": "코트 곁에서 본 '최강' 안세영…이현일 코치가 짚은 독주의 비결",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqZlJuOE95Q0s0YnJwMU1wN0c0c0ZxRVRmWHR2RGRRYzhmdTJoZTZkTnliVmhTam1NdDctb1p2SEN0WHZxVkZPVUNBaTdCODR5b1JldWlLNWlHcVnSAWBBVV95cUxPY2JnaXJSV3ZrMEN1aV9WZkN5R05xNUlpU2luejl5ejlDd1ZadWxnVV9qMEJHNXcxdmt6V0xxT3YxMVg5a19QcUsxc3pnTEg0dHMySk1Ba2JIYXFVZl9vY1c?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-12T22:00:00.000Z"
+            "title": "밤사이 전국 대부분 비…강원 산지 최대 40cm 대설",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcnZqaE5QdW82VHZ0UFoyNVdFNmszdWdac3pJeDBNY0dDcGZiVmYya1JnMThQYXA0MkdZNWNDLXZOdGlNeE1oN1FCenRXOV9GSU5xMFdOV0twWHc?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-12-13T08:23:00.000Z"
           },
           {
-            "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTY01DS2tseXBXX2REWnZCU19hVWtNeG1YTzl5YVgwZzhDWUladXZjN19iWXF5TUlZUy1VbW0wcDg1eGd5bHpzcnhhb2I5U2RvRzVnNnZWQ09Ha2MtOHhZaDBhMGVtdms?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-12-12T21:58:00.000Z"
+            "title": "마윈처럼 AI 기업도 철퇴?…中상하이 당서기 숙청 뒤 'AI 갈등'",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1OFZySFpDSDlGNnN6MExRR0kwTHRhVnF0ZmFtbGs1eC1HMFJPaW4xYlJaNU5pdGZ0aFBiZUNleWp6VUNaZ0ZlVEFMZ3ktMkFacXJ4NTRLTF9CWGxyNWFEd3ZvNGJfbExvZHNLcTZrV25USzQ?oc=5",
+            "source": "마켓인",
+            "publishedAt": "2026-12-13T08:21:18.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-12T22:58:13.558Z",
+      "updatedAt": "2026-12-13T08:59:11.515Z",
       "data": {
         "items": [
           {
-            "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "title": "What we know about the deadly Serbia factory blast",
+            "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T21:08:28.000Z"
+            "publishedAt": "2026-12-13T06:34:05.000Z"
           },
           {
-            "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-            "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+            "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+            "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T19:36:43.000Z"
+            "publishedAt": "2026-12-13T04:13:21.000Z"
           },
           {
-            "title": "Belgium's prime minister resigns after failed budget negotiations",
-            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+            "title": "Escaped tiger recaptured alive in India after a week on loose",
+            "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-12T19:03:04.000Z"
+            "publishedAt": "2026-12-13T02:25:54.000Z"
           }
         ]
       }
