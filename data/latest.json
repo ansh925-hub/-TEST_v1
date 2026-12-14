@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-13T22:59:24.775Z",
+  "generatedAt": "2026-12-14T09:39:49.133Z",
   "date": "2026-12-14",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "city": "서울",
-        "temperature": 4.4,
+        "temperature": 4.6,
         "condition": "구름 조금",
-        "max": 6.5,
-        "min": 1.9,
+        "max": 7.2,
+        "min": 3,
         "precipitationChance": 57
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "city": "서울",
-        "pm10": 3.1,
+        "pm10": 8.1,
         "pm10Grade": "좋음",
-        "pm25": 3.1,
+        "pm25": 7.6,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "baseDate": "2026-12-11",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5064.32,
-            "previousClose": 5351.09,
-            "change": -286.77,
-            "changePct": -5.36,
-            "date": "2026-12-11",
-            "asOf": "2026-12-11T11:05:40.000Z",
+            "price": 5131.24,
+            "previousClose": 5064.32,
+            "change": 66.92,
+            "changePct": 1.32,
+            "date": "2026-12-14",
+            "asOf": "2026-12-14T06:32:20.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 707.88,
-            "previousClose": 733.78,
-            "change": -25.9,
-            "changePct": -3.53,
-            "date": "2026-12-11",
-            "asOf": "2026-12-11T11:05:40.000Z",
+            "price": 734.17,
+            "previousClose": 707.88,
+            "change": 26.29,
+            "changePct": 3.71,
+            "date": "2026-12-14",
+            "asOf": "2026-12-14T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "items": [
           {
-            "title": "강원 산지 최대 30㎝ 폭설…동해안·남부엔 비",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hX0Z5eTJTTThJbUM1SFBmQk1pdHJQbnFBRDlWa3ZXeVdqU29NUllreDV0TE1iZ0E0YTRia29CaTFwU2VDV0ZIbHZKUVBBaVQ1YUFsQzBvMWU4dw?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-13T22:31:00.000Z"
+            "title": "여론 역행하며 한준호 임명 강행한 이 대통령, 후폭풍 클 듯",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-14T09:16:00.000Z"
           },
           {
-            "title": "루게릭병 조기진단·치료 실마리 찾았다…핵심 단백질 ‘KCC2’ 주목",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54Y0VhSUotU09zQXM4NmpSbXcxNHNGMl9jSS1JSVlaX3hfX0MxS1BINnM5YmR6Vmk4TV9pa1A5QmV0QmpZOWdZMzlYMHBUZUplV2lfTEtMQVFEeU41YS0wMS1tR0wta1k?oc=5",
-            "source": "헬스코리아뉴스",
-            "publishedAt": "2026-12-13T22:30:50.000Z"
+            "title": "에픽게임즈, ‘언리얼 엔진 5.9’ 출시… AI로 반복 작업 자동화",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZfb0xDX1ExakdJdXdNUHJpeW1aal9xUWRidjA2Qkx3X1B3OEVBM1d3RURRUURtbkVXN2lCalZYR2k0UW4zYkI0RmtZbk5pTjIxYjJJM1p6OUo1Q25KTUNXQ0VSeHZQbk1XcXFTS24yTXhqdkdDNTBoVGlRZVJxYi1R?oc=5",
+            "source": "Chosunbiz",
+            "publishedAt": "2026-12-14T08:53:00.000Z"
           },
           {
-            "title": "아역 흡연·외설 대사 품은 '천천히 강렬하게'에 대한 고민 [IZE 포커스]",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oQ3hCM3RuQXZVRTBWVjdsNDFNTWJ5bEV1c18yaVlwQTl0S0NsSkNJaXo2Z004REltdTlmUGZkMzE0bFoxcUNJMWlfbk1QdG15bnZXUURoSlRHUkJhVTdYRXhVaFBrcUswSFZ0STBHYnJrNEXSAXhBVV95cUxQQVlvSHRNNGJsTXF3Znh6MnI5VTFfOVZCNTVVLWs5RzhNN0FIUGEwNTBPVEdHY1JGWlVRNm1JQktockd5TF9yXzVXRjZoemxoRHdZeGoyNHJlYVR4bFNfNy1Tc2NKYUdkaFBBaFFLZXpxY2dCRVczeTU?oc=5",
-            "source": "머니투데이",
-            "publishedAt": "2026-12-13T22:30:00.000Z"
+            "title": "전국 법대 교수 182명도 성명... \"대법원장 탄핵, 공정한 재판 헌법가치 위협\"",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWl6c1ZsMU9Yb0NNM1ozWHNFZTNWRHZzeWd6SFItMlZBQUgxck9NSlZzV2VlQVRLUldTZG1TcDhoRmpqaGdtOEY5WE4zdmVoMzJNcEhFbExzYXg4RmlNNGF5QWZPN2ktSmNobXZKNzR0N0lOeFNoMWt6d2s0YVM0RGdvd3FSX28?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-12-14T08:52:56.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-13T22:59:24.775Z",
+      "updatedAt": "2026-12-14T09:39:49.133Z",
       "data": {
         "items": [
           {
-            "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-13T20:59:41.000Z"
+            "publishedAt": "2026-12-14T09:15:49.000Z"
           },
           {
-            "title": "Journey drummer Deen Castronovo dies aged 62",
-            "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+            "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+            "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-13T20:10:42.000Z"
+            "publishedAt": "2026-12-14T07:54:07.000Z"
           },
           {
-            "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-            "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+            "title": "Race to find survivors as dozens feared trapped in India coal mine",
+            "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-13T19:22:18.000Z"
+            "publishedAt": "2026-12-14T06:57:45.000Z"
           }
         ]
       }
