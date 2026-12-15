@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-14T23:14:58.931Z",
+  "generatedAt": "2026-12-15T09:02:22.039Z",
   "date": "2026-12-15",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "city": "서울",
-        "temperature": 3.4,
-        "condition": "흐림",
-        "max": 6.9,
-        "min": 3.4,
-        "precipitationChance": 12
+        "temperature": 6.7,
+        "condition": "구름 조금",
+        "max": 7.7,
+        "min": 3.5,
+        "precipitationChance": 8
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "city": "서울",
-        "pm10": 12.2,
+        "pm10": 16.5,
         "pm10Grade": "좋음",
-        "pm25": 11.1,
-        "pm25Grade": "좋음"
+        "pm25": 15.6,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "baseDate": "2026-12-14",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5064.32,
-            "previousClose": 5351.09,
-            "change": -286.77,
-            "changePct": -5.36,
-            "date": "2026-12-11",
-            "asOf": "2026-12-14T11:05:40.000Z",
+            "price": 5010.04,
+            "previousClose": 5131.24,
+            "change": -121.2,
+            "changePct": -2.36,
+            "date": "2026-12-15",
+            "asOf": "2026-12-15T06:32:30.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 707.88,
-            "previousClose": 733.78,
-            "change": -25.9,
-            "changePct": -3.53,
-            "date": "2026-12-11",
-            "asOf": "2026-12-14T11:05:40.000Z",
+            "price": 740.52,
+            "previousClose": 734.17,
+            "change": 6.35,
+            "changePct": 0.86,
+            "date": "2026-12-15",
+            "asOf": "2026-12-15T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "items": [
           {
-            "title": "[오늘의 운세] 2026년 12월15일 화요일",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14aEUzZVFxU2tQYXloQ3hFYnJmQnVzdmpJT2F4blBvcUROaUZTWW9FVGFic2JrUUxaMkZYdWhQd2tZMGhna21FU2dMUzVZRzBIR1pubGE2cV9oQQ?oc=5",
-            "source": "농민신문",
-            "publishedAt": "2026-12-14T23:01:26.000Z"
+            "title": "[사진] 겨울 밤하늘 수놓은 쌍둥이자리 유성우",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPY0dpUmMyQnNUb3VnWkRNSE5SZFgtVTdzNHZUb1EzUjNrSlQ2dVEyRktyR2c4VlFfSFdyNlFuQ3VJdEgwbVAxRVFSekdUNWtWVjlUU1NJdlRLOExITE5TR2xDcVF5bERMbUhr?oc=5",
+            "source": "서울뉴스통신",
+            "publishedAt": "2026-12-15T08:30:20.000Z"
           },
           {
-            "title": "아이돌 출신 커플 탄생...김종현·이현주 열애 공식 인정",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zTG5PU1c5ZFlBTTlIRi1ndHpsYUFjc3VSeXhkU3BVTWFYN2pwendmSFBNaTFRUkpLaEw3NU13dE5Ybm5mRHFkaDRfSW5wTzA4ZE1TVFBzc3JmbWs?oc=5",
-            "source": "경기일보",
-            "publishedAt": "2026-12-14T22:37:13.000Z"
+            "title": "\"혈당만 낮추는 치료는 옛말\" 당뇨병 치료법이 달라졌다",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tYVIwd2FrMXl5cjE5V0RQdUZzV0MzTXdQYmtNWFJuQ1dxX2QxWDE1VXhqUFlleDdzcWpPUXFPV2JtdlJZYTZUcDR5My1UdmhCZjFTeF80QzJZM1AyRUlha3U1dDNhdG9kNUHSAW9BVV95cUxNSF92TXc4NWtwdjFxRkpoWTR6NFRxT1dlOU9ndmtrSVhSUU9SWEVVTGtsRC0tMExUazVVcHlobDk4Yk1ZZ3Fzalc0cVpvVUVxMEVSS19ick5fM2RheGtEbW9kV2ttLUdRcG9HZ1owZFk?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-15T08:19:00.000Z"
           },
           {
-            "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 키워”",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BaGo1Z0tFcF9GQ2x0dTdwdDZVRUhoRV9Yc0tQcXQtbVZaTTVESkRCVmFQUWU3WERLX1FkbElXU3A5Y1VmMmFlc3ZRVDZmV01YZ1JOclozQ1FmbldMeF84VFVFS0VZOGx0VFA2QmZUdw?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-14T22:16:00.000Z"
+            "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-15T08:15:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-14T23:14:58.931Z",
+      "updatedAt": "2026-12-15T09:02:22.039Z",
       "data": {
         "items": [
           {
-            "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-            "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+            "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-14T22:25:15.000Z"
+            "publishedAt": "2026-12-15T08:08:27.000Z"
           },
           {
-            "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-            "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+            "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+            "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-14T22:17:46.000Z"
+            "publishedAt": "2026-12-15T07:53:41.000Z"
           },
           {
-            "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+            "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+            "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-14T19:37:42.000Z"
+            "publishedAt": "2026-12-15T07:53:08.000Z"
           }
         ]
       }
