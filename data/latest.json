@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-16T07:58:01.566Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T22:29:57.580Z",
+  "date": "2026-12-17",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "city": "서울",
-        "temperature": 4.9,
-        "condition": "강한 이슬비",
-        "max": 5.3,
-        "min": 3.4,
+        "temperature": 3.3,
+        "condition": "대체로 맑음",
+        "max": 5.4,
+        "min": 2.9,
         "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "city": "서울",
-        "pm10": 17.1,
+        "pm10": 3.8,
         "pm10Grade": "좋음",
-        "pm25": 16.4,
-        "pm25Grade": "보통"
+        "pm25": 3.7,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
-        "baseDate": "2026-12-15",
+        "baseDate": "2026-12-16",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1341.55
+            "krw": 1351.5
           },
           "JPY": {
             "unit": 100,
-            "krw": 827.91
+            "krw": 834.21
           },
           "EUR": {
             "unit": 1,
-            "krw": 1439.88
+            "krw": 1446.65
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.27
+            "krw": 201.36
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 6984.58,
-            "previousClose": 7066.17,
-            "change": -81.59,
-            "changePct": -1.15,
-            "date": "2026-12-14",
-            "asOf": "2026-12-15T21:34:59.000Z",
+            "price": 6974.08,
+            "previousClose": 6893.46,
+            "change": 80.62,
+            "changePct": 1.17,
+            "date": "2026-12-16",
+            "asOf": "2026-12-16T21:36:38.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 25951.63,
-            "previousClose": 26312.85,
-            "change": -361.22,
-            "changePct": -1.37,
-            "date": "2026-12-14",
-            "asOf": "2026-12-15T22:15:59.000Z",
+            "price": 26252.68,
+            "previousClose": 25728.48,
+            "change": 524.2,
+            "changePct": 2.04,
+            "date": "2026-12-16",
+            "asOf": "2026-12-16T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5039.69,
+            "price": 5010.04,
             "previousClose": 5131.24,
-            "change": -91.55,
-            "changePct": -1.78,
-            "date": "2026-12-16",
-            "asOf": "2026-12-16T06:30:40.000Z",
+            "change": -121.2,
+            "changePct": -2.36,
+            "date": "2026-12-15",
+            "asOf": "2026-12-16T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 732.52,
+            "price": 740.52,
             "previousClose": 734.17,
-            "change": -1.65,
-            "changePct": -0.22,
-            "date": "2026-12-16",
-            "asOf": "2026-12-16T06:33:00.000Z",
+            "change": 6.35,
+            "changePct": 0.86,
+            "date": "2026-12-15",
+            "asOf": "2026-12-16T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "items": [
           {
-            "title": "‘프래그마타’, 출시 8개월 만에 3백만 장 돌파",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KODJHOHZzZ3ROcUhZdUhQOEZ0cWdud3NZdWVGYUEwc2dnMGxFaXk1ZmNqN1RZSTlrZllfWnJPYWdlOGNlcVFxWkpFUldZTXdWalo5S3Zqd1NVQ2ZSNFFDblF0V0lGTklmaUVTTw?oc=5",
-            "source": "경향게임스",
-            "publishedAt": "2026-12-16T07:34:49.000Z"
+            "title": "운동 따로 안했는데 근력 좋아졌다…`이것` 매일 10g씩 먹었더니 [매일비타민]",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOZ1VyZERVRVhXN0h3LXJlZ2hYVzVjTnhtWVFRVjJ6azg5TWQ3WGVYTUdMNTBkVmduaGI0bXVCWFdUZkF0cEY2UjRvU1BweXJsTUNVY2RNZE9WQXJYUG1kNXR3?oc=5",
+            "source": "매일신문",
+            "publishedAt": "2026-12-16T21:57:40.000Z"
           },
           {
-            "title": "민주, UN ’조희대 탄핵 우려’에 답신…“헌재 최종 결정 존중할 것“",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lZTNPNVZjRWJNNGR3aXJWa2ZmYUp2a2NyMEpLaUU2SFJFaXFpOWlPRW5xcldqdlpjOFZsWTh4OHo5WWtRS3h1cWNQdHZwdzhWd18zNUJnRmxZOXd4aXJyMER4LWpfQnM?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-12-16T07:24:00.000Z"
+            "title": "시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5",
+            "source": "VOA 한국어 홈페이지",
+            "publishedAt": "2026-12-16T21:47:20.000Z"
           },
           {
-            "title": "우크라·러시아 포로 1000명 교환한 날···트럼프, 젤렌스키에 사실상 ‘퇴진’ 압박",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WQTZvSGtIM1R6WUtRdkx3dWNoR1FpZW15Q216Tmxwc0U3WmVwb0hvZUFhakJOOTFkRTRuY0xRLWMtaGtjdWtZcUQ3bWdsaDdsbkxBUHdGZXJCUdIBX0FVX3lxTFBTbXBrUllGTVN6c2xtSWsyejNZQ09aU1JXUW11V0RyZmR4bkg1dUEyazBaeDI0ZkJKeUJRaXF3YXNJbGVKLTZzSi1NUHo5WmNQUEozc3lkOUZXcGtRNEhN?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-16T07:03:00.000Z"
+            "title": "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0emJCbHkyQi1VVVAtX3l0NmVWWkdoY1ZmV05fUTZKTWlqZXdZNmJHajZGbjV0V3dsSGwxV1NkQTVPeFhjckhEc3RBMXY1X05aZDFleDc3dUZmYmVpMV83UDJjNmtvWEpkSzBSTGhDYUc?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-16T21:21:43.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-16T07:58:01.566Z",
+      "updatedAt": "2026-12-16T22:29:57.580Z",
       "data": {
         "items": [
           {
-            "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-            "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "title": "Latvian security guard jailed for spying for Russia",
+            "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T05:53:15.000Z"
+            "publishedAt": "2026-12-16T22:15:30.000Z"
           },
           {
-            "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-            "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+            "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+            "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T04:54:22.000Z"
+            "publishedAt": "2026-12-16T21:50:42.000Z"
           },
           {
-            "title": "G20 exposes rifts between Trump and allies on Russia",
-            "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+            "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+            "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T01:44:27.000Z"
+            "publishedAt": "2026-12-16T21:19:43.000Z"
           }
         ]
       }
