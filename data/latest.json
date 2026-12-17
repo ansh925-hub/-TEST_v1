@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-16T22:29:57.580Z",
+  "generatedAt": "2026-12-17T07:59:21.810Z",
   "date": "2026-12-17",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "city": "서울",
-        "temperature": 3.3,
-        "condition": "대체로 맑음",
-        "max": 5.4,
-        "min": 2.9,
+        "temperature": 5.6,
+        "condition": "구름 조금",
+        "max": 5.9,
+        "min": 2.5,
         "precipitationChance": 100
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "city": "서울",
-        "pm10": 3.8,
+        "pm10": 25,
         "pm10Grade": "좋음",
-        "pm25": 3.7,
-        "pm25Grade": "좋음"
+        "pm25": 20.1,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "baseDate": "2026-12-16",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5010.04,
-            "previousClose": 5131.24,
-            "change": -121.2,
-            "changePct": -2.36,
-            "date": "2026-12-15",
-            "asOf": "2026-12-16T11:05:40.000Z",
+            "price": 5153.66,
+            "previousClose": 5039.69,
+            "change": 113.97,
+            "changePct": 2.26,
+            "date": "2026-12-17",
+            "asOf": "2026-12-17T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 740.52,
-            "previousClose": 734.17,
-            "change": 6.35,
-            "changePct": 0.86,
-            "date": "2026-12-15",
-            "asOf": "2026-12-16T11:05:40.000Z",
+            "price": 743.46,
+            "previousClose": 732.52,
+            "change": 10.94,
+            "changePct": 1.49,
+            "date": "2026-12-17",
+            "asOf": "2026-12-17T06:32:50.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "items": [
           {
-            "title": "운동 따로 안했는데 근력 좋아졌다…`이것` 매일 10g씩 먹었더니 [매일비타민]",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOZ1VyZERVRVhXN0h3LXJlZ2hYVzVjTnhtWVFRVjJ6azg5TWQ3WGVYTUdMNTBkVmduaGI0bXVCWFdUZkF0cEY2UjRvU1BweXJsTUNVY2RNZE9WQXJYUG1kNXR3?oc=5",
-            "source": "매일신문",
-            "publishedAt": "2026-12-16T21:57:40.000Z"
+            "title": "내일부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-17T07:20:00.000Z"
           },
           {
-            "title": "시리아 남부서 이스라엘군 포격으로 유엔 평화유지군 4명 사망",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BU205R2tkY1FIb0kwZTIxZWc1ZlNNRG9heTlLbTU4dFY2Mkx0ZVZ1T1dZcHZjNUY4UFpaS0hzajJtb1FsRG1xYVhaeXE2MHp60gFTQVVfeXFMTXFyMl92UWI3U05rSjhaRHlFbWp0b2FmbEtLQnZKSnFWRXRYUVp1OEFxbnZJTUF0ZTNCRzdEUnJySkoyNHRlOVNUYmhLT0NNYjkwTlk?oc=5",
-            "source": "VOA 한국어 홈페이지",
-            "publishedAt": "2026-12-16T21:47:20.000Z"
+            "title": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 “충분하다” 단언",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTEZsTVpJNE9EMHZEMko1Z0lTVDEyUm5aaGYtSU9vWmdSUW1xbWtxVGFWUTlmMG5aWkV0NmRYQmNBcHlmZE1fekk2RVFrakd2UHd5VlpNNVRHVVc5SFZWYzhzcjdPdw?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-12-17T07:17:00.000Z"
           },
           {
-            "title": "[뉴욕증시] 애플이 확인해준 반도체 수요…필리지수 6%↑ 마감",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0emJCbHkyQi1VVVAtX3l0NmVWWkdoY1ZmV05fUTZKTWlqZXdZNmJHajZGbjV0V3dsSGwxV1NkQTVPeFhjckhEc3RBMXY1X05aZDFleDc3dUZmYmVpMV83UDJjNmtvWEpkSzBSTGhDYUc?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-16T21:21:43.000Z"
+            "title": "'블랙홀 비밀' 담은 중력파 100건 추가 발견",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOallsSjF4b2RMaVJZSjJyaGpKR0RPSk9iNF9sdXZIcTNHQ3JFemJsMHJuYlBpOFZPQS1UTzAzcU1vNk1CQTFtaE05cFVMUUVOV2JiLWdRNEE4Y2ZrRUFXZktQNlNWYWJWMVVmRFVfQy1NVnVwY3FZbGZrby1UQ1BlcXNOcWF1U2lnTnp3ZA?oc=5",
+            "source": "YTN 사이언스",
+            "publishedAt": "2026-12-17T07:03:39.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-16T22:29:57.580Z",
+      "updatedAt": "2026-12-17T07:59:21.810Z",
       "data": {
         "items": [
           {
-            "title": "Latvian security guard jailed for spying for Russia",
-            "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+            "title": "Trump vetoes Epstein files bill minutes before deadline",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T22:15:30.000Z"
+            "publishedAt": "2026-12-17T07:32:21.000Z"
           },
           {
-            "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-            "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+            "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+            "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T21:50:42.000Z"
+            "publishedAt": "2026-12-17T05:13:55.000Z"
           },
           {
-            "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-            "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+            "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+            "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-16T21:19:43.000Z"
+            "publishedAt": "2026-12-17T04:43:02.000Z"
           }
         ]
       }
