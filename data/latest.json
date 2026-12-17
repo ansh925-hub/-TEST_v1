@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-17T07:59:21.810Z",
-  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T22:29:59.380Z",
+  "date": "2026-12-18",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "city": "서울",
-        "temperature": 5.6,
-        "condition": "구름 조금",
-        "max": 5.9,
-        "min": 2.5,
-        "precipitationChance": 100
+        "temperature": -2.2,
+        "condition": "맑음",
+        "max": 3.5,
+        "min": -3.4,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "city": "서울",
-        "pm10": 25,
-        "pm10Grade": "좋음",
-        "pm25": 20.1,
+        "pm10": 31.1,
+        "pm10Grade": "보통",
+        "pm25": 28.1,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
-        "baseDate": "2026-12-16",
+        "baseDate": "2026-12-17",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1351.5
+            "krw": 1344.58
           },
           "JPY": {
             "unit": 100,
-            "krw": 834.21
+            "krw": 834.16
           },
           "EUR": {
             "unit": 1,
-            "krw": 1446.65
+            "krw": 1440.18
           },
           "CNY": {
             "unit": 1,
-            "krw": 201.36
+            "krw": 200.53
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 6974.08,
-            "previousClose": 6893.46,
-            "change": 80.62,
-            "changePct": 1.17,
-            "date": "2026-12-16",
-            "asOf": "2026-12-16T21:36:38.000Z",
+            "price": 7196.6,
+            "previousClose": 6974.08,
+            "change": 222.52,
+            "changePct": 3.19,
+            "date": "2026-12-17",
+            "asOf": "2026-12-17T22:04:54.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 26252.68,
-            "previousClose": 25728.48,
-            "change": 524.2,
-            "changePct": 2.04,
-            "date": "2026-12-16",
-            "asOf": "2026-12-16T22:15:59.000Z",
+            "price": 27406.29,
+            "previousClose": 26252.68,
+            "change": 1153.61,
+            "changePct": 4.39,
+            "date": "2026-12-17",
+            "asOf": "2026-12-17T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5153.66,
-            "previousClose": 5039.69,
-            "change": 113.97,
-            "changePct": 2.26,
-            "date": "2026-12-17",
-            "asOf": "2026-12-17T06:33:00.000Z",
+            "price": 5039.69,
+            "previousClose": 5010.04,
+            "change": 29.65,
+            "changePct": 0.59,
+            "date": "2026-12-16",
+            "asOf": "2026-12-17T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 743.46,
-            "previousClose": 732.52,
-            "change": 10.94,
-            "changePct": 1.49,
-            "date": "2026-12-17",
-            "asOf": "2026-12-17T06:32:50.000Z",
+            "price": 732.52,
+            "previousClose": 740.52,
+            "change": -8,
+            "changePct": -1.08,
+            "date": "2026-12-16",
+            "asOf": "2026-12-17T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "items": [
           {
-            "title": "내일부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5",
+            "title": "태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkdDdUNUQ2h4SU1OR1BuTlJlV1pwUlQxOHNSWGRWTTNrSmJYTl9uXzRla0FOQWdaSnBnMHpBM2h2bkhMMTJxazRHd095VGI0NHcwS2xaZGZRVFdNUk82NjhFYlAzektrSjFNLVNrUDBURzdreUQzeDFYdHlpdWo2OEY2REtpc0R6ampUb2hydw?oc=5",
+            "source": "사이언스타임즈",
+            "publishedAt": "2026-12-17T22:01:59.000Z"
+          },
+          {
+            "title": "미 의회, 트럼프 ‘엡스틴 법안’ 거부권 무력화…트럼프 2기 첫 사례",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0ppTkt5Rmo3MC0wTVZxUzFFSzgzenItaWw5ZWtXV3k0dEQyOTlwTW1oYVVtWDVvcUxoNXBCZkF5ajBoVTFLT25xTzBmbDdZUEhabEhZUEZnR2F1dHFkNmUyeFJUYWQ1bXFBLXktOWhPOUd6LW5XU1pySVpCNTByTnBn?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-17T07:20:00.000Z"
+            "publishedAt": "2026-12-17T21:42:00.000Z"
           },
           {
-            "title": "이현중, 꿈의 무대 NBA 밟을까…마줄스 감독은 “충분하다” 단언",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTEZsTVpJNE9EMHZEMko1Z0lTVDEyUm5aaGYtSU9vWmdSUW1xbWtxVGFWUTlmMG5aWkV0NmRYQmNBcHlmZE1fekk2RVFrakd2UHd5VlpNNVRHVVc5SFZWYzhzcjdPdw?oc=5",
-            "source": "KBS 뉴스",
-            "publishedAt": "2026-12-17T07:17:00.000Z"
-          },
-          {
-            "title": "'블랙홀 비밀' 담은 중력파 100건 추가 발견",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOallsSjF4b2RMaVJZSjJyaGpKR0RPSk9iNF9sdXZIcTNHQ3JFemJsMHJuYlBpOFZPQS1UTzAzcU1vNk1CQTFtaE05cFVMUUVOV2JiLWdRNEE4Y2ZrRUFXZktQNlNWYWJWMVVmRFVfQy1NVnVwY3FZbGZrby1UQ1BlcXNOcWF1U2lnTnp3ZA?oc=5",
-            "source": "YTN 사이언스",
-            "publishedAt": "2026-12-17T07:03:39.000Z"
+            "title": "[뉴욕증시] AI 투자 낙관론 재점화…필리 지수 9% 급등 마감",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BN0p2blB0ZWFfM2U3SHoyLWtBVkZyQ1BrRWplYzJhZ0JGdXZwX0tYSlROdC1sdFVCZ05wdjlSVnVTYzRyaE81Q2JwZ09CdUFyTnI3QlhaS19hNlNLNkc1b2RMUVBNYTRGTkxLUXBENjc?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-17T21:21:29.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-17T07:59:21.810Z",
+      "updatedAt": "2026-12-17T22:29:59.380Z",
       "data": {
         "items": [
           {
-            "title": "Trump vetoes Epstein files bill minutes before deadline",
-            "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-17T07:32:21.000Z"
+            "publishedAt": "2026-12-17T22:21:37.000Z"
           },
           {
-            "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-            "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+            "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-17T05:13:55.000Z"
+            "publishedAt": "2026-12-17T22:13:02.000Z"
           },
           {
-            "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-            "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-17T04:43:02.000Z"
+            "publishedAt": "2026-12-17T21:20:29.000Z"
           }
         ]
       }
