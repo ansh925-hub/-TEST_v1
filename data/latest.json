@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-18T08:02:19.460Z",
-  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T22:28:17.505Z",
+  "date": "2026-12-19",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "city": "서울",
-        "temperature": 1.1,
+        "temperature": -4.6,
         "condition": "맑음",
-        "max": 3.5,
-        "min": -2.8,
+        "max": 0.8,
+        "min": -4.9,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "city": "서울",
-        "pm10": 13.6,
+        "pm10": 22.6,
         "pm10Grade": "좋음",
-        "pm25": 12.4,
-        "pm25Grade": "좋음"
+        "pm25": 19.9,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
-        "baseDate": "2026-12-17",
+        "baseDate": "2026-12-18",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1344.58
+            "krw": 1345.05
           },
           "JPY": {
             "unit": 100,
-            "krw": 834.16
+            "krw": 832.85
           },
           "EUR": {
             "unit": 1,
-            "krw": 1440.18
+            "krw": 1439.74
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.53
+            "krw": 200.64
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7196.6,
-            "previousClose": 6974.08,
-            "change": 222.52,
-            "changePct": 3.19,
-            "date": "2026-12-17",
-            "asOf": "2026-12-17T22:04:54.000Z",
+            "price": 7301.33,
+            "previousClose": 7196.6,
+            "change": 104.73,
+            "changePct": 1.46,
+            "date": "2026-12-18",
+            "asOf": "2026-12-18T21:40:32.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27406.29,
-            "previousClose": 26252.68,
-            "change": 1153.61,
-            "changePct": 4.39,
-            "date": "2026-12-17",
-            "asOf": "2026-12-17T22:15:59.000Z",
+            "price": 27826.76,
+            "previousClose": 27406.29,
+            "change": 420.47,
+            "changePct": 1.53,
+            "date": "2026-12-18",
+            "asOf": "2026-12-18T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5150.48,
-            "previousClose": 5153.66,
-            "change": -3.18,
-            "changePct": -0.06,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T06:32:30.000Z",
+            "price": 5153.66,
+            "previousClose": 5039.69,
+            "change": 113.97,
+            "changePct": 2.26,
+            "date": "2026-12-17",
+            "asOf": "2026-12-18T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 746.92,
-            "previousClose": 743.46,
-            "change": 3.46,
-            "changePct": 0.47,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T06:32:20.000Z",
+            "price": 743.46,
+            "previousClose": 732.52,
+            "change": 10.94,
+            "changePct": 1.49,
+            "date": "2026-12-17",
+            "asOf": "2026-12-18T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "items": [
           {
-            "title": "트럼프, “올바른 합의” 단서로 내년 1월 만료 ‘미중 무역 휴전’ 연장 시사",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0FpM1Ftd3VGR0xSUVk3bnVQdHFPYkZVQU1Dck5jdG5sZHNhd1MwaG9tVW5CVHNMNWtYOG5jU0lCNi1vNE8zSGtQRjByeEdPaXJkd2wyQ0FvQkJya0ZRU2xmdFFBd29jekNLU3prRWdNTHZSOVc5QWZIcVlpQUJkYlF3?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-18T07:19:00.000Z"
+            "title": "[토요리뷰] PS5 없어도 카페에서 GTA6를…'PS 포탈' 써보니",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcTRqblItaUlqYy10S0FxZ3lqYmVlaVRQaEpaM2NzZ1RsQk5uQnFHTXpnNEJTSnIweVROSmtQMGRGLWNNUHNnbkFOd2Jac2lIb04yZWxYVkpIcUxscU9VbQ?oc=5",
+            "source": "뉴스1",
+            "publishedAt": "2026-12-18T22:04:00.000Z"
           },
           {
-            "title": "메디컬에이아이, 스마트워치 심부전 AI 성능 검증",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04YjAtc2pxUTUwYUJ5VjR2V1MwNnkxWGhmMmJQTTJveUVpZXdrN0YwcjVJYklNU1RqZVpXYnFrVEpJOEpGeXZBQ2tScG42OWNNQVJTakY3YmgtRU9MUUJWNmU2bw?oc=5",
-            "source": "데일리메디",
-            "publishedAt": "2026-12-18T06:15:52.000Z"
+            "title": "[AI박스오피스] '어벤져스' 100만 돌파하며 정상…'듄3'과 쌍끌이 흥행 예고",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZbzVMSnMwQUg4UUFuOGR0aEVmUHExUWFkXzliWUFHSndYWUN5SHlZODlNdDRkbVVWRVVHY19EQ2tYTWV5OWVPbEZTazNlY01zX2xxUFlDbTBLXy02?oc=5",
+            "source": "뉴스핌",
+            "publishedAt": "2026-12-18T22:00:00.000Z"
           },
           {
-            "title": "두산, 정수빈과 4년 최대 44억 원 계약...LG, 홍창기 보상선수로 박민 지명",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vZ0VHY0ZrTnE1ajE5ZkMtVE9RZDBIb0xIZkpERVJzREdFWnZGWldPbVREMksxNVJNRTlDbzVYTFNTMVlHdGRHT3FkdVlIbFJUUDh6emZFeTgyRkd5WVE?oc=5",
-            "source": "YTN",
-            "publishedAt": "2026-12-18T05:56:00.000Z"
+            "title": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0l6YTBZcFRKMU9rZXE2QzlETEttZGpqSThYUHBkZU82bTdkTlNjQWRpZG0zc01GQUNpSmRYXzcwbWVTZUdTV1VsTWtENi00OTNYcG9UVk1ZQmw4ZkhfLXRwc1NIajBReVpWc0pqaV8?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-18T21:23:09.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-18T08:02:19.460Z",
+      "updatedAt": "2026-12-18T22:28:17.505Z",
       "data": {
         "items": [
           {
-            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-            "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T07:06:04.000Z"
+            "publishedAt": "2026-12-18T21:45:15.000Z"
           },
           {
-            "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-            "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+            "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+            "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T07:05:36.000Z"
+            "publishedAt": "2026-12-18T21:18:24.000Z"
           },
           {
-            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+            "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+            "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T05:44:39.000Z"
+            "publishedAt": "2026-12-18T20:23:54.000Z"
           }
         ]
       }
