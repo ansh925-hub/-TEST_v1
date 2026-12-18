@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-17T22:29:59.380Z",
+  "generatedAt": "2026-12-18T08:02:19.460Z",
   "date": "2026-12-18",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "city": "서울",
-        "temperature": -2.2,
+        "temperature": 1.1,
         "condition": "맑음",
         "max": 3.5,
-        "min": -3.4,
+        "min": -2.8,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "city": "서울",
-        "pm10": 31.1,
-        "pm10Grade": "보통",
-        "pm25": 28.1,
-        "pm25Grade": "보통"
+        "pm10": 13.6,
+        "pm10Grade": "좋음",
+        "pm25": 12.4,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "baseDate": "2026-12-17",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5039.69,
-            "previousClose": 5010.04,
-            "change": 29.65,
-            "changePct": 0.59,
-            "date": "2026-12-16",
-            "asOf": "2026-12-17T11:05:40.000Z",
+            "price": 5150.48,
+            "previousClose": 5153.66,
+            "change": -3.18,
+            "changePct": -0.06,
+            "date": "2026-12-18",
+            "asOf": "2026-12-18T06:32:30.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 732.52,
-            "previousClose": 740.52,
-            "change": -8,
-            "changePct": -1.08,
-            "date": "2026-12-16",
-            "asOf": "2026-12-17T11:05:40.000Z",
+            "price": 746.92,
+            "previousClose": 743.46,
+            "change": 3.46,
+            "changePct": 0.47,
+            "date": "2026-12-18",
+            "asOf": "2026-12-18T06:32:20.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "items": [
           {
-            "title": "태양 질량 100배 블랙홀 존재…'우주 신호' 100건 추가발견",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkdDdUNUQ2h4SU1OR1BuTlJlV1pwUlQxOHNSWGRWTTNrSmJYTl9uXzRla0FOQWdaSnBnMHpBM2h2bkhMMTJxazRHd095VGI0NHcwS2xaZGZRVFdNUk82NjhFYlAzektrSjFNLVNrUDBURzdreUQzeDFYdHlpdWo2OEY2REtpc0R6ampUb2hydw?oc=5",
-            "source": "사이언스타임즈",
-            "publishedAt": "2026-12-17T22:01:59.000Z"
-          },
-          {
-            "title": "미 의회, 트럼프 ‘엡스틴 법안’ 거부권 무력화…트럼프 2기 첫 사례",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0ppTkt5Rmo3MC0wTVZxUzFFSzgzenItaWw5ZWtXV3k0dEQyOTlwTW1oYVVtWDVvcUxoNXBCZkF5ajBoVTFLT25xTzBmbDdZUEhabEhZUEZnR2F1dHFkNmUyeFJUYWQ1bXFBLXktOWhPOUd6LW5XU1pySVpCNTByTnBn?oc=5",
+            "title": "트럼프, “올바른 합의” 단서로 내년 1월 만료 ‘미중 무역 휴전’ 연장 시사",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0FpM1Ftd3VGR0xSUVk3bnVQdHFPYkZVQU1Dck5jdG5sZHNhd1MwaG9tVW5CVHNMNWtYOG5jU0lCNi1vNE8zSGtQRjByeEdPaXJkd2wyQ0FvQkJya0ZRU2xmdFFBd29jekNLU3prRWdNTHZSOVc5QWZIcVlpQUJkYlF3?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-17T21:42:00.000Z"
+            "publishedAt": "2026-12-18T07:19:00.000Z"
           },
           {
-            "title": "[뉴욕증시] AI 투자 낙관론 재점화…필리 지수 9% 급등 마감",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BN0p2blB0ZWFfM2U3SHoyLWtBVkZyQ1BrRWplYzJhZ0JGdXZwX0tYSlROdC1sdFVCZ05wdjlSVnVTYzRyaE81Q2JwZ09CdUFyTnI3QlhaS19hNlNLNkc1b2RMUVBNYTRGTkxLUXBENjc?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-17T21:21:29.000Z"
+            "title": "메디컬에이아이, 스마트워치 심부전 AI 성능 검증",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04YjAtc2pxUTUwYUJ5VjR2V1MwNnkxWGhmMmJQTTJveUVpZXdrN0YwcjVJYklNU1RqZVpXYnFrVEpJOEpGeXZBQ2tScG42OWNNQVJTakY3YmgtRU9MUUJWNmU2bw?oc=5",
+            "source": "데일리메디",
+            "publishedAt": "2026-12-18T06:15:52.000Z"
+          },
+          {
+            "title": "두산, 정수빈과 4년 최대 44억 원 계약...LG, 홍창기 보상선수로 박민 지명",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vZ0VHY0ZrTnE1ajE5ZkMtVE9RZDBIb0xIZkpERVJzREdFWnZGWldPbVREMksxNVJNRTlDbzVYTFNTMVlHdGRHT3FkdVlIbFJUUDh6emZFeTgyRkd5WVE?oc=5",
+            "source": "YTN",
+            "publishedAt": "2026-12-18T05:56:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-17T22:29:59.380Z",
+      "updatedAt": "2026-12-18T08:02:19.460Z",
       "data": {
         "items": [
           {
-            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+            "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-18T07:06:04.000Z"
+          },
+          {
+            "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+            "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-18T07:05:36.000Z"
+          },
+          {
+            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
             "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-17T22:21:37.000Z"
-          },
-          {
-            "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-            "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-17T22:13:02.000Z"
-          },
-          {
-            "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-17T21:20:29.000Z"
+            "publishedAt": "2026-12-18T05:44:39.000Z"
           }
         ]
       }
