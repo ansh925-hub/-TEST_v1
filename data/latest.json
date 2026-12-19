@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-18T22:28:17.505Z",
+  "generatedAt": "2026-12-19T07:47:52.850Z",
   "date": "2026-12-19",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "city": "서울",
-        "temperature": -4.6,
-        "condition": "맑음",
-        "max": 0.8,
-        "min": -4.9,
+        "temperature": 0.5,
+        "condition": "구름 조금",
+        "max": 1.1,
+        "min": -5,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "city": "서울",
-        "pm10": 22.6,
+        "pm10": 8.6,
         "pm10Grade": "좋음",
-        "pm25": 19.9,
-        "pm25Grade": "보통"
+        "pm25": 7.5,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "baseDate": "2026-12-18",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "items": [
           {
@@ -84,17 +84,17 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5153.66,
-            "previousClose": 5039.69,
-            "change": 113.97,
-            "changePct": 2.26,
-            "date": "2026-12-17",
+            "price": 5150.48,
+            "previousClose": 5153.66,
+            "change": -3.18,
+            "changePct": -0.06,
+            "date": "2026-12-18",
             "asOf": "2026-12-18T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -102,11 +102,11 @@
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 743.46,
-            "previousClose": 732.52,
-            "change": 10.94,
-            "changePct": 1.49,
-            "date": "2026-12-17",
+            "price": 746.92,
+            "previousClose": 743.46,
+            "change": 3.46,
+            "changePct": 0.47,
+            "date": "2026-12-18",
             "asOf": "2026-12-18T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "items": [
           {
-            "title": "[토요리뷰] PS5 없어도 카페에서 GTA6를…'PS 포탈' 써보니",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcTRqblItaUlqYy10S0FxZ3lqYmVlaVRQaEpaM2NzZ1RsQk5uQnFHTXpnNEJTSnIweVROSmtQMGRGLWNNUHNnbkFOd2Jac2lIb04yZWxYVkpIcUxscU9VbQ?oc=5",
-            "source": "뉴스1",
-            "publishedAt": "2026-12-18T22:04:00.000Z"
+            "title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-19T07:08:00.000Z"
           },
           {
-            "title": "[AI박스오피스] '어벤져스' 100만 돌파하며 정상…'듄3'과 쌍끌이 흥행 예고",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZbzVMSnMwQUg4UUFuOGR0aEVmUHExUWFkXzliWUFHSndYWUN5SHlZODlNdDRkbVVWRVVHY19EQ2tYTWV5OWVPbEZTazNlY01zX2xxUFlDbTBLXy02?oc=5",
-            "source": "뉴스핌",
-            "publishedAt": "2026-12-18T22:00:00.000Z"
+            "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-19T05:37:00.000Z"
           },
           {
-            "title": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0l6YTBZcFRKMU9rZXE2QzlETEttZGpqSThYUHBkZU82bTdkTlNjQWRpZG0zc01GQUNpSmRYXzcwbWVTZUdTV1VsTWtENi00OTNYcG9UVk1ZQmw4ZkhfLXRwc1NIajBReVpWc0pqaV8?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-18T21:23:09.000Z"
+            "title": "뉴욕 지하철 폭행으로 숨진 중국인 요리사…추모식에 수백 명 참석",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1bW1kZHNrRmZwNGlOWlU2MmlPdDV2R1ROOS1fTEpTSkdHRG1EVEFYRHpHV3E5S0xZWk1VdGhZdkhFRDhrRlh5U0RZUmhwX2w5UWgyREhHWUt4VzJoVnfSAWNBVV95cUxQX3FVeGx0cjVUbzh1VzBKWmJjQ3c2VzRNY2ZqWEVVTURDMXpvZExvV0YyUHBGR0ZwVTh2QzVLMURCaHpWUkZBYUdjWEczU0tyTDVMSjNWVjhPeElpOUtCdG9wYzA?oc=5",
+            "source": "BBC",
+            "publishedAt": "2026-12-19T05:03:59.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-18T22:28:17.505Z",
+      "updatedAt": "2026-12-19T07:47:52.850Z",
       "data": {
         "items": [
           {
             "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
             "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T21:45:15.000Z"
+            "publishedAt": "2026-12-19T05:13:33.000Z"
           },
           {
-            "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-            "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+            "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+            "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T21:18:24.000Z"
+            "publishedAt": "2026-12-19T04:47:47.000Z"
           },
           {
-            "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-            "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+            "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+            "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-18T20:23:54.000Z"
+            "publishedAt": "2026-12-19T03:33:24.000Z"
           }
         ]
       }
