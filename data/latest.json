@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-19T07:47:52.850Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T22:24:54.686Z",
+  "date": "2026-12-20",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "city": "서울",
-        "temperature": 0.5,
+        "temperature": -6.3,
         "condition": "구름 조금",
-        "max": 1.1,
-        "min": -5,
+        "max": 2.6,
+        "min": -6.4,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "city": "서울",
-        "pm10": 8.6,
+        "pm10": 12.7,
         "pm10Grade": "좋음",
-        "pm25": 7.5,
+        "pm25": 12.4,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "baseDate": "2026-12-18",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "items": [
           {
-            "title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5",
+            "title": "'어벤져스: 둠스데이', 4일 연속 1위...누적관객 219만 돌파 [박스오피스]",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ubERBX1BWa1g0b0JCUkV6cGx5UTZpLUU5X1lNM2cza29UWnI1VURvU2hLWkhEamhRaXhzakFQTjRodnZTZnh6ZEdrSkROaFJWWjJHUmNkdGlKaVNSaFloTU53Wlp0el9BZ0xvQmZ1LVlRaEnSAXhBVV95cUxOTnBTZDVfRURubXp5QktDTk1Ram9GMjV5aHJiV0VaV1h3TjFnVWc2WFlmX3l1Tm5yc3hJVW5XZUVUWWhUVGdkMGMxd2tHR0hHWTI2ZmRBalpFUmxYc1JPY01lZEtMTGJRRGJXdDJxTDZIZHp1RXk1NlE?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-19T22:07:22.000Z"
+          },
+          {
+            "title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-19T07:08:00.000Z"
+            "publishedAt": "2026-12-19T21:53:00.000Z"
           },
           {
-            "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-19T05:37:00.000Z"
-          },
-          {
-            "title": "뉴욕 지하철 폭행으로 숨진 중국인 요리사…추모식에 수백 명 참석",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1bW1kZHNrRmZwNGlOWlU2MmlPdDV2R1ROOS1fTEpTSkdHRG1EVEFYRHpHV3E5S0xZWk1VdGhZdkhFRDhrRlh5U0RZUmhwX2w5UWgyREhHWUt4VzJoVnfSAWNBVV95cUxQX3FVeGx0cjVUbzh1VzBKWmJjQ3c2VzRNY2ZqWEVVTURDMXpvZExvV0YyUHBGR0ZwVTh2QzVLMURCaHpWUkZBYUdjWEczU0tyTDVMSjNWVjhPeElpOUtCdG9wYzA?oc=5",
-            "source": "BBC",
-            "publishedAt": "2026-12-19T05:03:59.000Z"
+            "title": "DNA가 질병 신호를 읽고 장기 재생을 유도한다…프로그래밍 가능한 정밀의학의 등장",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50ZUZzUTd0Nm1WZXhJQ2ZUS2FMSEdOcy1mTWduYkVRYXhtWHgxeXZfT1BSczNUcklIYVlNMFctQTVtRnEyX3RuZU9lZ0w5aGJkY29rVlc3YUV3QVdOYXdpdHN1TjVma0Zv?oc=5",
+            "source": "시사프리즘",
+            "publishedAt": "2026-12-19T21:41:26.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-19T07:47:52.850Z",
+      "updatedAt": "2026-12-19T22:24:54.686Z",
       "data": {
         "items": [
           {
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+            "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T05:13:33.000Z"
+            "publishedAt": "2026-12-19T20:38:17.000Z"
           },
           {
-            "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-            "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+            "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+            "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T04:47:47.000Z"
+            "publishedAt": "2026-12-19T19:12:38.000Z"
           },
           {
-            "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-            "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+            "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+            "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T03:33:24.000Z"
+            "publishedAt": "2026-12-19T19:07:20.000Z"
           }
         ]
       }
