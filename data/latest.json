@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-19T22:24:54.686Z",
+  "generatedAt": "2026-12-20T07:51:01.273Z",
   "date": "2026-12-20",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "city": "서울",
-        "temperature": -6.3,
-        "condition": "구름 조금",
-        "max": 2.6,
+        "temperature": 2,
+        "condition": "맑음",
+        "max": 2.5,
         "min": -6.4,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "city": "서울",
-        "pm10": 12.7,
+        "pm10": 8.1,
         "pm10Grade": "좋음",
-        "pm25": 12.4,
+        "pm25": 7,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "baseDate": "2026-12-18",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "items": [
           {
-            "title": "'어벤져스: 둠스데이', 4일 연속 1위...누적관객 219만 돌파 [박스오피스]",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ubERBX1BWa1g0b0JCUkV6cGx5UTZpLUU5X1lNM2cza29UWnI1VURvU2hLWkhEamhRaXhzakFQTjRodnZTZnh6ZEdrSkROaFJWWjJHUmNkdGlKaVNSaFloTU53Wlp0el9BZ0xvQmZ1LVlRaEnSAXhBVV95cUxOTnBTZDVfRURubXp5QktDTk1Ram9GMjV5aHJiV0VaV1h3TjFnVWc2WFlmX3l1Tm5yc3hJVW5XZUVUWWhUVGdkMGMxd2tHR0hHWTI2ZmRBalpFUmxYc1JPY01lZEtMTGJRRGJXdDJxTDZIZHp1RXk1NlE?oc=5",
-            "source": "머니투데이",
-            "publishedAt": "2026-12-19T22:07:22.000Z"
+            "title": "뮐러, 밴쿠버에 첫 우승 안긴 뒤 “MLS 선수들 더 노력해야” 쓴소리",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQ1dwSXJiYnRKQ3E5dHE4TlVmREdsS0xmWG1OUmo4bmR5RnpSX3dUVzduZXd5dW55U3RkS205OVh3UDdDUlJrbDh4WUdxbUllcldnWm5PLVZoaUFDWGFnWjRwQ2wzOVNZeS1YWWp0QU0zcU1m0gFmQVVfeXFMTzFZdnpQM1h0eVVnaEtDT2lBM1NNYm5IS3VfRGlwRVhhd05BTi1KbW5fdUFuREVtckpxVmtrUGlScU43bDdGcjdqMnVMazBRbzVpM0I0NVphM0p0Z0s3anVnWlNLQ0N3?oc=5",
+            "source": "동아일보",
+            "publishedAt": "2026-12-20T07:35:29.000Z"
           },
           {
-            "title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-19T21:53:00.000Z"
+            "title": "Naughty Dog은 언차티드 속편과 더 라스트 오브 어스를 위한 두 개의 새로운 스토리를 준비 중입니다.",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEh6UW15bzJQeDAwN2R2VzFYb2hHbWd6WU1EVFBJeEdFMkU1eGlSalRIcy1GVXlWMGxEcVpTUjEwcUttNDBsN2Z0T1ZqTUNTdWNUci03SExIbDE0OEJXYUZTaXoyVGswSHUtaUFZbEcyUDhfV21CbDZIbXlTYUpsaVFKRU5VSGRoODFka0NWSnZweUJhQ1MyMWgwSDJtZHJIVkxjSzN3bFB2SlM5cDhF?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-20T07:32:11.000Z"
           },
           {
-            "title": "DNA가 질병 신호를 읽고 장기 재생을 유도한다…프로그래밍 가능한 정밀의학의 등장",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50ZUZzUTd0Nm1WZXhJQ2ZUS2FMSEdOcy1mTWduYkVRYXhtWHgxeXZfT1BSczNUcklIYVlNMFctQTVtRnEyX3RuZU9lZ0w5aGJkY29rVlc3YUV3QVdOYXdpdHN1TjVma0Zv?oc=5",
-            "source": "시사프리즘",
-            "publishedAt": "2026-12-19T21:41:26.000Z"
+            "title": "\"눈만 움직여 말 통하게\"…애플도 주목한 韓개발자들",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMl9yVU9ETERSUmFYcS1PbDhpUkdFS1hLV21RUVVZOHRpU0lCQTNMMUhRQTlPd3VfcVFpVmtUalZnTEEtLWpaaVNGb3U2ZmtCUllaY1RWV1VfdlB3VVN1Qm1FbmlvTTl4YkFGakdfZ2hkT2FzblpnVVdEUzhCa2RiYg?oc=5",
+            "source": "이데일리",
+            "publishedAt": "2026-12-20T07:27:24.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-19T22:24:54.686Z",
+      "updatedAt": "2026-12-20T07:51:01.273Z",
       "data": {
         "items": [
           {
-            "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+            "title": "Dozens injured as Israel anti-government protests turn violent",
+            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T20:38:17.000Z"
+            "publishedAt": "2026-12-20T05:48:41.000Z"
           },
           {
-            "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-            "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+            "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+            "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T19:12:38.000Z"
+            "publishedAt": "2026-12-20T05:26:43.000Z"
           },
           {
-            "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-            "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+            "title": "Vance calls out hecklers as he's booed at conservative conference",
+            "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-19T19:07:20.000Z"
+            "publishedAt": "2026-12-20T04:15:07.000Z"
           }
         ]
       }
