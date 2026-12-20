@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-20T07:51:01.273Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T22:40:04.211Z",
+  "date": "2026-12-21",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "city": "서울",
-        "temperature": 2,
-        "condition": "맑음",
-        "max": 2.5,
-        "min": -6.4,
+        "temperature": -5.1,
+        "condition": "대체로 맑음",
+        "max": 3.4,
+        "min": -5.1,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "city": "서울",
-        "pm10": 8.1,
+        "pm10": 26.1,
         "pm10Grade": "좋음",
-        "pm25": 7,
-        "pm25Grade": "좋음"
+        "pm25": 25.5,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "baseDate": "2026-12-18",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "items": [
           {
-            "title": "뮐러, 밴쿠버에 첫 우승 안긴 뒤 “MLS 선수들 더 노력해야” 쓴소리",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoQ1dwSXJiYnRKQ3E5dHE4TlVmREdsS0xmWG1OUmo4bmR5RnpSX3dUVzduZXd5dW55U3RkS205OVh3UDdDUlJrbDh4WUdxbUllcldnWm5PLVZoaUFDWGFnWjRwQ2wzOVNZeS1YWWp0QU0zcU1m0gFmQVVfeXFMTzFZdnpQM1h0eVVnaEtDT2lBM1NNYm5IS3VfRGlwRVhhd05BTi1KbW5fdUFuREVtckpxVmtrUGlScU43bDdGcjdqMnVMazBRbzVpM0I0NVphM0p0Z0s3anVnWlNLQ0N3?oc=5",
-            "source": "동아일보",
-            "publishedAt": "2026-12-20T07:35:29.000Z"
+            "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\"",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGJ1TFBEZkZtUFFzNXdtcnhlMktFX3R6M0NYUWhNc1FrR3FMTnFkWllpRXNYUGZ0QVBjUnZtVG5LYnlMRVViMDNjY0Z6RlZEdWNhNUNrcU9zNVdCUkQyamkwNmZIQzJpMVM5dTdjQVhmZlJjMGtkWVdKWV9zZ09ScG5lTWlOamdwYk5FMF9FMW1GTjExeFlQZDAxSGxfZw?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-12-20T22:03:00.000Z"
           },
           {
-            "title": "Naughty Dog은 언차티드 속편과 더 라스트 오브 어스를 위한 두 개의 새로운 스토리를 준비 중입니다.",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOEh6UW15bzJQeDAwN2R2VzFYb2hHbWd6WU1EVFBJeEdFMkU1eGlSalRIcy1GVXlWMGxEcVpTUjEwcUttNDBsN2Z0T1ZqTUNTdWNUci03SExIbDE0OEJXYUZTaXoyVGswSHUtaUFZbEcyUDhfV21CbDZIbXlTYUpsaVFKRU5VSGRoODFka0NWSnZweUJhQ1MyMWgwSDJtZHJIVkxjSzN3bFB2SlM5cDhF?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-20T07:32:11.000Z"
+            "title": "쌀, 탄수화물에 대한 오해 넘어…전 생애주기 ‘영양의 닻’ 역할 재조명",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oTFFpb0xfMFdSTGNHYzFNN1lPdUJiOXZ6NnhLdHBWcUFRUG1tcm81aVhqcHVER1NDZTZDUkhiY3Z0ZE1Sd2kxOU5SM3p4RVpRRi1WMGpWMmFIMDJRVVJkUWhUZ2N0RFYwSW0xOQ?oc=5",
+            "source": "농수축산신문",
+            "publishedAt": "2026-12-20T22:00:00.000Z"
           },
           {
-            "title": "\"눈만 움직여 말 통하게\"…애플도 주목한 韓개발자들",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMl9yVU9ETERSUmFYcS1PbDhpUkdFS1hLV21RUVVZOHRpU0lCQTNMMUhRQTlPd3VfcVFpVmtUalZnTEEtLWpaaVNGb3U2ZmtCUllaY1RWV1VfdlB3VVN1Qm1FbmlvTTl4YkFGakdfZ2hkT2FzblpnVVdEUzhCa2RiYg?oc=5",
-            "source": "이데일리",
-            "publishedAt": "2026-12-20T07:27:24.000Z"
+            "title": "[오늘날씨] 아침 영하 8도 '뚝'…동해안·경상권 오전까지 비·눈",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16OFpYelZYckZjT21WNllES2lzYzZ5VDNnbmE2VzdDVnJzMHhyM2pnVXcwXzJVTVdmWnNweGk0NEI0bmlfVkQtai1QU0ZTeUF3T3dlRGg5aXFOTHU0?oc=5",
+            "source": "뉴스핌",
+            "publishedAt": "2026-12-20T21:30:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-20T07:51:01.273Z",
+      "updatedAt": "2026-12-20T22:40:04.211Z",
       "data": {
         "items": [
           {
-            "title": "Dozens injured as Israel anti-government protests turn violent",
-            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+            "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-20T05:48:41.000Z"
+            "publishedAt": "2026-12-20T22:19:15.000Z"
           },
           {
-            "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-            "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+            "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-20T05:26:43.000Z"
+            "publishedAt": "2026-12-20T17:57:08.000Z"
           },
           {
-            "title": "Vance calls out hecklers as he's booed at conservative conference",
-            "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-20T04:15:07.000Z"
+            "publishedAt": "2026-12-20T17:12:28.000Z"
           }
         ]
       }
