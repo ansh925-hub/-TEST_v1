@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-20T22:40:04.211Z",
+  "generatedAt": "2026-12-21T08:26:25.400Z",
   "date": "2026-12-21",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "city": "서울",
-        "temperature": -5.1,
-        "condition": "대체로 맑음",
-        "max": 3.4,
-        "min": -5.1,
-        "precipitationChance": 0
+        "temperature": 2.2,
+        "condition": "구름 조금",
+        "max": 2.5,
+        "min": -5.4,
+        "precipitationChance": 4
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "city": "서울",
-        "pm10": 26.1,
-        "pm10Grade": "좋음",
-        "pm25": 25.5,
+        "pm10": 39.7,
+        "pm10Grade": "보통",
+        "pm25": 32.4,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "baseDate": "2026-12-18",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5150.48,
-            "previousClose": 5153.66,
-            "change": -3.18,
-            "changePct": -0.06,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T11:05:40.000Z",
+            "price": 5290.34,
+            "previousClose": 5150.48,
+            "change": 139.86,
+            "changePct": 2.72,
+            "date": "2026-12-21",
+            "asOf": "2026-12-21T06:30:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 746.92,
-            "previousClose": 743.46,
-            "change": 3.46,
-            "changePct": 0.47,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T11:05:40.000Z",
+            "price": 759.19,
+            "previousClose": 746.92,
+            "change": 12.27,
+            "changePct": 1.64,
+            "date": "2026-12-21",
+            "asOf": "2026-12-21T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "items": [
           {
-            "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\"",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGJ1TFBEZkZtUFFzNXdtcnhlMktFX3R6M0NYUWhNc1FrR3FMTnFkWllpRXNYUGZ0QVBjUnZtVG5LYnlMRVViMDNjY0Z6RlZEdWNhNUNrcU9zNVdCUkQyamkwNmZIQzJpMVM5dTdjQVhmZlJjMGtkWVdKWV9zZ09ScG5lTWlOamdwYk5FMF9FMW1GTjExeFlQZDAxSGxfZw?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-12-20T22:03:00.000Z"
+            "title": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSWRvdjlUNVVfMGthMy1ZbDE3VGNoQ1hZY0tfSlpiWGgwSVFVSWpDRzFrbWZwTjl1czJoMVR5dkhVazdaak1uLXNDbGFtdUYzdktPM3pJNVVtZ9IBX0FVX3lxTE0xVW5ZR1dSdElnODFoLXROM0JUWkJrOTNmMlVFbFRPM21RR0xqZXI1WkxyTWtzaVV6UTJtVnFaemVsa1BaSzJ0QU81MDBvQks3M0hYcHJwWHdjSDNUUk04?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-21T07:54:00.000Z"
           },
           {
-            "title": "쌀, 탄수화물에 대한 오해 넘어…전 생애주기 ‘영양의 닻’ 역할 재조명",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oTFFpb0xfMFdSTGNHYzFNN1lPdUJiOXZ6NnhLdHBWcUFRUG1tcm81aVhqcHVER1NDZTZDUkhiY3Z0ZE1Sd2kxOU5SM3p4RVpRRi1WMGpWMmFIMDJRVVJkUWhUZ2N0RFYwSW0xOQ?oc=5",
-            "source": "농수축산신문",
-            "publishedAt": "2026-12-20T22:00:00.000Z"
+            "title": "KT 위즈, 배정대 두산행·김기연-천현재 영입…좌완 박성웅도 품었다",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wYnV5MHFPV3lrcVdmeEtoSC1SNjV3d09fMU5WWi0xakg2S3I0TC1YUmdIbEl6VlQxWlZ2Y0RxdmFfN213eXZ6VHVVaXc5NHFma2ZNSENwNS14REU?oc=5",
+            "source": "경기일보",
+            "publishedAt": "2026-12-21T07:53:29.000Z"
           },
           {
-            "title": "[오늘날씨] 아침 영하 8도 '뚝'…동해안·경상권 오전까지 비·눈",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16OFpYelZYckZjT21WNllES2lzYzZ5VDNnbmE2VzdDVnJzMHhyM2pnVXcwXzJVTVdmWnNweGk0NEI0bmlfVkQtai1QU0ZTeUF3T3dlRGg5aXFOTHU0?oc=5",
-            "source": "뉴스핌",
-            "publishedAt": "2026-12-20T21:30:00.000Z"
+            "title": "대원미디어, 물거품의 유크로니아 신규 DLC ‘후일담 세트2’ 출시",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1cUpKTHFMUXJfaEVTQzVMbjJ0cGROd18xYmRMLTBLVW95X1NSRTFuZ0QwTmg0RGdWUk02Yk9aTlFSblJKamo2bkVhdW5uVVVlT1lhSDNYdXdwNFhXakEwWUV1MEVHX3BD?oc=5",
+            "source": "PNN",
+            "publishedAt": "2026-12-21T07:26:52.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-20T22:40:04.211Z",
+      "updatedAt": "2026-12-21T08:26:25.400Z",
       "data": {
         "items": [
+          {
+            "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+            "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-21T07:25:04.000Z"
+          },
           {
             "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
             "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-20T22:19:15.000Z"
+            "publishedAt": "2026-12-21T06:32:34.000Z"
           },
           {
-            "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-            "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+            "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-20T17:57:08.000Z"
-          },
-          {
-            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-20T17:12:28.000Z"
+            "publishedAt": "2026-12-21T06:24:40.000Z"
           }
         ]
       }
