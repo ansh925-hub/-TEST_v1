@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-21T08:26:25.400Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T22:35:22.115Z",
+  "date": "2026-12-22",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "city": "서울",
-        "temperature": 2.2,
-        "condition": "구름 조금",
-        "max": 2.5,
-        "min": -5.4,
-        "precipitationChance": 4
+        "temperature": -2.7,
+        "condition": "맑음",
+        "max": 6.4,
+        "min": -2.7,
+        "precipitationChance": 2
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "city": "서울",
-        "pm10": 39.7,
+        "pm10": 78,
         "pm10Grade": "보통",
-        "pm25": 32.4,
-        "pm25Grade": "보통"
+        "pm25": 71.9,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
-        "baseDate": "2026-12-18",
+        "baseDate": "2026-12-21",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1345.05
+            "krw": 1333.26
           },
           "JPY": {
             "unit": 100,
-            "krw": 832.85
+            "krw": 824.94
           },
           "EUR": {
             "unit": 1,
-            "krw": 1439.74
+            "krw": 1427.52
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.64
+            "krw": 198.87
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7301.33,
-            "previousClose": 7196.6,
-            "change": 104.73,
-            "changePct": 1.46,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T21:40:32.000Z",
+            "price": 7349.16,
+            "previousClose": 7301.33,
+            "change": 47.83,
+            "changePct": 0.66,
+            "date": "2026-12-21",
+            "asOf": "2026-12-21T21:43:54.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27826.76,
-            "previousClose": 27406.29,
-            "change": 420.47,
-            "changePct": 1.53,
-            "date": "2026-12-18",
-            "asOf": "2026-12-18T22:15:59.000Z",
+            "price": 27897.92,
+            "previousClose": 27826.76,
+            "change": 71.16,
+            "changePct": 0.26,
+            "date": "2026-12-21",
+            "asOf": "2026-12-21T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5290.34,
-            "previousClose": 5150.48,
-            "change": 139.86,
-            "changePct": 2.72,
-            "date": "2026-12-21",
-            "asOf": "2026-12-21T06:30:40.000Z",
+            "price": 5150.48,
+            "previousClose": 5153.66,
+            "change": -3.18,
+            "changePct": -0.06,
+            "date": "2026-12-18",
+            "asOf": "2026-12-21T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 759.19,
-            "previousClose": 746.92,
-            "change": 12.27,
-            "changePct": 1.64,
-            "date": "2026-12-21",
-            "asOf": "2026-12-21T06:33:00.000Z",
+            "price": 746.92,
+            "previousClose": 743.46,
+            "change": 3.46,
+            "changePct": 0.47,
+            "date": "2026-12-18",
+            "asOf": "2026-12-21T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "items": [
           {
-            "title": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSWRvdjlUNVVfMGthMy1ZbDE3VGNoQ1hZY0tfSlpiWGgwSVFVSWpDRzFrbWZwTjl1czJoMVR5dkhVazdaak1uLXNDbGFtdUYzdktPM3pJNVVtZ9IBX0FVX3lxTE0xVW5ZR1dSdElnODFoLXROM0JUWkJrOTNmMlVFbFRPM21RR0xqZXI1WkxyTWtzaVV6UTJtVnFaemVsa1BaSzJ0QU81MDBvQks3M0hYcHJwWHdjSDNUUk04?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-21T07:54:00.000Z"
+            "title": "예전엔 안 그랬는데…나이 들수록 변비가 심해지는 이유",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lb3NHcFN6STFFTmI3S2xvd3g4a0h4OG9jbU1IYjJud1VjTHBKcmtDaTl5TnEyWVQ0WXJCVzN1d2RHemtTbzU5OXpIMUlvYWdxVjdjeDdlTzBiTUQ1UFNaS2dtQ3M?oc=5",
+            "source": "레이디경향",
+            "publishedAt": "2026-12-21T22:00:00.000Z"
           },
           {
-            "title": "KT 위즈, 배정대 두산행·김기연-천현재 영입…좌완 박성웅도 품었다",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wYnV5MHFPV3lrcVdmeEtoSC1SNjV3d09fMU5WWi0xakg2S3I0TC1YUmdIbEl6VlQxWlZ2Y0RxdmFfN213eXZ6VHVVaXc5NHFma2ZNSENwNS14REU?oc=5",
-            "source": "경기일보",
-            "publishedAt": "2026-12-21T07:53:29.000Z"
+            "title": "美 하원, AI 칩 수출통제 강화법 만장일치 통과…트럼프 서명만 남아",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84cUNjaDNkRl8waURuN2RyX1dibGFiQ0p0bG9FMHI2WTl0MnFWNXhLWWpUdTRZaGZNMDBfQ2tjaHlhVDdzWEVCTHBkY1ptNWFnY2RPbjB5SFVqb184cnBFcHZYRXB5VGJ0S2VoTnFxQzY?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-21T21:48:28.000Z"
           },
           {
-            "title": "대원미디어, 물거품의 유크로니아 신규 DLC ‘후일담 세트2’ 출시",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1cUpKTHFMUXJfaEVTQzVMbjJ0cGROd18xYmRMLTBLVW95X1NSRTFuZ0QwTmg0RGdWUk02Yk9aTlFSblJKamo2bkVhdW5uVVVlT1lhSDNYdXdwNFhXakEwWUV1MEVHX3BD?oc=5",
-            "source": "PNN",
-            "publishedAt": "2026-12-21T07:26:52.000Z"
+            "title": "천왕성 위성 아리엘의 골짜기, 단층 사이 지각이 내려앉아",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Hc25qV0gtekJiNzFxb25Ma0ZLR0JHRzNqc3hiV1NNTG5fUUV3M2VpM1EzZ1plcEF0amt3ak8xRjhJbzhDQi03UTNSMEdVamZNNlQ4ZVhYVExZUGZFSklpMnpKeG5aUQ?oc=5",
+            "source": "비건뉴스",
+            "publishedAt": "2026-12-21T21:44:57.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-21T08:26:25.400Z",
+      "updatedAt": "2026-12-21T22:35:22.115Z",
       "data": {
         "items": [
           {
-            "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-            "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T07:25:04.000Z"
+            "publishedAt": "2026-12-21T22:31:20.000Z"
           },
           {
-            "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-            "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+            "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T06:32:34.000Z"
+            "publishedAt": "2026-12-21T19:58:49.000Z"
           },
           {
-            "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-            "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+            "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+            "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T06:24:40.000Z"
+            "publishedAt": "2026-12-21T19:12:03.000Z"
           }
         ]
       }
