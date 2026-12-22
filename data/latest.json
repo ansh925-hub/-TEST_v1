@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-21T22:35:22.115Z",
+  "generatedAt": "2026-12-22T08:09:13.751Z",
   "date": "2026-12-22",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "city": "서울",
-        "temperature": -2.7,
+        "temperature": 5.3,
         "condition": "맑음",
-        "max": 6.4,
-        "min": -2.7,
+        "max": 6.3,
+        "min": -2.9,
         "precipitationChance": 2
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "city": "서울",
-        "pm10": 78,
+        "pm10": 33.4,
         "pm10Grade": "보통",
-        "pm25": 71.9,
-        "pm25Grade": "나쁨"
+        "pm25": 28,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "baseDate": "2026-12-21",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "items": [
           {
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5150.48,
-            "previousClose": 5153.66,
-            "change": -3.18,
-            "changePct": -0.06,
-            "date": "2026-12-18",
-            "asOf": "2026-12-21T11:05:40.000Z",
+            "price": 5173.41,
+            "previousClose": 5290.34,
+            "change": -116.93,
+            "changePct": -2.21,
+            "date": "2026-12-22",
+            "asOf": "2026-12-22T06:30:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 746.92,
-            "previousClose": 743.46,
-            "change": 3.46,
-            "changePct": 0.47,
-            "date": "2026-12-18",
-            "asOf": "2026-12-21T11:05:40.000Z",
+            "price": 744.27,
+            "previousClose": 759.19,
+            "change": -14.92,
+            "changePct": -1.97,
+            "date": "2026-12-22",
+            "asOf": "2026-12-22T06:33:00.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "items": [
           {
-            "title": "예전엔 안 그랬는데…나이 들수록 변비가 심해지는 이유",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lb3NHcFN6STFFTmI3S2xvd3g4a0h4OG9jbU1IYjJud1VjTHBKcmtDaTl5TnEyWVQ0WXJCVzN1d2RHemtTbzU5OXpIMUlvYWdxVjdjeDdlTzBiTUQ1UFNaS2dtQ3M?oc=5",
-            "source": "레이디경향",
-            "publishedAt": "2026-12-21T22:00:00.000Z"
+            "title": "네타냐후 “미국 없이 대이란 공격 준비”···아이젠코트-트럼프 첫 회담 앞두고 진실 공방",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UHBub3Q0QnU4RmxiT0tBLW5fTjRaYmd3WlVaY2lab0lRSERRSDRtQ3U3VkNpdGdELWxkQzhmbmVqTzhscy1wa2ZuN2U0VE1UYXBrcDZEdzZXUdIBX0FVX3lxTE00cFZJSEV0VDY2dm1CR3BJUy1xYWlQTkVVWHd6X1BfVTU3UmcwUElMcXE5WUUzZlNBTUIyZV96clQ3Z3dhVmpCbkdIQThkcmdBLUZDQ0ctTmFTblAxZjVz?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-22T07:24:00.000Z"
           },
           {
-            "title": "美 하원, AI 칩 수출통제 강화법 만장일치 통과…트럼프 서명만 남아",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84cUNjaDNkRl8waURuN2RyX1dibGFiQ0p0bG9FMHI2WTl0MnFWNXhLWWpUdTRZaGZNMDBfQ2tjaHlhVDdzWEVCTHBkY1ptNWFnY2RPbjB5SFVqb184cnBFcHZYRXB5VGJ0S2VoTnFxQzY?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-21T21:48:28.000Z"
+            "title": "조정식 의장 \"지난 본회의에서 다친 의원들‥위로와 유감\"",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44TkVDd21UZVlQUXRFWHhsZHo5TVAzTTE1aERQQ3NxeGVzV1Z0LWJSMmRodzQ1MmduU3dXalNmR3NQb1NPT1IzRS02WWM0RlhFZm5EZ3pBUmlqeWhzckY3U0JHVmhybFBqY2Zic2Y4ZW1RX0tlZmsyRW5R0gF6QVVfeXFMTnp3VG5UbWFiU0F3YmNjcXptN09nVkFTNkIwUHJlRkJwNVZYbENSd1VkSms3YmhwbWFlWkxma1M3SDd5SWVZNVdUa19wWnR4U0E5M1pHOGp2WlVZaEtjNDJzUU01Q3Q0Mk84TmttNFZUUUNUaHZCSWhDZnc?oc=5",
+            "source": "MBC 뉴스",
+            "publishedAt": "2026-12-22T07:22:09.000Z"
           },
           {
-            "title": "천왕성 위성 아리엘의 골짜기, 단층 사이 지각이 내려앉아",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Hc25qV0gtekJiNzFxb25Ma0ZLR0JHRzNqc3hiV1NNTG5fUUV3M2VpM1EzZ1plcEF0amt3ak8xRjhJbzhDQi03UTNSMEdVamZNNlQ4ZVhYVExZUGZFSklpMnpKeG5aUQ?oc=5",
-            "source": "비건뉴스",
-            "publishedAt": "2026-12-21T21:44:57.000Z"
+            "title": "“대통합 하라” 당 원로들 지적에 “어디까지?” 얼굴 붉힌 장동혁",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kak1zYVRaUm0za1B2X3hzRVpmMkYwVXYyZ1hpN1dKZUk2UXlvTF81eEpJZHZYMkNmMm1zMzgtVzZvYTRUTHg0SG41Nl9FRXp6X1pkV0RETDJYVUdNMFJ1VmdtUHJIYURVNTd2ZlQ4ZmFQVTd2?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-22T07:10:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-21T22:35:22.115Z",
+      "updatedAt": "2026-12-22T08:09:13.751Z",
       "data": {
         "items": [
           {
             "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
             "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T22:31:20.000Z"
+            "publishedAt": "2026-12-22T06:54:51.000Z"
           },
           {
-            "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-            "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+            "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+            "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T19:58:49.000Z"
+            "publishedAt": "2026-12-22T06:00:17.000Z"
           },
           {
-            "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+            "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
             "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-21T19:12:03.000Z"
+            "publishedAt": "2026-12-22T03:36:05.000Z"
           }
         ]
       }
