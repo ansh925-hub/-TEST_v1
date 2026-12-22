@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-22T08:09:13.751Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T22:35:33.221Z",
+  "date": "2026-12-23",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "city": "서울",
-        "temperature": 5.3,
-        "condition": "맑음",
-        "max": 6.3,
-        "min": -2.9,
-        "precipitationChance": 2
+        "temperature": 1.1,
+        "condition": "구름 조금",
+        "max": 8.4,
+        "min": 0.9,
+        "precipitationChance": 35
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "city": "서울",
-        "pm10": 33.4,
+        "pm10": 41.3,
         "pm10Grade": "보통",
-        "pm25": 28,
-        "pm25Grade": "보통"
+        "pm25": 37,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
-        "baseDate": "2026-12-21",
+        "baseDate": "2026-12-22",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1333.26
+            "krw": 1338.88
           },
           "JPY": {
             "unit": 100,
-            "krw": 824.94
+            "krw": 828.1
           },
           "EUR": {
             "unit": 1,
-            "krw": 1427.52
+            "krw": 1431.27
           },
           "CNY": {
             "unit": 1,
-            "krw": 198.87
+            "krw": 199.64
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7349.16,
-            "previousClose": 7301.33,
-            "change": 47.83,
-            "changePct": 0.66,
-            "date": "2026-12-21",
-            "asOf": "2026-12-21T21:43:54.000Z",
+            "price": 7318.07,
+            "previousClose": 7349.16,
+            "change": -31.09,
+            "changePct": -0.42,
+            "date": "2026-12-22",
+            "asOf": "2026-12-22T21:36:55.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27897.92,
-            "previousClose": 27826.76,
-            "change": 71.16,
-            "changePct": 0.26,
-            "date": "2026-12-21",
-            "asOf": "2026-12-21T22:15:59.000Z",
+            "price": 27528.26,
+            "previousClose": 27897.92,
+            "change": -369.66,
+            "changePct": -1.33,
+            "date": "2026-12-22",
+            "asOf": "2026-12-22T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5173.41,
-            "previousClose": 5290.34,
-            "change": -116.93,
-            "changePct": -2.21,
-            "date": "2026-12-22",
-            "asOf": "2026-12-22T06:30:40.000Z",
+            "price": 5290.34,
+            "previousClose": 5150.48,
+            "change": 139.86,
+            "changePct": 2.72,
+            "date": "2026-12-21",
+            "asOf": "2026-12-22T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 744.27,
-            "previousClose": 759.19,
-            "change": -14.92,
-            "changePct": -1.97,
-            "date": "2026-12-22",
-            "asOf": "2026-12-22T06:33:00.000Z",
+            "price": 759.19,
+            "previousClose": 746.92,
+            "change": 12.27,
+            "changePct": 1.64,
+            "date": "2026-12-21",
+            "asOf": "2026-12-22T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "items": [
           {
-            "title": "네타냐후 “미국 없이 대이란 공격 준비”···아이젠코트-트럼프 첫 회담 앞두고 진실 공방",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UHBub3Q0QnU4RmxiT0tBLW5fTjRaYmd3WlVaY2lab0lRSERRSDRtQ3U3VkNpdGdELWxkQzhmbmVqTzhscy1wa2ZuN2U0VE1UYXBrcDZEdzZXUdIBX0FVX3lxTE00cFZJSEV0VDY2dm1CR3BJUy1xYWlQTkVVWHd6X1BfVTU3UmcwUElMcXE5WUUzZlNBTUIyZV96clQ3Z3dhVmpCbkdIQThkcmdBLUZDQ0ctTmFTblAxZjVz?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-22T07:24:00.000Z"
+            "title": "플레이스테이션 6 기반 RDNA 5 획기적인 발전을 약속합니다 Path Tracing 소니의 새로운 특허 덕분에",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm8tV0lXaTNiZTNDdUJadEs1RkIwT0hEVkpaaXR1SmNuUW1GUHRnVHZWNzRFT1R0Nk9PT2RNSmpibXlKOWlVSGR2N25EWS0zTFMwRktwZ0g0QlFFZ2lBLW0xQTZ6U3JnMnBqNU5Ga1l5Q3RsM0xwNmVVZ25qWWtjY1U2a2l2TUgxX2pWTmQ0d1lpSl9jLUF3djdyV1BnZ2hyTTZ0RC16VFh3QzNVLUQzeVB3RnAxZ2F3azhKUnJVQmZLMzg?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-22T22:16:44.000Z"
           },
           {
-            "title": "조정식 의장 \"지난 본회의에서 다친 의원들‥위로와 유감\"",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44TkVDd21UZVlQUXRFWHhsZHo5TVAzTTE1aERQQ3NxeGVzV1Z0LWJSMmRodzQ1MmduU3dXalNmR3NQb1NPT1IzRS02WWM0RlhFZm5EZ3pBUmlqeWhzckY3U0JHVmhybFBqY2Zic2Y4ZW1RX0tlZmsyRW5R0gF6QVVfeXFMTnp3VG5UbWFiU0F3YmNjcXptN09nVkFTNkIwUHJlRkJwNVZYbENSd1VkSms3YmhwbWFlWkxma1M3SDd5SWVZNVdUa19wWnR4U0E5M1pHOGp2WlVZaEtjNDJzUU01Q3Q0Mk84TmttNFZUUUNUaHZCSWhDZnc?oc=5",
-            "source": "MBC 뉴스",
-            "publishedAt": "2026-12-22T07:22:09.000Z"
+            "title": "초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호]",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5",
+            "source": "BRIC",
+            "publishedAt": "2026-12-22T21:56:15.000Z"
           },
           {
-            "title": "“대통합 하라” 당 원로들 지적에 “어디까지?” 얼굴 붉힌 장동혁",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kak1zYVRaUm0za1B2X3hzRVpmMkYwVXYyZ1hpN1dKZUk2UXlvTF81eEpJZHZYMkNmMm1zMzgtVzZvYTRUTHg0SG41Nl9FRXp6X1pkV0RETDJYVUdNMFJ1VmdtUHJIYURVNTd2ZlQ4ZmFQVTd2?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-22T07:10:00.000Z"
+            "title": "\"헤그세스 나와라\"…美민주, 내달 새 의회서 이란전 연쇄청문회",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51YjgwZU5jVDJLUVdQWHFxWTlVbEw0MU5CanRtWW43b1UyMTNVOC1MWEllOG13dHd3akt0S1BSMHYwSXE4SU1CSFZqbTE3SnE0Nlc1dF81ZHhkVHPSAWBBVV95cUxNc3BDNnA5QVZheTh3Rm1GSDhUWk5QeVR4alpiVmVpNzIwMDI4VEVTM1EwaFJta0lZdkU1ZjFWX1RRaTFOeEUzQnFSaEhvWEwyN0pGOUlwNHJ4T0FzVTZZanU?oc=5",
+            "source": "연합뉴스",
+            "publishedAt": "2026-12-22T21:06:52.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-22T08:09:13.751Z",
+      "updatedAt": "2026-12-22T22:35:33.221Z",
       "data": {
         "items": [
           {
-            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+            "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-22T06:54:51.000Z"
+            "publishedAt": "2026-12-22T22:17:03.000Z"
           },
           {
-            "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-            "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+            "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-22T06:00:17.000Z"
+            "publishedAt": "2026-12-22T21:32:03.000Z"
           },
           {
-            "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-            "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+            "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-22T03:36:05.000Z"
+            "publishedAt": "2026-12-22T21:08:21.000Z"
           }
         ]
       }
