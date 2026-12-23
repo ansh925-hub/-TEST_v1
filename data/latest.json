@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-22T22:35:33.221Z",
+  "generatedAt": "2026-12-23T02:28:01.293Z",
   "date": "2026-12-23",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "city": "서울",
-        "temperature": 1.1,
-        "condition": "구름 조금",
-        "max": 8.4,
-        "min": 0.9,
-        "precipitationChance": 35
+        "temperature": 3.9,
+        "condition": "대체로 맑음",
+        "max": 8.5,
+        "min": 1.1,
+        "precipitationChance": 29
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "city": "서울",
-        "pm10": 41.3,
+        "pm10": 44.4,
         "pm10Grade": "보통",
-        "pm25": 37,
+        "pm25": 40.2,
         "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "baseDate": "2026-12-22",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "items": [
           {
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5290.34,
-            "previousClose": 5150.48,
-            "change": 139.86,
-            "changePct": 2.72,
-            "date": "2026-12-21",
-            "asOf": "2026-12-22T11:05:40.000Z",
-            "closed": true,
+            "price": 5219.9,
+            "previousClose": 5290.34,
+            "change": -70.44,
+            "changePct": -1.33,
+            "date": "2026-12-23",
+            "asOf": "2026-12-23T02:07:50.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 759.19,
-            "previousClose": 746.92,
-            "change": 12.27,
-            "changePct": 1.64,
-            "date": "2026-12-21",
-            "asOf": "2026-12-22T11:05:40.000Z",
-            "closed": true,
+            "price": 738.05,
+            "previousClose": 759.19,
+            "change": -21.14,
+            "changePct": -2.78,
+            "date": "2026-12-23",
+            "asOf": "2026-12-23T02:08:00.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,35 +116,41 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "items": [
           {
-            "title": "플레이스테이션 6 기반 RDNA 5 획기적인 발전을 약속합니다 Path Tracing 소니의 새로운 특허 덕분에",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUm8tV0lXaTNiZTNDdUJadEs1RkIwT0hEVkpaaXR1SmNuUW1GUHRnVHZWNzRFT1R0Nk9PT2RNSmpibXlKOWlVSGR2N25EWS0zTFMwRktwZ0g0QlFFZ2lBLW0xQTZ6U3JnMnBqNU5Ga1l5Q3RsM0xwNmVVZ25qWWtjY1U2a2l2TUgxX2pWTmQ0d1lpSl9jLUF3djdyV1BnZ2hyTTZ0RC16VFh3QzNVLUQzeVB3RnAxZ2F3azhKUnJVQmZLMzg?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-22T22:16:44.000Z"
+            "title": "’둠스데이’ 쿠키 차별 논란 일단락…일반관서도 영상 공개",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cnJEYjdUWXRkY2hCeWx6RUtQSGpZLW8yQnpQampZTlFEUG1HcmNnN1V5UFZUZU9WQW5uaDdiSFdXRUdoZ0FIM2FpZXN2WjZCNGRnOUVWbGg5TUw2ajIzYlpiVklBZUU?oc=5",
+            "source": "연합뉴스TV",
+            "publishedAt": "2026-12-23T01:20:00.000Z"
           },
           {
-            "title": "초고령사회, 치매 연구개발의 패러다임 전환 [한림원의 목소리 제125호]",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb3FtdVk2U0xGZHpVRjM2dWRXMU9FaTdrSXB6dTNFamRNaHFxVlQyOW1JNm02bGMxRFFSOFloQzJlV09xRVdJYnYzTmwxcThPSDRxXzdtQmxDUTFCSlJGYzYwc0dNQ0dKM0FuNzJVQ2NCMXBkQjY1d2hXTjZ6dlBGNw?oc=5",
-            "source": "BRIC",
-            "publishedAt": "2026-12-22T21:56:15.000Z"
+            "title": "크리스마스 선물 가득...'리니지M', 풍성한 연말 이벤트 돌입",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wQVJRMl81UlRZSWFGQ0JVTHNQYjlBTXlDbDhTWHVJdHBzNWpwNjR2N1BpaGZrQm5vNU5Nd2hNWmZaVlJKQ3R5Sm8ya3ZBdUZLZTVMOEJaY1VnS19lWU1HemZpQ0JQV0lYbEtndQ?oc=5",
+            "source": "플레이포럼",
+            "publishedAt": "2026-12-23T01:17:59.000Z"
           },
           {
-            "title": "\"헤그세스 나와라\"…美민주, 내달 새 의회서 이란전 연쇄청문회",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51YjgwZU5jVDJLUVdQWHFxWTlVbEw0MU5CanRtWW43b1UyMTNVOC1MWEllOG13dHd3akt0S1BSMHYwSXE4SU1CSFZqbTE3SnE0Nlc1dF81ZHhkVHPSAWBBVV95cUxNc3BDNnA5QVZheTh3Rm1GSDhUWk5QeVR4alpiVmVpNzIwMDI4VEVTM1EwaFJta0lZdkU1ZjFWX1RRaTFOeEUzQnFSaEhvWEwyN0pGOUlwNHJ4T0FzVTZZanU?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-22T21:06:52.000Z"
+            "title": "미국의 반도체 수출규제에 일본 장비업계 촉각…실적 악화 우려",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TWmQtaGtrejViYW4zRzRtQWYyVDdHcENzcGo5QjY1alNEYV9NdURhZVQydkJzOFNEX2RDaE42RjNNVHRoejh5aVZnQ1pwTHpyNk9Ed2xsS1p2YWs?oc=5",
+            "source": "KBS 뉴스",
+            "publishedAt": "2026-12-23T01:13:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-22T22:35:33.221Z",
+      "updatedAt": "2026-12-23T02:28:01.293Z",
       "data": {
         "items": [
+          {
+            "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-23T01:08:35.000Z"
+          },
           {
             "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
             "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -156,12 +162,6 @@
             "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
             "publishedAt": "2026-12-22T21:32:03.000Z"
-          },
-          {
-            "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-22T21:08:21.000Z"
           }
         ]
       }
