@@ -58,9 +58,15 @@ jobs:
         id: commit
         # 실패 알림 시험 실행(일부러 망가뜨린 결과)과 검사에 걸린 데이터는 커밋하지 않는다
         if: inputs.force_fail == '' && steps.collect.outputs.invalid != 'true'
+        env:
+          # 저장소 주인 이름으로 커밋해서 주인의 잔디(기여 그래프)에 남긴다. 이메일은 GitHub noreply 주소.
+          OWNER: ${{ github.repository_owner }}
+          OWNER_ID: ${{ github.repository_owner_id }}
+          # 커밋 시각을 한국 시간으로 남긴다 (UTC면 아침 수집이 잔디에서 전날로 계산됨)
+          TZ: Asia/Seoul
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "$OWNER"
+          git config user.email "${OWNER_ID}+${OWNER}@users.noreply.github.com"
           git add data/
           # 수집 시각(generatedAt/updatedAt/failedAt)만 바뀐 경우는 커밋하지 않는다
           if ! git diff --cached -U0 data/ | grep -E '^[+-] ' | grep -vqE '"(generatedAt|updatedAt|failedAt)"'; then
