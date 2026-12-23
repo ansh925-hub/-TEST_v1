@@ -1,81 +1,81 @@
 {
-  "generatedAt": "2026-12-23T08:09:38.786Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T22:34:59.002Z",
+  "date": "2026-12-24",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "city": "서울",
-        "temperature": 7.8,
-        "condition": "대체로 맑음",
-        "max": 8.8,
-        "min": 1.1,
-        "precipitationChance": 22
+        "temperature": -2.6,
+        "condition": "흐림",
+        "max": 4.4,
+        "min": -2.7,
+        "precipitationChance": 6
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "city": "서울",
-        "pm10": 51.5,
+        "pm10": 52.4,
         "pm10Grade": "보통",
-        "pm25": 41.7,
+        "pm25": 48.4,
         "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
-        "baseDate": "2026-12-22",
+        "baseDate": "2026-12-23",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1338.88
+            "krw": 1338.7
           },
           "JPY": {
             "unit": 100,
-            "krw": 828.1
+            "krw": 827.58
           },
           "EUR": {
             "unit": 1,
-            "krw": 1431.27
+            "krw": 1429.47
           },
           "CNY": {
             "unit": 1,
-            "krw": 199.64
+            "krw": 199.72
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7349.16,
-            "previousClose": 7301.33,
-            "change": 47.83,
-            "changePct": 0.66,
-            "date": "2026-12-21",
-            "asOf": "2026-12-22T21:36:55.000Z",
+            "price": 7378.44,
+            "previousClose": 7349.16,
+            "change": 29.28,
+            "changePct": 0.4,
+            "date": "2026-12-23",
+            "asOf": "2026-12-23T21:31:24.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27897.92,
-            "previousClose": 27826.76,
-            "change": 71.16,
-            "changePct": 0.26,
-            "date": "2026-12-21",
-            "asOf": "2026-12-22T22:15:59.000Z",
+            "price": 27865.04,
+            "previousClose": 27897.92,
+            "change": -32.88,
+            "changePct": -0.12,
+            "date": "2026-12-23",
+            "asOf": "2026-12-23T22:15:59.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -84,30 +84,30 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5223.44,
-            "previousClose": 5290.34,
-            "change": -66.9,
-            "changePct": -1.26,
-            "date": "2026-12-23",
-            "asOf": "2026-12-23T06:32:20.000Z",
+            "price": 5290.34,
+            "previousClose": 5150.48,
+            "change": 139.86,
+            "changePct": 2.72,
+            "date": "2026-12-21",
+            "asOf": "2026-12-23T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 740.53,
-            "previousClose": 759.19,
-            "change": -18.66,
-            "changePct": -2.46,
-            "date": "2026-12-23",
-            "asOf": "2026-12-23T06:32:30.000Z",
+            "price": 759.19,
+            "previousClose": 746.92,
+            "change": 12.27,
+            "changePct": 1.64,
+            "date": "2026-12-21",
+            "asOf": "2026-12-23T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
           }
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "items": [
           {
-            "title": "코스피, 기관 매수에 1% 반등‥5,220선 마감",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaXZ3LTZWNTA0aDRPWW1lTXZyR2pEbjFnSG5XaUNyeWY0Ty1XQVF5VEdYRFZ2YVNIa25xQ0JER3VzZ0tIMEFYV3d1aTJGTlVUazdNZnVJWU5KeVMxSDdYdHQzOGx5N0VTYmxPV1gzSHlpdWRsU1HSAXZBVV95cUxPam04SklkMnBIVThvOVZWemJRRUNQanRhZmx2MFA3N3BPZGp5NmN1cURlYzBiWUpldDlsaTVkd3lvWUR3MHIzazViTGZQSGJSUndJMzhwVHZOMkVxdjRoaTZsMU9vQTMxTk1KU1E5NmFFMEZxd1dR?oc=5",
-            "source": "MBC 뉴스",
-            "publishedAt": "2026-12-23T07:21:25.000Z"
+            "title": "’아랍계 사냥’ 시위대에 이스라엘 버스기사·의료진 파업",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81SUVyLUo4VjM0bzJmMG1NSDh4LThPR1B4dFJtcDJHazdGSHdOaWhmaFZ6eGFPTmxWdkNPOXdTUXN6WnRnLVZ5ZDZ0MElmc2JzMGVPNXA5MGlpQ1Y2dmNmeU9vWmVyNGM?oc=5",
+            "source": "연합뉴스TV",
+            "publishedAt": "2026-12-23T22:13:00.000Z"
           },
           {
-            "title": "1000억원대 FA시장 눈 앞인데...거꾸로 가는 LG",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZXhsRHhZNEs2Q3JHMWo4VjdSRGFKOXY0NVVuSk1pcV9ESkRLM19YS0VLVDZwVTJ3amVSYUdaSTVaQXVzcEE2R0pFbjBtVFc4Q3VuSzJOWE5BRGZyRGFZR0E4S2JjTGRiSm5wRGF0YTRqeEdLdFF3Uw?oc=5",
-            "source": "서울신문",
-            "publishedAt": "2026-12-23T06:49:40.000Z"
+            "title": "9년 법정 다툼 끝나나…최태원·노소영 재산분할 재상고심 결론",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5",
+            "source": "KBC광주방송",
+            "publishedAt": "2026-12-23T22:05:02.000Z"
           },
           {
-            "title": "이 대통령, 서귀포 ‘호우·우박 피해’ 3개 읍·면 특별재난지역 선포",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02OFFXNEJtNG9uTUZObHZEQWpFVHRVMGM3ajBCUTZPVTFtRVJrVzRBOTJfZ0RTMGlFSmg2SFdqZG1Ja21ybDNHRjZiTjhKbmU4VFBKOVI1R2pqOG9pbFUxNG1fUDRUZVM2dl8w?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-23T06:42:00.000Z"
+            "title": "마블 스파이더맨 3는 2028년 또는 2029년에 PS5와 PS6로 출시될 예정입니다.",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUlPd3JEc0hGaUZZb1VLejBEOUZtTTNnUVBiQVB2RVZCa0F4SzFuRUNmZkZiS3g0UVEySzZfdVlndzItQWZUN0txYXJTTVVCQnJtTWtEcVYxMzczWVlUN193UC1iUjRjSWtqMHUtNG9rTE5UcW9lWHB2bDFsUHVNNk9HWkFHWVRJZ1VKVmtya2pfZGY5MWt3SnpB?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-23T21:44:21.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-23T08:09:38.786Z",
+      "updatedAt": "2026-12-23T22:34:59.002Z",
       "data": {
         "items": [
           {
-            "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-            "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+            "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+            "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-23T08:04:26.000Z"
+            "publishedAt": "2026-12-23T22:16:20.000Z"
           },
           {
-            "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-            "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-23T08:03:46.000Z"
-          },
-          {
-            "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+            "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
             "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-23T07:21:26.000Z"
+            "publishedAt": "2026-12-23T18:43:15.000Z"
+          },
+          {
+            "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+            "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-23T16:56:28.000Z"
           }
         ]
       }
