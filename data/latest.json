@@ -1,35 +1,33 @@
 {
-  "generatedAt": "2026-12-24T22:33:33.824Z",
+  "generatedAt": "2026-12-25T08:10:02.457Z",
   "date": "2026-12-25",
   "sources": {
     "weather": {
-      "ok": false,
-      "error": "HTTP 429: https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=1",
-      "failedAt": "2026-12-24T22:33:33.824Z",
-      "updatedAt": "2026-12-24T08:09:47.816Z",
+      "ok": true,
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "city": "서울",
-        "temperature": 4.6,
-        "condition": "구름 조금",
-        "max": 5.4,
-        "min": -2.3,
-        "precipitationChance": 33
+        "temperature": -3.6,
+        "condition": "맑음",
+        "max": 0.8,
+        "min": -11.4,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "city": "서울",
-        "pm10": 46.1,
-        "pm10Grade": "보통",
-        "pm25": 39.8,
-        "pm25Grade": "나쁨"
+        "pm10": 16.4,
+        "pm10Grade": "좋음",
+        "pm25": 15.8,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -54,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "items": [
           {
@@ -86,17 +84,17 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5223.44,
-            "previousClose": 5173.41,
-            "change": 50.03,
-            "changePct": 0.97,
-            "date": "2026-12-23",
+            "price": 5246.43,
+            "previousClose": 5223.44,
+            "change": 22.99,
+            "changePct": 0.44,
+            "date": "2026-12-24",
             "asOf": "2026-12-24T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -104,11 +102,11 @@
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 740.53,
-            "previousClose": 744.27,
-            "change": -3.74,
-            "changePct": -0.5,
-            "date": "2026-12-23",
+            "price": 737.23,
+            "previousClose": 740.53,
+            "change": -3.3,
+            "changePct": -0.45,
+            "date": "2026-12-24",
             "asOf": "2026-12-24T11:05:40.000Z",
             "closed": true,
             "via": "Yahoo Finance"
@@ -118,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "items": [
           {
-            "title": "한쪽은 말라가고 한쪽은 잠기고…슈퍼 엘니뇨에 멍드는 남미",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0c2VOdnlJeGFZSWZodVhYbWM5aXpDM1dMM3lHMENtU0xnbE9HWjJyRGY2NGxZTkhZbm5LR1pqSjB3WW9jcE9IZTZpdHgxcTl3V1JlcnpLYTQ4MkHSAWBBVV95cUxOV2hfVjB6bHg2TWJYcHN3M00yWnJGeFFFaHdSN0d3Sk9Eal9fQW9ZeDJYNG1CeGpOZS1DWkFRVWE2dlZCSXpfZzlWV2VtWklEb2R2MEhBZ01IWWplaGVEdlI?oc=5",
-            "source": "연합뉴스",
-            "publishedAt": "2026-12-24T22:12:51.000Z"
+            "title": "\"떡볶이 먹고 싶다\" 크리스마스에 한국 찾은 日스타 오사카 나오미... 韓선수 묻자 \"정현, 호주오픈 4강 기억에 남아\" [인천 현장]",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5WHdRNXJxRUg2Zi1BNmRoMFo0T2xDWGd0NGxKNFE2OWMzSkNNcEF5LW1uNHpZUGtpREt6aDlLRjVhQU5pRWlieVVHNENwS2lubm11bHJNd044YldzdVhodm16eXJMNFhRa1HSAW9BVV95cUxPVWYwbkFXX2tZUmd5aFBCRmdUdWk4dkUxZHdPVmlLMkYtZV9lRkZnTGxselB3RFZNNF9XR0l3bkZzRXhBQVY4NC05OUhnNkR4NzhBajRIdlpYNW1mRVcxOUpubUZ1bGhfaWlWR2lsMDA?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-25T07:39:08.000Z"
           },
           {
-            "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yWk5lLWNIOFMyS1BaWUVGNFdMY1pkUWtGWnZqZ1hBODJzVFUwNTAxNXFPdWJGQkNFeGJIT2hGM3Z6c182RUdXeHBMZ1VBYk11eE5uVHVDel92MU5OQWV2MEtPRWpobjg?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-12-24T22:01:00.000Z"
+            "title": "[AI그래픽] 25일 KBL 창원 LG-한국가스공사전 기록, 가스공사 리바운드 7개 우위",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbUkteUlKMU9fc1NtQXdCUTQ4TUM0VnBlMWk1LXNCR05KX0FnVDdaRVdfQ1JmbXJITjBmYlVNU090SExiUG5WU2tYVHpEcF8tVV9QZWFadkJNd0ts?oc=5",
+            "source": "뉴스핌",
+            "publishedAt": "2026-12-25T07:34:00.000Z"
           },
           {
-            "title": "“같은 뇌 손상에도 남녀 기억력은 다르다?”… 알츠하이머 연구서 뜻밖의 발견",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRkJ2MUtpVzlYNC1tM1lvb2JHclVFYS1WMkhFbzNwMEpjS29VbVB3WTBGTjBlX3JmWFdwNWhvRzdYbGtncXJDdC0yX1lyNU1sZnc2TVJsZVdLTVRIemUybk1vVHNYNkFZUVE?oc=5",
-            "source": "하이닥",
-            "publishedAt": "2026-12-24T22:00:00.000Z"
+            "title": "[단독] 조석래 사망 수사, 의료진 고의 정황에 과실치사→살인으로 혐의 전환",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-25T06:57:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-24T22:33:33.824Z",
+      "updatedAt": "2026-12-25T08:10:02.457Z",
       "data": {
         "items": [
+          {
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-25T05:56:40.000Z"
+          },
           {
             "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
             "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-24T21:22:33.000Z"
+            "publishedAt": "2026-12-25T01:21:15.000Z"
           },
           {
-            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+            "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+            "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-24T20:56:02.000Z"
-          },
-          {
-            "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-            "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-24T20:54:43.000Z"
+            "publishedAt": "2026-12-25T00:22:28.000Z"
           }
         ]
       }
