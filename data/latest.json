@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-25T08:10:02.457Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T22:35:26.804Z",
+  "date": "2026-12-26",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "city": "서울",
-        "temperature": -3.6,
+        "temperature": -14.7,
         "condition": "맑음",
-        "max": 0.8,
-        "min": -11.4,
+        "max": -7.8,
+        "min": -14.8,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "city": "서울",
-        "pm10": 16.4,
+        "pm10": 12.3,
         "pm10Grade": "좋음",
-        "pm25": 15.8,
-        "pm25Grade": "보통"
+        "pm25": 11.7,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "items": [
           {
-            "title": "\"떡볶이 먹고 싶다\" 크리스마스에 한국 찾은 日스타 오사카 나오미... 韓선수 묻자 \"정현, 호주오픈 4강 기억에 남아\" [인천 현장]",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5WHdRNXJxRUg2Zi1BNmRoMFo0T2xDWGd0NGxKNFE2OWMzSkNNcEF5LW1uNHpZUGtpREt6aDlLRjVhQU5pRWlieVVHNENwS2lubm11bHJNd044YldzdVhodm16eXJMNFhRa1HSAW9BVV95cUxPVWYwbkFXX2tZUmd5aFBCRmdUdWk4dkUxZHdPVmlLMkYtZV9lRkZnTGxselB3RFZNNF9XR0l3bkZzRXhBQVY4NC05OUhnNkR4NzhBajRIdlpYNW1mRVcxOUpubUZ1bGhfaWlWR2lsMDA?oc=5",
-            "source": "머니투데이",
-            "publishedAt": "2026-12-25T07:39:08.000Z"
+            "title": "플레이스테이션 게이머들은 할인 기간 동안 마피아 시리즈 4편과 후속작인 하이 온 라이프 2를 구매하는 것의 장점을 비교했습니다.",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWhGQjhrWktuSWVYdllYU294Q1p4MUh5MFY5OTdQYWZvaWdqWVR2SW93Z3B0MGNFajQ5X01qbWQ1bjdrdExPdXhyVy1fOEYxS2FROXRONDh3RzA1a2dwTHY2bl9mRk9iNkZfS1Y5TU1USWNBVXpkVVJtWGtvX3dCbU9kUkdSYmk2Ml92dmNqMVR4a3p3YzE5UEg2S29KUTQ2VkZjbTZHcW00dEt5QXBRNjg3Vlcwc0xoTmQ3MWUtRzFzZElhT0ozTmRIdFMtWFY5enBZZ0c0MA?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-25T22:24:02.000Z"
           },
           {
-            "title": "[AI그래픽] 25일 KBL 창원 LG-한국가스공사전 기록, 가스공사 리바운드 7개 우위",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJbUkteUlKMU9fc1NtQXdCUTQ4TUM0VnBlMWk1LXNCR05KX0FnVDdaRVdfQ1JmbXJITjBmYlVNU090SExiUG5WU2tYVHpEcF8tVV9QZWFadkJNd0ts?oc=5",
-            "source": "뉴스핌",
-            "publishedAt": "2026-12-25T07:34:00.000Z"
+            "title": "Xbox Series X 커뮤니티에서 GTA 6를 포함한 최고의 게임 목록을 작성했습니다. Forza 2026년 말까지 호라이즌 6 출시",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9CSGZlOWtObHpWVmg3UFA1TzkwWU1TTTF1c3N5aGp0Y0pDY1dHQlpDM0lRVDY3dW5kdVd4eEg4MXhxWTFfZUQ5M0tqbHdmTTVtQ0ZNQ0tvM21MX09CRWxTbk5pUnJYVjNXY3VUaXR4ZE5Yejc4QXVRdWRoelJWS0U2bWxoWnhUTkl1a2VFN1lGT1pMNm1EUDIzTTlYS2FaSklwSlVpOGRJTk95Ri1uUWFicFJFTjFORmFLaXhGamMyUDJWVXZ0cm9tNEg3MjVXQktj?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-25T21:54:30.000Z"
           },
           {
-            "title": "[단독] 조석래 사망 수사, 의료진 고의 정황에 과실치사→살인으로 혐의 전환",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-25T06:57:00.000Z"
+            "title": "[미리보는 CES] 中, AI 물량 공세…K-스타트업, 딥테크로 맞불",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBROWdSdHZMUDhRTS1VeGZmS1JrUWloZi1WRmVUOU8yejY1QWpMV0lvQWkwQ0hVTjhwSnVtdlpJMHFQNlk1aEk0U0NZWTNFV1RSWnRGZnBaM1pxbi1nNVFHeUtOb2lNMENjalkycFhGSFnSAXRBVV95cUxQMFdBb1FtNGtfYU96TUhPS1F6NW4wbDhDNWFJOG9zdlhISXdYWmc3dWFTU0dYdTJiWXVDdUNNcmgwNDRfbEpmOFZGS3ZzTnpyVENtUzhYUXV0N2lYQkY2c2JaNzZmVzNLa3JJanJ5TThqdmVjZw?oc=5",
+            "source": "IT조선",
+            "publishedAt": "2026-12-25T21:00:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-25T08:10:02.457Z",
+      "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "items": [
           {
-            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T05:56:40.000Z"
+            "publishedAt": "2026-12-25T22:23:34.000Z"
           },
           {
-            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-            "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T01:21:15.000Z"
+            "publishedAt": "2026-12-25T21:15:05.000Z"
           },
           {
-            "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-            "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T00:22:28.000Z"
+            "publishedAt": "2026-12-25T19:26:38.000Z"
           }
         ]
       }
