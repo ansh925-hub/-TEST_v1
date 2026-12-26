@@ -1,35 +1,33 @@
 {
-  "generatedAt": "2026-12-26T07:55:20.136Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T22:28:01.796Z",
+  "date": "2026-12-27",
   "sources": {
     "weather": {
-      "ok": false,
-      "error": "HTTP 429: https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=1",
-      "failedAt": "2026-12-26T07:55:20.136Z",
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "ok": true,
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "city": "서울",
-        "temperature": -14.7,
+        "temperature": -11.9,
         "condition": "맑음",
-        "max": -7.8,
-        "min": -14.8,
-        "precipitationChance": 0
+        "max": -0.8,
+        "min": -11.9,
+        "precipitationChance": 75
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "city": "서울",
-        "pm10": 6.1,
+        "pm10": 15.7,
         "pm10Grade": "좋음",
-        "pm25": 5.3,
+        "pm25": 14.7,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -54,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "items": [
           {
@@ -86,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "items": [
           {
@@ -118,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "items": [
           {
-            "title": "[사진]엘레나 리바키나 꺾고 미소 짓는 아리나 사발렌카",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFVYazRFWFQ4a2ZDeDZFQ0dQZW04eXBuUDBDV2VOVk5DX3FNaUdQQ0RLd1NXSVpLREdaQ0NmS2IzZVJQaThXeExUT3RLVlYzdGpUa2Q1MzAzVmN0ZDVIZTFab2cxZGNIS0kyNnFBWlFYU1hrUDFtODZUdVhXbGdWb18zYVpoZEN50gGcAUFVX3lxTFBNQ2lXdUs4aGVwS0Y2MV8xcmhRYlFLS243QWp1ck1TWWFVOW1tdGFrYl9HbHFOZ0NLYk1SQ21TeGFsWmtFcE5FaHF6RUpJeUVhQ0NQaFJVRkZQMDJtS2NKUDVIRktQNk9RTEhtdF9DVHRaa2dOLUJGSlRDRXd0MVVqbzhIY1kzTnY5a3RBbnRLNHlGTGJhQ2VEUXRZUA?oc=5",
-            "source": "Chosunbiz",
-            "publishedAt": "2026-12-26T07:34:00.000Z"
+            "title": "슈퍼 엘니뇨에 남미 폭우 피해 속출…에콰도르서 17명 사망",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bEVuTnJITXFCZkExREg2dDBobExzc0x3M3NXWlViVlYxY3lHVXppclJTY1lZR21KVTNuTWlhSU5tVFhjS1BPS0FzcFdfOWRNN1BfYy1GandYekFidDA2MkJha3hHc3RyRlhjd2w0SVhDYUnSAWZBVV95cUxNQnVjYk1oTFRSMWZ6bzd2bDNta2hVMnFEejF1X0p0YTFfcWk2NGkzVDNWZjdZSlBMMEo4SzVNeURQYzRKVVR5S0x4Zmk5S2FsNlRxZGxNTGkyZGw1WmxldnlkZW5aa1E?oc=5",
+            "source": "동아일보",
+            "publishedAt": "2026-12-26T22:07:29.000Z"
           },
           {
-            "title": "류근 \"전남대생들, 부모·형제 배신\"…조희대 탄핵 규탄 결의 비판",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-12-26T06:52:00.000Z"
+            "title": "레딧 사용자들은 스팀덱 휴대용 콘솔에서 GTA 6를 35FPS 이상으로 실행하는 것에 대해 논의했습니다.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGFEYzNiWG5hZnBGUm9USVowMzE5SzdKZ1VmRUpOZERUYmRUVWxFYW55bFd6QmJxSlJyTzRaVmZKYkJCcnBuUHFUVDh6SUVVR3I5RzBRaGk1dXhfYzZVbzRNclcxNTRhNVVUSnZDaE9YaVVaNVREYWoyVHVIdWVsYmtlVXJfdFVYd01Xcjkxa2tXVmxpWXZQT2RFdjNGZkhhdV91MVlad0hjQ3M?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-26T21:46:03.000Z"
           },
           {
-            "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5",
-            "source": "연합인포맥스",
-            "publishedAt": "2026-12-26T06:31:53.000Z"
+            "title": "미 공중급유기 19대 플로리다로 이동…쿠바 공격 움직임에 공화당도 제동",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XSElfbzZGX2hKRjFoMF9qZ3dzY2ZrekRjRE1DVDJkZnJBT3d1Tkp0dEhQaUxWUlVfTmk0WHBCWS16QTJRQVlDNkVFajJyQ05OTm9XQl9xd2hLbWU0b19JWERMUmlxU1JocHhlXy1XWQ?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-26T21:43:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-26T07:55:20.136Z",
+      "updatedAt": "2026-12-26T22:28:01.796Z",
       "data": {
         "items": [
           {
-            "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-26T07:32:20.000Z"
+            "publishedAt": "2026-12-26T21:38:10.000Z"
           },
           {
-            "title": "Al Jazeera network banned from operating in Pakistan",
-            "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+            "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-26T07:05:51.000Z"
+            "publishedAt": "2026-12-26T20:45:16.000Z"
           },
           {
-            "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-            "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+            "title": "Watch: Landslide captured on CCTV in Indonesia",
+            "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-26T05:23:39.000Z"
+            "publishedAt": "2026-12-26T20:33:37.000Z"
           }
         ]
       }
