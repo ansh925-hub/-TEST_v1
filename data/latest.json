@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-25T22:35:26.804Z",
+  "generatedAt": "2026-12-26T07:55:20.136Z",
   "date": "2026-12-26",
   "sources": {
     "weather": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP 429: https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FSeoul&forecast_days=1",
+      "failedAt": "2026-12-26T07:55:20.136Z",
       "updatedAt": "2026-12-25T22:35:26.804Z",
       "data": {
         "city": "서울",
@@ -16,18 +18,18 @@
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "city": "서울",
-        "pm10": 12.3,
+        "pm10": 6.1,
         "pm10Grade": "좋음",
-        "pm25": 11.7,
+        "pm25": 5.3,
         "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -52,7 +54,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "items": [
           {
@@ -84,7 +86,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "items": [
           {
@@ -116,52 +118,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "items": [
           {
-            "title": "플레이스테이션 게이머들은 할인 기간 동안 마피아 시리즈 4편과 후속작인 하이 온 라이프 2를 구매하는 것의 장점을 비교했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWhGQjhrWktuSWVYdllYU294Q1p4MUh5MFY5OTdQYWZvaWdqWVR2SW93Z3B0MGNFajQ5X01qbWQ1bjdrdExPdXhyVy1fOEYxS2FROXRONDh3RzA1a2dwTHY2bl9mRk9iNkZfS1Y5TU1USWNBVXpkVVJtWGtvX3dCbU9kUkdSYmk2Ml92dmNqMVR4a3p3YzE5UEg2S29KUTQ2VkZjbTZHcW00dEt5QXBRNjg3Vlcwc0xoTmQ3MWUtRzFzZElhT0ozTmRIdFMtWFY5enBZZ0c0MA?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-25T22:24:02.000Z"
+            "title": "[사진]엘레나 리바키나 꺾고 미소 짓는 아리나 사발렌카",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFVYazRFWFQ4a2ZDeDZFQ0dQZW04eXBuUDBDV2VOVk5DX3FNaUdQQ0RLd1NXSVpLREdaQ0NmS2IzZVJQaThXeExUT3RLVlYzdGpUa2Q1MzAzVmN0ZDVIZTFab2cxZGNIS0kyNnFBWlFYU1hrUDFtODZUdVhXbGdWb18zYVpoZEN50gGcAUFVX3lxTFBNQ2lXdUs4aGVwS0Y2MV8xcmhRYlFLS243QWp1ck1TWWFVOW1tdGFrYl9HbHFOZ0NLYk1SQ21TeGFsWmtFcE5FaHF6RUpJeUVhQ0NQaFJVRkZQMDJtS2NKUDVIRktQNk9RTEhtdF9DVHRaa2dOLUJGSlRDRXd0MVVqbzhIY1kzTnY5a3RBbnRLNHlGTGJhQ2VEUXRZUA?oc=5",
+            "source": "Chosunbiz",
+            "publishedAt": "2026-12-26T07:34:00.000Z"
           },
           {
-            "title": "Xbox Series X 커뮤니티에서 GTA 6를 포함한 최고의 게임 목록을 작성했습니다. Forza 2026년 말까지 호라이즌 6 출시",
-            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQU9CSGZlOWtObHpWVmg3UFA1TzkwWU1TTTF1c3N5aGp0Y0pDY1dHQlpDM0lRVDY3dW5kdVd4eEg4MXhxWTFfZUQ5M0tqbHdmTTVtQ0ZNQ0tvM21MX09CRWxTbk5pUnJYVjNXY3VUaXR4ZE5Yejc4QXVRdWRoelJWS0U2bWxoWnhUTkl1a2VFN1lGT1pMNm1EUDIzTTlYS2FaSklwSlVpOGRJTk95Ri1uUWFicFJFTjFORmFLaXhGamMyUDJWVXZ0cm9tNEg3MjVXQktj?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-25T21:54:30.000Z"
+            "title": "류근 \"전남대생들, 부모·형제 배신\"…조희대 탄핵 규탄 결의 비판",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-12-26T06:52:00.000Z"
           },
           {
-            "title": "[미리보는 CES] 中, AI 물량 공세…K-스타트업, 딥테크로 맞불",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBROWdSdHZMUDhRTS1VeGZmS1JrUWloZi1WRmVUOU8yejY1QWpMV0lvQWkwQ0hVTjhwSnVtdlpJMHFQNlk1aEk0U0NZWTNFV1RSWnRGZnBaM1pxbi1nNVFHeUtOb2lNMENjalkycFhGSFnSAXRBVV95cUxQMFdBb1FtNGtfYU96TUhPS1F6NW4wbDhDNWFJOG9zdlhISXdYWmc3dWFTU0dYdTJiWXVDdUNNcmgwNDRfbEpmOFZGS3ZzTnpyVENtUzhYUXV0N2lYQkY2c2JaNzZmVzNLa3JJanJ5TThqdmVjZw?oc=5",
-            "source": "IT조선",
-            "publishedAt": "2026-12-25T21:00:00.000Z"
+            "title": "中 추격에 좁혀진 AI 격차…美 반도체 수출 규제로 반전하나",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI?oc=5",
+            "source": "연합인포맥스",
+            "publishedAt": "2026-12-26T06:31:53.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-25T22:35:26.804Z",
+      "updatedAt": "2026-12-26T07:55:20.136Z",
       "data": {
         "items": [
           {
-            "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+            "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
             "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T22:23:34.000Z"
+            "publishedAt": "2026-12-26T07:32:20.000Z"
           },
           {
-            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+            "title": "Al Jazeera network banned from operating in Pakistan",
+            "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T21:15:05.000Z"
+            "publishedAt": "2026-12-26T07:05:51.000Z"
           },
           {
-            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+            "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+            "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-25T19:26:38.000Z"
+            "publishedAt": "2026-12-26T05:23:39.000Z"
           }
         ]
       }
