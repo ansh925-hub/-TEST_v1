@@ -7,6 +7,8 @@ const at = (p) => new URL(p, import.meta.url);
 const db = JSON.parse(readFileSync(at('db/db.json'), 'utf8'));
 const fields = JSON.parse(readFileSync(at('db/fields.json'), 'utf8'));
 
+const later = JSON.parse(readFileSync(at('db/later.json'), 'utf8'));
+
 delete db['_설명'];
 for (const f of fields) {
   const [group, key] = f.key.split('.');
@@ -44,5 +46,11 @@ ${table(['정보', '있던 화면', '숨긴 날', '이유', '원본 위치'], hi
 Claude의 제안이고 아직 결정되지 않았다. 지금은 화면에 보인다.
 
 ${table(['정보', '지금 보이는 화면', '제안 이유', '원본 위치'], suggest.map((f) => [f.name, f.where, f.suggest, f.key]))}
+
+## 나중에 만들 화면
+
+1차는 어항만 만든다. 아래 화면은 지우지 않고 와이어프레임의 "나중에" 묶음에 남겨 둔다.
+
+${table(['기능', '화면'], later.map((x) => [x.name, x.screens]))}
 `);
 console.log(`완료: 보임 ${fields.length - hidden.length}개, 숨김 ${hidden.length}개, 후보 ${suggest.length}개`);

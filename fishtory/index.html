@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.4</title>
-<meta name="claude:search" content="낚시와 어항 게임 피싱토리의 클릭형 와이어프레임. 어항, 낚시, 마트, 도감 등 화면을 눌러 이동하고 번호 설명을 읽는다. 회색 상자로 그린 뼈대 화면이며 보이는 정보와 숨긴 정보 목록도 있다. Clickable game UI wireframe.">
+<title>피싱토리 와이어프레임 v0.5</title>
+<meta name="claude:search" content="낚시와 어항 게임 피싱토리의 클릭형 와이어프레임. 1차 범위인 어항 화면과 나중에 만들 낚시, 마트 화면을 눌러 이동하고 번호 설명을 읽는다. 회색 상자로 그린 뼈대 화면이며 보이는 정보와 숨긴 정보 목록도 있다. Clickable game UI wireframe.">
 <meta name="description" content="낚시와 어항 게임 피싱토리의 화면 구성과 이동 흐름을 눌러 보며 확인하는 와이어프레임">
 <style>
 :root{color-scheme:light;--ink:#23272e;--mut:#5b636f;--line:#8a93a0;--soft:#e9ecf0;--mid:#d3d8df;--pap:#fff;--go:#1f5fd0;--warn:#9a4a00;--warnb:#fff0d9}
@@ -45,9 +45,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 .f .on{background:var(--ink);color:#fff}
 .f h3{margin:0;font-size:18px}.f h4{margin:10px 0 4px;font-size:14px}.f p{margin:0 0 6px}
 .f small{font-size:13px;color:var(--mut);display:block}.f .go small,.f .on small{color:inherit}
-.nav{position:absolute;inset:0 auto 0 0;width:64px;background:var(--soft);border-right:1.5px solid var(--ink);display:flex;flex-direction:column;gap:6px;padding:6px}
-.nav button{flex:1;padding:0;min-width:0}
-.main{position:absolute;inset:0 0 0 64px;overflow:hidden}
+.main{position:absolute;inset:0;overflow:hidden}
+.sky{position:absolute;left:0;right:0;top:0;height:74px;border-width:0 0 2px;border-bottom:2px solid var(--ink)}
 .scene{background:repeating-linear-gradient(135deg,#f3f4f6 0 14px,#eceef1 14px 28px)}
 .hud{position:absolute;z-index:1;left:10px;right:10px;top:8px;display:flex;justify-content:space-between;gap:6px}
 .row{display:flex;gap:6px;align-items:center}
@@ -79,15 +78,15 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 .bob{position:absolute;left:380px;width:70px;height:36px}
 .toast{position:absolute;z-index:4;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:4px;padding:8px 14px;white-space:nowrap}
 .showno [data-n]::after{content:attr(data-n);position:absolute;z-index:3;left:-7px;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--go);color:#fff;font:700 12px/20px sans-serif;text-align:center;box-shadow:0 0 0 2px #fff}
-.showno [data-n]:not(button):not(.todo):not(.hud){position:relative}
-.showno .nav [data-n]::after{left:-4px;top:-4px}.showno .in [data-n]::after{left:-12px;top:0;width:18px;height:18px;line-height:18px}
+.showno [data-n]:not(button):not(.todo):not(.hud):not(.sky):not(.abs):not(.bobx){position:relative}
+.showno .sky::after{left:300px!important;top:3px!important}.showno .in [data-n]::after{left:-12px;top:0;width:18px;height:18px;line-height:18px}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
   <header>
-    <h1>피싱토리 와이어프레임 v0.4</h1>
-    <p>화면 배치와 이동만 정리한 뼈대예요. 그림, 색, 숫자는 임시예요.</p>
+    <h1>피싱토리 와이어프레임 v0.5</h1>
+    <p>1차는 어항만 만들어요. 낚시, 마트, 도감 목록은 맨 아래 나중에 묶음에 있어요. 그림, 색, 숫자는 임시예요.</p>
   </header>
   <div class="tabs" role="tablist">
     <button role="tab" data-tab="play">눌러보기</button>
@@ -107,7 +106,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
   <div id="info" hidden></div>
 </div>
 <div class="full" id="full" hidden><button class="exit" id="exit" aria-label="크게 보기 닫기">✕</button></div>
-<script type="application/json" id="data">{"db":{"player":{"day":12,"energy":35,"energyMax":50,"gold":320,"food":8,"plant":2},"tanks":[{"id":"t1","name":"어항 1","vol":60,"temp":26,"flow":"약","light":"밝게","no3":32,"ph":7,"fish":["guppy","guppy","guppy","platy","platy","platy","betta"]},{"id":"t2","name":"어항 2","vol":20,"temp":26,"flow":"약","light":"은은하게","no3":5,"ph":7,"fish":[]}],"fish":[{"id":"betta","name":"베타","one":"혼자 있는 걸 좋아하는 멋쟁이","min":1,"count":"1마리","mate":"혼자","vol":20,"temp":[24,28],"place":"오두막 앞 호수","when":"저녁","rare":"드묾","price":120,"full":60,"days":4,"sci":"Betta splendens","size":"약 6~7cm","home":"태국","eat":"작은 벌레, 전용 사료","ph":"6.0~7.5"},{"id":"guppy","name":"구피","one":"꼬리가 화려한 수다쟁이","min":3,"count":"3마리 이상","mate":"플래티","vol":40,"temp":[22,28],"place":"오두막 앞 호수","when":"낮","rare":"보통","price":30,"full":70,"days":9,"sci":"Poecilia reticulata","size":"약 3~6cm","home":"남아메리카 북부","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"platy","name":"플래티","one":"누구와도 잘 지내는 순둥이","min":3,"count":"3마리 이상","mate":"구피","vol":40,"temp":[20,28],"place":"오두막 앞 호수","when":"낮","rare":"보통","price":35,"full":70,"days":7,"sci":"Xiphophorus maculatus","size":"약 4~6cm","home":"중앙아메리카","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"danio","name":"제브라다니오","one":"쉬지 않고 달리는 줄무늬","min":6,"count":"6마리 이상","mate":"빠르게 헤엄치는 친구","vol":40,"temp":[18,24],"place":"오두막 앞 호수","when":"아침","rare":"흔함","price":20,"full":60,"days":0,"sci":"Danio rerio","size":"약 4~5cm","home":"남아시아","eat":"작은 벌레, 사료","ph":"6.5~7.5"}]},"fields":[{"key":"player.day","name":"며칠째","where":"공통 상단","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"player.energy","name":"체력","where":"공통 상단, 하루","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"player.gold","name":"골드","where":"공통 상단, 마트","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.vol","name":"어항 물의 양","where":"물 돌보기, 어항 고르기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.temp","name":"어항 온도","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.flow","name":"물살","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.light","name":"조명","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.no3","name":"질산염 수치","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"'물이 더러워졌어요' 문장이 같은 뜻을 이미 알려 줌"},{"key":"tanks.ph","name":"어항 pH","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"},{"key":"fish.one","name":"한 줄 소개","where":"도감, 잡은 결과","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.count","name":"몇 마리가 좋은지","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.mate","name":"누구와 어울리는지","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.vol","name":"필요한 물의 양","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.temp","name":"좋아하는 온도","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.place","name":"만나는 장소","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.when","name":"만나는 시간","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.rare","name":"희귀도","where":"도감","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.price","name":"파는 가격","where":"도감, 마트","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.full","name":"배부름","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.days","name":"함께한 날","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.sci","name":"학명","where":"도감 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.size","name":"실제 크기","where":"도감 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.home","name":"고향","where":"도감 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.eat","name":"실제 먹이","where":"도감 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 먹이는 한 종류라 헷갈릴 수 있음"},{"key":"fish.ph","name":"맞는 pH","where":"도감 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"}]}</script>
+<script type="application/json" id="data">{"db":{"player":{"day":12,"energyMax":50,"food":8,"plant":2},"tanks":[{"id":"t1","name":"어항 1","vol":60,"temp":26,"flow":"약","light":"밝게","no3":32,"ph":7,"fish":["guppy","guppy","guppy","platy","platy","platy","betta"]},{"id":"t2","name":"어항 2","vol":20,"temp":26,"flow":"약","light":"은은하게","no3":5,"ph":7,"fish":[]}],"fish":[{"id":"betta","name":"베타","one":"혼자 있는 걸 좋아하는 멋쟁이","min":1,"count":"1마리","mate":"혼자","vol":20,"temp":[24,28],"full":60,"days":4,"sci":"Betta splendens","size":"약 6~7cm","home":"태국","eat":"작은 벌레, 전용 사료","ph":"6.0~7.5"},{"id":"guppy","name":"구피","one":"꼬리가 화려한 수다쟁이","min":3,"count":"3마리 이상","mate":"플래티","vol":40,"temp":[22,28],"full":70,"days":9,"sci":"Poecilia reticulata","size":"약 3~6cm","home":"남아메리카 북부","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"platy","name":"플래티","one":"누구와도 잘 지내는 순둥이","min":3,"count":"3마리 이상","mate":"구피","vol":40,"temp":[20,28],"full":70,"days":7,"sci":"Xiphophorus maculatus","size":"약 4~6cm","home":"중앙아메리카","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"danio","name":"제브라다니오","one":"쉬지 않고 달리는 줄무늬","min":6,"count":"6마리 이상","mate":"빠르게 헤엄치는 친구","vol":40,"temp":[18,24],"full":60,"days":0,"sci":"Danio rerio","size":"약 4~5cm","home":"남아시아","eat":"작은 벌레, 사료","ph":"6.5~7.5"}]},"fields":[{"key":"player.day","name":"며칠째","where":"공통 상단","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"player.energy","name":"체력","where":"공통 상단, 하루","show":false,"hiddenOn":"2026-12-27","reason":"낚시할 때만 쓰여서 낚시와 함께 보류","suggest":""},{"key":"player.gold","name":"골드","where":"공통 상단, 마트","show":false,"hiddenOn":"2026-12-27","reason":"마트를 나중으로 미룸","suggest":""},{"key":"tanks.vol","name":"어항 물의 양","where":"물 돌보기, 어항 고르기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.temp","name":"어항 온도","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.flow","name":"물살","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.light","name":"조명","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.no3","name":"질산염 수치","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"'물이 더러워졌어요' 문장이 같은 뜻을 이미 알려 줌"},{"key":"tanks.ph","name":"어항 pH","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"},{"key":"fish.one","name":"한 줄 소개","where":"물고기 정보, 가방","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.count","name":"몇 마리가 좋은지","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.mate","name":"누구와 어울리는지","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.vol","name":"필요한 물의 양","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.temp","name":"좋아하는 온도","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.place","name":"만나는 장소","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.when","name":"만나는 시간","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.rare","name":"희귀도","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.price","name":"파는 가격","where":"물고기 정보, 마트","show":false,"hiddenOn":"2026-12-27","reason":"마트를 나중으로 미룸","suggest":""},{"key":"fish.full","name":"배부름","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.days","name":"함께한 날","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.sci","name":"학명","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.size","name":"실제 크기","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.home","name":"고향","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.eat","name":"실제 먹이","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 먹이는 한 종류라 헷갈릴 수 있음"},{"key":"fish.ph","name":"맞는 pH","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"}]}</script>
 <script>
 'use strict';
 const { db, fields } = JSON.parse(document.getElementById('data').textContent);
@@ -143,37 +142,38 @@ const fitRow = (id, t, go) => {
 };
 
 /* 공통 조각 */
-const nav = (on) => `<div class="nav">${[['tank', '어항'], ['lake', '낚시'], ['shop', '마트'], ['book', '도감']].map(([k, n], i) => B(n, k, k === on ? 'on' : '', on === 'tank' && i === 0 ? 1 : '')).join('')}</div>`;
+const sky = (n) => ph('창밖 경치 (배경 그림)', '').replace('class="ph"', 'class="ph sky"').replace('<div', n ? `<div data-n="${n}"` : '<div');
+const back = B('← 어항으로', 'tank');
 const stat = (n) => {
   const d = [V('player.day', () => `${P.day}일차`), V('player.energy', () => `체력 ${P.energy}`)].filter(Boolean).join(' · ') || '하루';
   return `<div class="row">${B(d, 'day', '', n)}${V('player.gold', () => `<div class="gold">${P.gold} G</div>`)}</div>`;
 };
 const sheet = (title, body, foot = '', back = '') =>
   `<div class="sheet"><header>${back ? B('←', back, '', '', '뒤로') : ''}<h3>${title}</h3>${B('✕', 'close', '', '', '닫기')}</header><div class="in">${body}</div>${foot ? `<footer>${foot}</footer>` : ''}</div>`;
-const spots = [[40, 78], [330, 78], [420, 120], [40, 142], [128, 172], [330, 150], [170, 96]];
+const spots = [[40, 92], [372, 92], [480, 130], [40, 156], [128, 186], [372, 164], [190, 110]];
 function tankBase(n = {}, over = '', mode = '') {
   const t = T[0];
   const fish = t.fish.map((id, i) => `<button class="fishb ph ${id === 'betta' ? 'bad' : ''}" data-go="${mode ? '' : 'fish:' + id}" ${n.fish && id === 'betta' ? `data-n="${n.fish}"` : ''} style="left:${spots[i][0]}px;top:${spots[i][1]}px"><b>${F[id].name}</b>${id === 'betta' ? '<i class="bub">!</i>' : ''}</button>`).join('');
-  const hud = mode ? '' : `<div class="hud"><div class="row">${B(t.name + ' · 할 일 2', 'tank', 'on', n.tabs)}${B(T[1].name, 'tank2')}</div>${over ? '' : stat(n.stat)}</div>`;
-  return nav('tank').replace(n.nav ? '\0' : ' data-n="1"', '') + `<div class="main scene">${fish}${hud}${over}</div>`;
+  const hud = mode ? '' : `<div class="hud"><div class="row">${B(t.name + ' · 할 일 2', 'tank', 'on', n.tabs)}${B(T[1].name, 'tank2')}</div>${over ? '' : `<div class="row">${B('감상', 'view', '', n.view)}${stat(n.stat)}</div>`}</div>`;
+  return `<div class="main scene">${sky(n.sky)}${fish}${hud}${over}</div>`;
 }
 const actions = (n) => `<div class="act">${B(`먹이<small>${P.food}개</small>`, 'say:모두에게 먹이를 줬어요', '', n)}${B('물', 'water')}${B('꾸미기', 'deco')}${B('가방<small>1마리</small>', 'bag')}</div>`;
-const lake = (body, on = true) => nav('lake') + `<div class="main scene">${ph('호수 배경', 'position:absolute;left:0;right:0;top:120px;bottom:0;border-width:1.5px 0 0;align-items:flex-start')}<div class="hud"><h3 class="gold">오두막 앞 호수</h3>${on ? stat() : ''}</div>${body}</div>`;
-const shopTabs = (on) => `<div class="row">${B('사기', 'shop', on === 0 ? 'on' : '', 1)}${B('팔기', 'sell', on === 1 ? 'on' : '')}</div>`;
+const lake = (body, on = true) => `<div class="main scene">${ph('호수 배경', 'position:absolute;left:0;right:0;top:120px;bottom:0;border-width:1.5px 0 0;align-items:flex-start')}<div class="hud"><div class="row">${back}<h3 class="gold">오두막 앞 호수</h3></div>${on ? stat() : ''}</div>${body}</div>`;
+const shopTabs = (on) => `<div class="row">${back}${B('사기', 'shop', on === 0 ? 'on' : '', 1)}${B('팔기', 'sell', on === 1 ? 'on' : '')}</div>`;
 
 /* 화면 목록: id, 묶음, 이름, 하는 일, 번호 설명, 그리기 */
 const S = [
   ['start', '시작', '첫 화면', '바로 이어서 하게 해요.', ['저장된 게임이 있으면 이어하기를 가장 크게', '새로 시작은 기존 저장이 있을 때 한 번 더 물어보기', '설정은 게임 안에서도 하루 화면으로 들어갈 수 있음'], () =>
-    `<div class="main scene" style="left:0">${ph('제목 그림', 'position:absolute;left:170px;top:36px;width:300px;height:120px')}<div style="position:absolute;left:220px;top:180px;width:200px;display:grid;gap:8px">${B('이어하기', 'tank', 'go', 1)}${B('새로 시작', 'say:지금 저장된 게임이 지워져요', '', 2)}${B('설정', 'settings', '', 3)}</div></div>`, 1],
-  ['tank', '어항', '어항 (메인)', '물고기를 보고, 지금 할 일 하나를 바로 처리해요.', ['큰 메뉴 4개는 항상 같은 자리', '어항 바꾸기. 할 일이 있으면 숫자로 표시', '날짜와 체력. 누르면 하루 마치기', '문제가 있는 물고기만 느낌표', '가장 급한 할 일 하나와 해결 버튼', '자주 쓰는 행동 4개'], () =>
-    tankBase({ nav: 1, tabs: 2, stat: 3, fish: 4 }, '').replace(/<\/div>$/, `<div class="todo" data-n="5"><b>베타는 혼자 있는 게 편해요</b><div class="row">${B('옮기기', 'move:betta', 'go')}${B('1건 더', 'todo')}</div></div>${actions(6)}</div>`)],
+    `<div class="main scene">${ph('제목 그림', 'position:absolute;left:170px;top:36px;width:300px;height:120px')}<div style="position:absolute;left:220px;top:180px;width:200px;display:grid;gap:8px">${B('이어하기', 'tank', 'go', 1)}${B('새로 시작', 'say:지금 저장된 게임이 지워져요', '', 2)}${B('설정', 'settings', '', 3)}</div></div>`, 1],
+  ['tank', '어항', '어항 (메인)', '물고기를 보고, 지금 할 일 하나를 바로 처리해요.', ['경치는 어항 뒤 배경 그림 한 장. 낮, 노을, 밤으로 바꿀 수 있음', '어항 바꾸기. 할 일이 있으면 숫자로 표시', '누르면 버튼을 숨기고 경치와 어항만 보기', '날짜. 누르면 하루 마치기', '문제가 있는 물고기만 느낌표', '가장 급한 할 일 하나와 해결 버튼', '자주 쓰는 행동 4개'], () =>
+    tankBase({ sky: 1, tabs: 2, view: 3, stat: 4, fish: 5 }, '').replace(/<\/div>$/, `<div class="todo" data-n="6"><b>베타는 혼자 있는 게 편해요</b><div class="row">${B('옮기기', 'move:betta', 'go')}${B('1건 더', 'todo')}</div></div>${actions(7)}</div>`)],
   ['tank2', '어항', '빈 어항', '물고기가 없을 때 다음 행동을 알려 줘요.', ['가방에 물고기가 있으면 넣기, 없으면 낚시로 안내'], () =>
-    nav('') + `<div class="main scene"><div class="hud"><div class="row">${B(T[0].name + ' · 할 일 2', 'tank')}${B(T[1].name, 'tank2', 'on')}</div>${stat()}</div><div class="todo" data-n="1"><b>아직 비어 있어요</b><small>어울리는 물고기를 데려오세요.</small><div class="row">${B('가방에서 넣기', 'bag', 'go')}</div></div>${actions()}</div>`],
+    `<div class="main scene">${sky()}<div class="hud"><div class="row">${B(T[0].name + ' · 할 일 2', 'tank')}${B(T[1].name, 'tank2', 'on')}</div><div class="row">${B('감상', 'view')}${stat()}</div></div><div class="todo" data-n="1"><b>아직 비어 있어요</b><small>어울리는 물고기를 데려오세요.</small><div class="row">${B('가방에서 넣기', 'bag', 'go')}</div></div>${actions()}</div>`],
   ['todo', '어항', '할 일 목록', '남은 할 일을 급한 순서로 보여 줘요.', ['할 일마다 해결 버튼이 하나씩'], () =>
     tankBase({}, sheet('할 일 2건', `<div class="why" data-n="1"><b>베타는 혼자 있는 게 편해요</b><br>${B('옮기기', 'move:betta', 'go')}</div><div class="why"><b>물이 조금 더러워졌어요</b><br>${B('물 돌보기', 'water', 'go')}</div>`))],
-  ['fish', '어항', '물고기 상태', '이 물고기가 왜 불편한지와 해결 방법을 보여 줘요.', ['불편한 이유와 해결 버튼이 맨 위', '상태는 막대로만', '자세한 정보는 도감으로 연결'], (id = 'betta') => {
+  ['fish', '어항', '물고기 상태', '이 물고기가 왜 불편한지와 해결 방법을 보여 줘요.', ['불편한 이유와 해결 버튼이 맨 위', '상태는 막대로만', '자세한 정보는 따로 보기'], (id = 'betta') => {
     const f = F[id], o = fit(id, T[0], true);
-    return tankBase({}, sheet(f.name, `<div ${o.length ? 'class="why"' : ''} data-n="1"><b>${o.join('<br>') || '잘 지내고 있어요'}</b>${o.length ? '<br>' + B('옮기기', 'move:' + id, 'go') : ''}</div><div data-n="2" style="padding-left:9px">${V('fish.full', () => bar('배부름', f.full, f.full + '%'))}</div>${V('fish.days', () => `<small>함께한 지 ${f.days}일</small>`)}`, B('도감 보기', 'card:' + id, '', 3) + B('어항 옮기기', 'move:' + id)));
+    return tankBase({}, sheet(f.name, `<div ${o.length ? 'class="why"' : ''} data-n="1"><b>${o.join('<br>') || '잘 지내고 있어요'}</b>${o.length ? '<br>' + B('옮기기', 'move:' + id, 'go') : ''}</div><div data-n="2" style="padding-left:9px">${V('fish.full', () => bar('배부름', f.full, f.full + '%'))}</div>${V('fish.days', () => `<small>함께한 지 ${f.days}일</small>`)}`, B('정보 보기', 'card:' + id, '', 3) + B('어항 옮기기', 'move:' + id)));
   }],
   ['move', '어항', '어항 고르기', '넣기 전에 어울리는지 미리 알려 줘요.', ['어항마다 맞는지와 이유를 함께 표시', '안 맞아도 막지 않고 넣을 수 있음'], (id = 'betta') =>
     tankBase({}, sheet(`${F[id].name}, 어디로?`, `<div data-n="1">${T.filter((t) => id === 'danio' || !t.fish.includes(id)).map((t) => fitRow(id, t, `say:${t.name}에 넣었어요>${t === T[0] ? 'tank' : 'tank2'}`)).join('')}</div><small data-n="2" style="padding-left:9px">맞지 않아도 넣을 수 있어요. 나중에 다시 옮기면 돼요.</small>`, '', id === 'danio' ? 'bag' : 'fish:' + id))],
@@ -182,37 +182,41 @@ const S = [
     return tankBase({}, sheet('물 돌보기', `<div class="why" data-n="1"><b>물이 조금 더러워졌어요</b><br>${B('물 갈기', 'say:물이 깨끗해졌어요', 'go')}</div>${V('tanks.temp', () => `<h4>온도</h4><div class="row" data-n="2">${B('−', 'say:온도를 1도 내렸어요', '', '', '온도 내리기')}<b style="padding:0 12px">${t.temp}°C</b>${B('+', 'say:온도를 1도 올렸어요', '', '', '온도 올리기')}</div>`)}${V('tanks.flow', () => `<h4>물살</h4><div class="row">${['약', '중', '강'].map((x) => B(x, 'say:물살을 바꿨어요', x === t.flow ? 'on' : '')).join('')}</div>`)}${V('tanks.light', () => `<h4>조명</h4><div class="row">${['밝게', '은은하게', '끄기'].map((x) => B(x, 'say:조명을 바꿨어요', x === t.light ? 'on' : '')).join('')}</div>`)}${deep ? `<details data-n="3"><summary>자세한 수치</summary>${deep}</details>` : ''}`));
   }],
   ['deco', '어항', '꾸미기', '수초를 끌어서 옮겨요.', ['꾸미는 동안에는 다른 버튼을 모두 숨김', '취소와 저장은 양 끝에 떨어뜨려 실수 방지'], () =>
-    `<div class="main scene" style="left:0">${ph('수초', 'position:absolute;left:90px;top:190px;width:80px;height:140px')}${ph('수초', 'position:absolute;left:420px;top:210px;width:80px;height:120px')}<div class="hud"><div class="row">${B('취소', 'tank')}${B(`수초 놓기 · ${P.plant}개`, 'say:수초를 놓았어요', '', 1)}${B('하나 빼기', 'say:수초를 뺐어요')}</div>${B('저장', 'tank', 'go', 2)}</div></div>`],
-  ['bag', '어항', '가방', '잡아 온 물고기를 어항에 넣어요.', ['누르면 어항 고르기로 바로 이동'], () =>
-    tankBase({}, sheet('가방 1마리', `<button class="li" data-go="move:danio" data-n="1">${ph('그림', 'width:54px;height:36px')}<span><b>${F.danio.name}</b>${V('fish.one', () => `<small>${F.danio.one}</small>`)}</span></button>`, B('낚시하러 가기', 'lake')))],
-  ['lake', '낚시', '던지기 전', '버튼 하나로 낚시를 시작해요.', ['엄지가 닿는 아래쪽에 큰 버튼 하나', '쓰는 체력을 버튼 안에 표시'], () =>
+    `<div class="main scene">${ph('수초', 'position:absolute;left:90px;top:190px;width:80px;height:140px')}${ph('수초', 'position:absolute;left:420px;top:210px;width:80px;height:120px')}<div class="hud"><div class="row">${B('취소', 'tank')}${B(`수초 놓기 · ${P.plant}개`, 'say:수초를 놓았어요', '', 1)}${B('하나 빼기', 'say:수초를 뺐어요')}</div>${B('저장', 'tank', 'go', 2)}</div></div>`],
+  ['bag', '어항', '가방', '새로 온 물고기를 어항에 넣어요.', ['누르면 어항 고르기로 바로 이동', '낚시가 생기기 전까지는 아침마다 한 마리씩 도착 (제안)'], () =>
+    tankBase({}, sheet('가방 1마리', `<button class="li" data-go="move:danio" data-n="1">${ph('그림', 'width:54px;height:36px')}<span><b>${F.danio.name}</b>${V('fish.one', () => `<small>${F.danio.one}</small>`)}</span></button><p data-n="2" style="padding-left:9px">내일 아침에 새 친구가 와요.</p>`))],
+  ['lake', '나중에',  '낚시: 던지기 전', '버튼 하나로 낚시를 시작해요.', ['엄지가 닿는 아래쪽에 큰 버튼 하나', '쓰는 체력을 버튼 안에 표시'], () =>
     lake(`<div class="mid"><p data-n="1">찌를 던져 보세요</p><br>${B('던지기 · 체력 5', 'wait', 'go', 2)}</div>`)],
-  ['wait', '낚시', '기다리는 중', '찌만 보게 해요.', ['찌가 화면 가운데', '기다리는 동안 버튼은 눌리지 않는 모양'], () =>
-    lake(`${ph('찌', 'position:absolute;left:260px;top:170px;width:60px;height:36px').replace('<div', '<div data-n="1"').replace('class="ph"', 'class="ph bobx"')}<div class="mid"><p>찌를 지켜보세요</p><br>${B('기다리는 중', 'say:찌가 잠길 때까지 기다려요', '', 2)}</div>`, false)],
-  ['bite', '낚시', '입질', '지금 눌러야 한다는 걸 바로 알게 해요.', ['느낌표와 문구, 버튼이 동시에 바뀜', '소리를 꺼도 알 수 있게 진동도 함께 (제안)'], () =>
-    lake(`<div style="position:absolute;left:276px;top:170px;font-size:48px;font-weight:700;line-height:1">!</div><div class="mid"><p data-n="1"><b>지금이에요!</b></p><br>${B('당기기', 'catch', 'go', 2)}</div>`, false)],
-  ['miss', '낚시', '놓침', '부담 없이 다시 하게 해요.', ['실망시키지 않는 짧은 말과 다시 던지기'], () =>
+  ['wait', '나중에',  '낚시: 기다리는 중', '찌만 보게 해요.', ['찌가 화면 가운데', '기다리는 동안 버튼은 눌리지 않는 모양'], () =>
+    lake(`${ph('찌', 'position:absolute;left:290px;top:170px;width:60px;height:36px').replace('<div', '<div data-n="1"').replace('class="ph"', 'class="ph bobx"')}<div class="mid"><p>찌를 지켜보세요</p><br>${B('기다리는 중', 'say:찌가 잠길 때까지 기다려요', '', 2)}</div>`, false)],
+  ['bite', '나중에',  '낚시: 입질', '지금 눌러야 한다는 걸 바로 알게 해요.', ['느낌표와 문구, 버튼이 동시에 바뀜', '소리를 꺼도 알 수 있게 진동도 함께 (제안)'], () =>
+    lake(`<div style="position:absolute;left:313px;top:170px;font-size:48px;font-weight:700;line-height:1">!</div><div class="mid"><p data-n="1"><b>지금이에요!</b></p><br>${B('당기기', 'catch', 'go', 2)}</div>`, false)],
+  ['miss', '나중에',  '낚시: 놓침', '부담 없이 다시 하게 해요.', ['실망시키지 않는 짧은 말과 다시 던지기'], () =>
     lake(`<div class="mid"><p>아쉽게 놓쳤어요</p><br>${B('다시 던지기 · 체력 5', 'wait', 'go', 1)}</div>`)],
-  ['catch', '낚시', '잡았어요', '잡은 기쁨을 먼저 보여 주고 다음 행동을 골라요.', ['물고기 그림을 크게', '어항마다 맞는지 바로 표시', '계속 낚시하려면 가방에 담기'], () =>
+  ['catch', '나중에',  '낚시: 잡았어요', '잡은 기쁨을 먼저 보여 주고 다음 행동을 골라요.', ['물고기 그림을 크게', '어항마다 맞는지 바로 표시', '계속 낚시하려면 가방에 담기'], () =>
     lake(sheet('잡았어요!', `<div data-n="1">${ph(F.danio.name, 'height:76px;margin-bottom:6px')}</div>${V('fish.one', () => `<p>${F.danio.one}</p>`)}<div data-n="2">${T.map((t) => fitRow('danio', t, `say:${t.name}에 넣었어요>${t === T[0] ? 'tank' : 'tank2'}`)).join('')}</div>`, B('가방에 담고 계속', 'lake', 'go', 3)), false)],
-  ['shop', '마트', '사기', '지금 가진 개수를 보고 골라요.', ['사기와 팔기를 나눔', '가진 개수와 가격을 함께 표시'], () =>
-    nav('shop') + `<div class="main"><div class="page"><div class="hud">${shopTabs(0)}${stat()}</div><div class="cards">${B(`${ph('먹이')}먹이<small>${P.food}개 있어요</small>10 G`, 'say:먹이를 샀어요', '', 2)}${B(`${ph('수초')}수초<small>${P.plant}개 있어요</small>40 G`, 'say:수초를 샀어요')}</div></div></div>`],
-  ['sell', '마트', '팔기', '가방에 있는 물고기만 팔아요.', ['사기와 팔기를 나눔', '바로 팔리고 5초 동안 되돌리기'], () =>
-    nav('shop') + `<div class="main"><div class="page"><div class="hud">${shopTabs(1)}${stat()}</div><div class="cards">${B(`${ph('그림')}${F.danio.name}${V('fish.price', () => `<br>${F.danio.price} G`)}`, 'say:팔았어요. 5초 안에 되돌릴 수 있어요', '', 2)}</div></div></div>`],
-  ['book', '도감', '도감 목록', '모은 물고기와 빈칸을 보여 줘요.', ['몇 종을 찾았는지', '못 만난 물고기는 물음표로'], () =>
-    nav('book') + `<div class="main"><div class="page"><div class="hud"><h3>물고기 도감</h3><div class="gold" data-n="1">8종 중 4종 발견</div></div><div class="cards">${db.fish.map((f) => B(ph('그림') + f.name, 'card:' + f.id)).join('')}${[0, 1, 2, 3].map((i) => B('<b style="font-size:26px">?</b><small>아직 못 만났어요</small>', 'say:아직 만나지 못한 물고기예요', '', i ? '' : 2)).join('')}</div></div></div>`],
-  ['card', '도감', '도감 상세', '키우는 데 필요한 정보를 먼저 보여 줘요.', ['한 줄 소개', '함께 살려면 필요한 것', '내 어항과 맞는지', '게임에 영향이 없는 정보는 접어 두기'], (id = 'danio') => {
+  ['shop', '나중에', '마트: 사기', '지금 가진 개수를 보고 골라요.', ['사기와 팔기를 나눔', '가진 개수와 가격을 함께 표시'], () =>
+    `<div class="main"><div class="page"><div class="hud">${shopTabs(0)}${stat()}</div><div class="cards">${B(`${ph('먹이')}먹이<small>${P.food}개 있어요</small>10 G`, 'say:먹이를 샀어요', '', 2)}${B(`${ph('수초')}수초<small>${P.plant}개 있어요</small>40 G`, 'say:수초를 샀어요')}</div></div></div>`],
+  ['sell', '나중에', '마트: 팔기', '가방에 있는 물고기만 팔아요.', ['사기와 팔기를 나눔', '바로 팔리고 5초 동안 되돌리기'], () =>
+    `<div class="main"><div class="page"><div class="hud">${shopTabs(1)}${stat()}</div><div class="cards">${B(`${ph('그림')}${F.danio.name}${V('fish.price', () => `<br>${F.danio.price} G`)}`, 'say:팔았어요. 5초 안에 되돌릴 수 있어요', '', 2)}</div></div></div>`],
+  ['book', '나중에', '도감 목록', '모은 물고기와 빈칸을 보여 줘요.', ['몇 종을 찾았는지', '못 만난 물고기는 물음표로'], () =>
+    `<div class="main"><div class="page"><div class="hud"><div class="row">${back}<h3>물고기 도감</h3></div><div class="gold" data-n="1">8종 중 4종 발견</div></div><div class="cards">${db.fish.map((f) => B(ph('그림') + f.name, 'card:' + f.id)).join('')}${[0, 1, 2, 3].map((i) => B('<b style="font-size:26px">?</b><small>아직 못 만났어요</small>', 'say:아직 만나지 못한 물고기예요', '', i ? '' : 2)).join('')}</div></div></div>`],
+  ['card', '어항', '물고기 정보', '키우는 데 필요한 정보를 먼저 보여 줘요.', ['한 줄 소개', '함께 살려면 필요한 것', '내 어항과 맞는지', '게임에 영향이 없는 정보는 접어 두기'], (id = 'danio') => {
     const f = F[id];
     const deep = kv('fish.sci', '학명', () => `<em>${f.sci}</em>`) + kv('fish.size', '크기', () => f.size) + kv('fish.home', '고향', () => f.home) + kv('fish.eat', '먹이', () => f.eat) + kv('fish.ph', 'pH', () => f.ph);
     const meet = kv('fish.place', '장소', () => f.place) + kv('fish.when', '시간', () => f.when) + kv('fish.rare', '희귀도', () => f.rare) + kv('fish.price', '가격', () => f.price + ' G');
     const live = kv('fish.count', '몇 마리', () => f.count) + kv('fish.mate', '누구와', () => f.mate) + kv('fish.vol', '공간', () => f.vol + ' L 이상') + kv('fish.temp', '온도', () => f.temp.join('~') + '°C');
-    return nav('book') + `<div class="main scene">${ph(f.name, 'position:absolute;left:48px;top:110px;width:180px;height:120px')}${sheet(f.name, `${V('fish.one', () => `<p data-n="1" style="padding-left:9px">${f.one}</p>`)}${live ? `<div data-n="2"><h4 style="padding-left:9px">함께 살려면</h4>${live}</div>` : ''}<div data-n="3"><h4 style="padding-left:9px">내 어항과 맞을까요?</h4>${T.map((t) => fitRow(id, t)).join('')}</div>${meet ? `<h4>만나려면</h4>${meet}` : ''}${deep ? `<details data-n="4"><summary style="padding-left:9px">더 알아보기</summary>${deep}</details>` : ''}`, '', 'book')}</div>`;
+    return tankBase({}, sheet(f.name, `${V('fish.one', () => `<p data-n="1" style="padding-left:9px">${f.one}</p>`)}${live ? `<div data-n="2"><h4 style="padding-left:9px">함께 살려면</h4>${live}</div>` : ''}<div data-n="3"><h4 style="padding-left:9px">내 어항과 맞을까요?</h4>${T.map((t) => fitRow(id, t)).join('')}</div>${meet ? `<h4>만나려면</h4>${meet}` : ''}${deep ? `<details data-n="4"><summary style="padding-left:9px">더 알아보기</summary>${deep}</details>` : ''}`, '', 'fish:' + id));
   }],
-  ['day', '하루와 설정', '하루 마치기', '자면 무엇이 바뀌는지 알고 결정해요.', ['남은 체력', '자고 나면 생기는 일', '되돌릴 수 없어서 버튼은 하나만 크게'], () =>
-    tankBase({}, sheet(V('player.day', () => P.day + '일차') || '하루', `<div data-n="1" style="padding-left:9px">${V('player.energy', () => bar('체력', P.energy / P.energyMax * 100, `${P.energy}/${P.energyMax}`))}</div><p data-n="2" style="padding:8px 0 0 9px">자고 나면 체력이 모두 차요. 대신 물고기는 배가 고파지고 물도 조금 더러워져요.</p>${B('설정', 'settings')}`, B('자고 다음 날로', 'say:다음 날 아침이에요>tank', 'go', 3)))],
+  ['day', '하루와 설정', '하루 마치기', '자면 무엇이 바뀌는지 알고 결정해요.', ['자고 나면 생기는 일', '되돌릴 수 없어서 버튼은 하나만 크게'], () =>
+    tankBase({}, sheet(V('player.day', () => P.day + '일차') || '하루', `${V('player.energy', () => bar('체력', P.energy / P.energyMax * 100, `${P.energy}/${P.energyMax}`))}<p data-n="1" style="padding-left:9px">새 물고기가 한 마리 오고 먹이가 다시 차요. 대신 물고기는 배가 고파지고 물도 조금 더러워져요.</p>${B('설정', 'settings')}`, B('자고 다음 날로', 'say:아침이에요. 새 친구가 왔어요>bag', 'go', 2)))],
   ['settings', '하루와 설정', '설정', '꼭 필요한 것만 둬요.', ['소리와 진동을 따로 끄기', '저장은 자동, 마지막 저장 시간만 표시'], () =>
-    `<div class="main scene" style="left:0">${sheet('설정', `<div data-n="1">${['배경 음악', '효과음', '진동'].map((x) => `<div class="li"><span style="padding-left:9px">${x}</span>${B('켜짐', `say:${x} 설정을 바꿨어요`, 'on')}</div>`).join('')}</div><p data-n="2" style="padding:8px 0 0 9px">자동 저장 · 방금 전</p>`, B('첫 화면으로', 'start'))}</div>`, 1],
+    `<div class="main scene">${sheet('설정', `<div data-n="1">${['배경 음악', '효과음', '진동'].map((x) => `<div class="li"><span style="padding-left:9px">${x}</span>${B('켜짐', `say:${x} 설정을 바꿨어요`, 'on')}</div>`).join('')}</div><p data-n="2" style="padding:8px 0 0 9px">자동 저장 · 방금 전</p>`, B('첫 화면으로', 'start'))}</div>`, 1],
+  ['view', '어항', '감상하기', '버튼을 모두 숨기고 경치와 어항만 봐요.', ['경치를 크게. 멀리서 본 그림 한 장으로 시작', '어항은 그대로 움직임', '화면 아무 곳이나 누르면 돌아가기'], () =>
+    `<div class="main scene">${ph('창밖 경치 (배경 그림)', 'position:absolute;left:40px;top:20px;width:560px;height:170px').replace('<div', '<div data-n="1"').replace('class="ph"', 'class="ph abs"')}${ph('어항과 물고기', 'position:absolute;left:130px;top:160px;width:380px;height:150px;border:2px solid var(--ink)').replace('<div', '<div data-n="2"').replace('class="ph"', 'class="ph abs"')}<button data-go="tank" data-n="3" aria-label="어항으로 돌아가기" style="position:absolute;left:220px;bottom:3px;width:200px;border:0;background:none">아무 곳이나 누르면 돌아가요</button></div>`, 1],
 ];
+const order = ['시작', '어항', '하루와 설정', '나중에'];
+S.sort((a, b) => order.indexOf(a[1]) - order.indexOf(b[1]));
 const by = Object.fromEntries(S.map((s) => [s[0], s]));
 const num = (s) => String(S.indexOf(s) + 1).padStart(2, '0');
 
@@ -233,7 +237,7 @@ function go(key) {
   const id = key.split(':')[0]; if (!by[id]) return;
   clearTimeout(timer);
   if (['start', 'tank', 'tank2', 'lake', 'shop', 'sell', 'book'].includes(id)) prev = id;
-  else if (id === 'catch') prev = 'lake'; else if (id === 'card') prev = 'book'; else if (id !== 'settings') prev = 'tank';
+  else if (id === 'catch') prev = 'lake'; else if (id !== 'settings') prev = 'tank';
   cur = key; show();
   try { history.replaceState(null, '', '#' + key); } catch { /* 주소를 바꿀 수 없는 미리보기 */ }
   if (id === 'wait') timer = setTimeout(() => { go('bite'); timer = setTimeout(() => go('miss'), 3000); }, 2000);
@@ -271,7 +275,7 @@ $('#info').innerHTML = `<h2>숨긴 정보 ${hid.length}개</h2><p>원본에는 �
 document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { tab('play'); go(o.dataset.open); scrollTo(0, 0); return; }
   const t = e.target.closest('[data-tab]'); if (t) return tab(t.dataset.tab);
-  const b = e.target.closest('#box [data-go]'); if (b) go(b.dataset.go);
+  const b = e.target.closest('#box [data-go]'); if (b) go(b.dataset.go); else if (cur === 'view' && e.target.closest('#box')) go('tank');
 });
 addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && bigOn) big(false);

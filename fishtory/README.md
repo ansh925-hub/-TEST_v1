@@ -2,16 +2,19 @@
 
 낚시와 어항 게임 피싱토리의 **화면 구성과 이동 흐름**만 정리하는 폴더입니다. 게임 코드와 도트 그림은 여기에 두지 않습니다.
 
+**1차 범위: 어항만.** 낚시, 마트, 도감 목록은 나중에 늘립니다. 경치는 어항 뒤 배경 그림으로 먼저 보여 줍니다.
+
 | 파일 | 하는 일 |
 |---|---|
 | [index.html](index.html) | 눌러 보는 와이어프레임. 파일 하나만 보내도 열립니다 |
 | [HIDDEN.md](HIDDEN.md) | 고객 화면에서 숨긴 정보와 숨길 후보 목록 (자동 생성) |
 | [db/db.json](db/db.json) | 정보 원본. 숨긴 정보도 지우지 않습니다 |
+| [db/later.json](db/later.json) | 나중에 만들 화면 목록 |
 | [db/fields.json](db/fields.json) | 정보마다 보일지 숨길지 정하는 표 |
 
 공유 주소 (Merge 뒤에 열림): `https://ansh925-hub.github.io/-TEST_v1/fishtory/`
 
-특정 화면만 공유할 때는 주소 뒤에 화면 이름을 붙입니다. 예: `#tank`, `#lake`, `#card:betta`
+특정 화면만 공유할 때는 주소 뒤에 화면 이름을 붙입니다. 예: `#tank`, `#view`, `#card:betta`
 
 ## 정보를 숨기는 방법
 1. `db/fields.json`에서 그 정보의 `show`를 `false`로 바꾸고 `hiddenOn`(날짜)과 `reason`(이유)을 적습니다.
