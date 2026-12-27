@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-26T22:28:01.796Z",
+  "generatedAt": "2026-12-27T14:26:25.440Z",
   "date": "2026-12-27",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "city": "서울",
-        "temperature": -11.9,
-        "condition": "맑음",
-        "max": -0.8,
-        "min": -11.9,
-        "precipitationChance": 75
+        "temperature": -2.3,
+        "condition": "구름 조금",
+        "max": -0.9,
+        "min": -11.8,
+        "precipitationChance": 59
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "city": "서울",
-        "pm10": 15.7,
-        "pm10Grade": "좋음",
-        "pm25": 14.7,
-        "pm25Grade": "좋음"
+        "pm10": 38.8,
+        "pm10Grade": "보통",
+        "pm25": 26.8,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "items": [
           {
-            "title": "슈퍼 엘니뇨에 남미 폭우 피해 속출…에콰도르서 17명 사망",
-            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bEVuTnJITXFCZkExREg2dDBobExzc0x3M3NXWlViVlYxY3lHVXppclJTY1lZR21KVTNuTWlhSU5tVFhjS1BPS0FzcFdfOWRNN1BfYy1GandYekFidDA2MkJha3hHc3RyRlhjd2w0SVhDYUnSAWZBVV95cUxNQnVjYk1oTFRSMWZ6bzd2bDNta2hVMnFEejF1X0p0YTFfcWk2NGkzVDNWZjdZSlBMMEo4SzVNeURQYzRKVVR5S0x4Zmk5S2FsNlRxZGxNTGkyZGw1WmxldnlkZW5aa1E?oc=5",
+            "title": "李 “일각 집값 폭락 걱정, 경착륙해도 시장 개입 않겠다”",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NLXZoaHVOWFhVVjR6bElDdV8ydDJaVWh6b1kwRWc4dFhPTHEyYmp2Vy1JYnloUmx6TzBlM2hVRVp1cG1YUVFLLTI3cGV1ZVNvampkMGUxbm51aGNiWW9jU2kzdDFLaU95S2lYT1Mxc2EyNzJOSk5z0gFmQVVfeXFMTUNGTWxWb2Y3ZnVVSGxmNFowM3MzZUtHOWRxNnFNWmRmVk82NV9SMVI1WGVfbFQwemRHZHRXdVZiX00zUmE1Z0IwX0paRFQ3aUJ5dmZXdW5oZlFselFfZjZXMFhpZHlB?oc=5",
             "source": "동아일보",
-            "publishedAt": "2026-12-26T22:07:29.000Z"
+            "publishedAt": "2026-12-27T13:40:15.000Z"
           },
           {
-            "title": "레딧 사용자들은 스팀덱 휴대용 콘솔에서 GTA 6를 35FPS 이상으로 실행하는 것에 대해 논의했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGFEYzNiWG5hZnBGUm9USVowMzE5SzdKZ1VmRUpOZERUYmRUVWxFYW55bFd6QmJxSlJyTzRaVmZKYkJCcnBuUHFUVDh6SUVVR3I5RzBRaGk1dXhfYzZVbzRNclcxNTRhNVVUSnZDaE9YaVVaNVREYWoyVHVIdWVsYmtlVXJfdFVYd01Xcjkxa2tXVmxpWXZQT2RFdjNGZkhhdV91MVlad0hjQ3M?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-26T21:46:03.000Z"
-          },
-          {
-            "title": "미 공중급유기 19대 플로리다로 이동…쿠바 공격 움직임에 공화당도 제동",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XSElfbzZGX2hKRjFoMF9qZ3dzY2ZrekRjRE1DVDJkZnJBT3d1Tkp0dEhQaUxWUlVfTmk0WHBCWS16QTJRQVlDNkVFajJyQ05OTm9XQl9xd2hLbWU0b19JWERMUmlxU1JocHhlXy1XWQ?oc=5",
+            "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-26T21:43:00.000Z"
+            "publishedAt": "2026-12-27T13:27:00.000Z"
+          },
+          {
+            "title": "국내 모델인 Qwen 3.5 9B와 Gemma 4 12B가 8GB 및 12GB 비디오 카드 부문에서 1위를 차지했습니다.",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGgzRUIxcTN4SmlyYlhOY1A4MzJpZXFYUmlVN2dXb2piVnZwd0lTYUZCS3VtajFLUkdsazJiN18xNkprS3dJVW1fNDJUTlRqdXdnM3IzVndMZGNKX1VXMjJOLTJqbG12SmRtNHlvdnZZUWRYQ3BiOXZpOVVPS01yOWJtUlktOUE3eHQ5SHNjc3NSM0ljd3ZnU1ljNFprYWNLQ2g0VkJld0pWb01lTEh2azNUX09nT1AxZzBWckJpTENCa0Rmc0E?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2026-12-27T13:25:56.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-26T22:28:01.796Z",
+      "updatedAt": "2026-12-27T14:26:25.440Z",
       "data": {
         "items": [
           {
-            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+            "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News",
+            "publishedAt": "2026-12-27T13:34:38.000Z"
+          },
+          {
+            "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-26T21:38:10.000Z"
+            "publishedAt": "2026-12-27T12:53:59.000Z"
           },
           {
-            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-            "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+            "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+            "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-26T20:45:16.000Z"
-          },
-          {
-            "title": "Watch: Landslide captured on CCTV in Indonesia",
-            "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News",
-            "publishedAt": "2026-12-26T20:33:37.000Z"
+            "publishedAt": "2026-12-27T12:01:12.000Z"
           }
         ]
       }
