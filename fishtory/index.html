@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 UI v0.7</title>
-<meta name="claude:search" content="어항 게임 피싱토리의 UI만 그린 와이어프레임. 어항, 물, 꾸미기, 가방, 상점 화면의 버튼 배치를 큰 글자로 보고 눌러서 이동한다. 회색 단색의 단순한 화면. Clickable UI-only game wireframe.">
+<title>피싱토리 UI v0.8</title>
+<meta name="claude:search" content="어항 게임 피싱토리의 UI만 그린 와이어프레임. 어항에는 버튼 두 개만 있고 나머지는 메뉴 팝업과 콤보박스에 모여 있다. 회색 단색의 단순한 화면. Clickable UI-only game wireframe.">
 <style>
 :root{color-scheme:light;--ink:#1d2126;--mut:#59616b;--tank:#dbe3ea;--line:#c3cad2}
 *{box-sizing:border-box}
@@ -39,13 +39,22 @@ h1{font-size:20px;margin:0 4px 12px}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .f .cards button{padding:6px 2px;font-size:16px;height:93px}.cards i{display:block;height:34px;margin:0 8px 5px;border-radius:5px;background:var(--tank)}
 .cards small{display:block;font-size:16px;font-weight:400;color:var(--mut)}
+.f .soft{background:#ffffffc4}
+.out{position:absolute;inset:0;width:100%;height:100%;background:#1d21260f!important;border-radius:0!important}
+.pop{position:absolute;right:10px;bottom:10px;width:290px;background:#eef0f3;border-radius:12px;padding:10px;box-shadow:0 4px 18px #0003}
+.pop>header{display:flex;align-items:center;justify-content:space-between;font-size:19px;font-weight:700;padding:0 0 8px 6px}
+.pop .r:last-child{margin:0}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.g button{padding:0}.g .w{grid-column:span 3}
+.two{display:flex;gap:6px;margin-top:6px}.two button{flex:1;background:none}
+.dd{position:relative}.dd>div{position:absolute;z-index:3;display:grid;gap:4px;min-width:100%;padding:5px;background:#fff;border-radius:10px;box-shadow:0 4px 18px #0004}
+.dd.down>div{left:0;top:52px}.dd.up>div{right:0;bottom:52px}.dd.left>div{right:0;top:0;grid-auto-flow:column}
 .ask{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:8px;text-align:center}.ask b{font-size:22px}.ask button{width:200px}
 .toast{position:absolute;z-index:4;left:50%;top:112px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:10px 18px;white-space:nowrap}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 UI v0.7</h1>
+  <h1>피싱토리 UI v0.8</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -64,26 +73,31 @@ const sp = '<div class="sp"></div>';
 const area = (t) => `<div class="area">${t}</div>`;
 const page = (title, body, right = '') => `<div class="page"><header>${B('←', 'tank', '', '어항으로')}${title}${sp}${right}</header><div class="body">${body}</div></div>`;
 const row = (name, body) => `<div class="r"><b>${name}</b>${body}</div>`;
-const pick = (list, on, what) => list.map((x) => B(x, `say:${what} ${x}`, x === on ? 'on' : '')).join('');
 const card = (name, sub, go) => `<button data-go="${go}"><i></i>${name}<small>${sub}</small></button>`;
 const gold = () => V('player.gold', () => `<span style="font-weight:600">${P.goldInfinite ? '∞' : P.gold} G</span>`);
 const shop = (on, body) => page(B('사기', 'shop', on ? '' : 'on') + B('팔기', 'sell', on ? 'on' : ''), `<div class="cards">${body}</div>`, gold());
 const price = (f, k) => V('fish.price', () => f.price * k + ' G');
+/* 콤보박스: 누르면 고를 것이 펼쳐지고, 고르면 닫힌다 */
+const val = { tank: '어항 1', flow: db.tanks[0].flow, light: db.tanks[0].light };
+let openDd = '';
+const combo = (key, list, dir, cls = '', name = '') => `<div class="dd ${dir}">${B(`${name}${val[key]} ▾`, 'dd:' + key, cls)}${openDd === key ? `<div>${list.map((x) => B(x, `pick:${key}:${x}`, x === val[key] ? 'on' : '')).join('')}</div>` : ''}</div>`;
+const pop = (title, body, back = 'tank') => `${area('어항과 창밖 경치')}${B('', 'tank', 'out', '팝업 닫기')}<div class="pop"><header>${title}${B('✕', back, 'off', '닫기')}</header>${body}</div>`;
+const day = () => V('player.day', () => P.day + '일차') || '메뉴';
 const S = {
-  tank: ['어항', '위는 보기, 아래는 돌보기. 상점만 오른쪽에 따로 뒀어요.', () => area('어항과 창밖 경치') +
-    `<div class="top">${B('어항 1', 'say:어항 1', 'on')}${B('어항 2', 'say:어항 2')}${sp}${B('감상', 'view')}${B(V('player.day', () => P.day + '일차') || '하루', 'day')}</div>
-     <div class="bot">${B('먹이', 'say:먹이를 줬어요')}${B('물', 'water')}${B('꾸미기', 'deco')}${B('가방', 'bag')}${sp}${B('상점', 'shop', 'go')}</div>`],
-  water: ['물', '한 줄에 한 가지만 조절해요.', () => page('물', row('물 상태', '<span>조금 더러움</span>' + B('물 갈기', 'say:물을 갈았어요', 'go')) +
+  tank: ['어항', '버튼은 두 개뿐이에요. 어항 이름은 콤보박스, 나머지는 모두 메뉴에 있어요.', () => `<button class="area off" data-go="view" aria-label="버튼 숨기기" style="width:100%;height:100%;border-radius:0;font-weight:400">어항과 창밖 경치</button>
+    <div class="top" style="right:auto">${combo('tank', ['어항 1', '어항 2'], 'down', 'soft')}</div><div class="bot" style="left:auto">${B('메뉴', 'menu', 'soft')}</div>`],
+  view: ['버튼 숨김', '어항의 빈 곳을 누르면 버튼까지 사라져요. 다시 누르면 돌아와요.', () => `<button class="area off" data-go="tank" style="width:100%;height:100%;border-radius:0;font-weight:400">어항과 창밖 경치</button>`],
+  menu: ['메뉴 팝업', '돌보기 네 개와 상점, 하루 마치기, 설정을 한곳에 모았어요. 상점은 따로 한 줄이에요.', () => pop(day(), `<div class="g" style="grid-template-columns:repeat(4,1fr)">${B('먹이', 'feed')}${B('물', 'water')}${B('꾸미기', 'deco')}${B('가방', 'bag')}<button data-go="shop" class="go" style="grid-column:span 4">상점</button></div><div class="two">${B('하루 마치기', 'day')}${B('설정', 'settings')}</div>`)],
+  water: ['물 팝업', '어항을 보면서 조절해요. 물살은 콤보박스예요.', () => pop('물', row('조금 더러움', B('물 갈기', 'say:물을 갈았어요', 'go')) +
     V('tanks.temp', () => row('온도', B('−', 'say:1도 내렸어요', '', '온도 내리기') + `<span>${db.tanks[0].temp}°C</span>` + B('+', 'say:1도 올렸어요', '', '온도 올리기'))) +
-    V('tanks.flow', () => row('물살', pick(['약', '중', '강'], db.tanks[0].flow, '물살'))))],
-  deco: ['꾸미기', '어항을 보면서 바로 바꿔요. 조명도 여기로 옮겼어요.', () => area('수초를 끌어서 옮기기') +
-    `<div class="top">${B('취소', 'tank')}${sp}${B('저장', 'tank', 'go')}</div><div class="bot">${B('수초 놓기', 'say:수초를 놓았어요')}${B('빼기', 'say:수초를 뺐어요')}${sp}${V('tanks.light', () => B('조명: ' + db.tanks[0].light, 'say:조명을 바꿨어요'))}</div>`],
-  bag: ['가방', '가진 것을 한눈에 봐요.', () => page('가방', `<div class="cards">${card(db.fish[3].name, '1마리', 'say:물고기 액션에서 정해요')}${card('먹이', P.food + '개', 'say:먹이')}${card('수초', P.plant + '개', 'deco')}</div>`)],
-  shop: ['상점: 사기', '그림, 이름, 가격만 보여요.', () => shop(0, db.fish.map((f) => card(f.name, price(f, 1), 'say:샀어요')).join('') + card('먹이', '10 G', 'say:샀어요') + card('수초', '40 G', 'say:샀어요'))],
+    V('tanks.flow', () => row('물살', combo('flow', ['약', '중', '강'], 'left'))))],
+  deco: ['꾸미기', '어항을 가리지 않게 위아래에만 버튼을 둬요. 조명은 콤보박스예요.', () => area('수초를 끌어서 옮기기') +
+    `<div class="top">${B('취소', 'tank')}${sp}${B('저장', 'tank', 'go')}</div><div class="bot">${B('수초 놓기', 'say:수초를 놓았어요')}${B('빼기', 'say:수초를 뺐어요')}${sp}${V('tanks.light', () => combo('light', ['밝게', '은은하게', '끄기'], 'up', '', '조명 '))}</div>`],
+  bag: ['가방 팝업', '가진 것만 작게 보여요.', () => pop('가방', `<div class="cards" style="grid-template-columns:repeat(2,1fr)">${card(db.fish[3].name, '1마리', 'say:물고기 액션에서 정해요')}${card('수초', P.plant + '개', 'deco')}</div>`)],
+  shop: ['상점: 사기', '고를 것이 많아서 상점만 전체 화면이에요.', () => shop(0, db.fish.map((f) => card(f.name, price(f, 1), 'say:샀어요')).join('') + card('먹이', '10 G', 'say:샀어요') + card('수초', '40 G', 'say:샀어요'))],
   sell: ['상점: 팔기', '사기와 같은 배치예요. 가방에 있는 물고기만 나와요.', () => shop(1, card(db.fish[3].name, price(db.fish[3], 0.5), 'say:팔았어요'))],
-  view: ['감상', '버튼 없이 어항과 경치만 봐요. 아무 곳이나 누르면 돌아가요.', () => `<button class="area off" data-go="tank" style="width:100%;height:100%;border-radius:0;font-weight:400">어항과 창밖 경치</button>`],
-  day: ['하루 마치기', '묻는 말 하나에 큰 버튼 두 개예요. 설정은 구석에 있어요.', () => `<div class="page"><div class="ask" style="position:absolute"><b>오늘을 마칠까요?</b><span>자고 나면 다음 날이 돼요</span>${B('자기', 'say:다음 날이에요', 'go')}${B('더 놀기', 'tank')}</div><div class="top">${sp}${B('설정', 'settings')}</div></div>`],
-  settings: ['설정', '한 줄에 한 가지만 켜고 꺼요.', () => `<div class="page"><header>${B('←', from, '', '뒤로')}설정</header><div class="body">${['배경 음악', '효과음', '진동'].map((x) => row(x, B('켜짐', `say:${x} 꺼짐`, 'on'))).join('')}</div></div>`],
+  day: ['하루 마치기 팝업', '실수로 누르지 않게 한 번만 물어봐요.', () => pop('오늘을 마칠까요?', `<div class="g" style="grid-template-columns:1fr 1fr">${B('더 놀기', 'tank')}${B('자기', 'sleep', 'go')}</div>`)],
+  settings: ['설정 팝업', '한 줄에 한 가지만 켜고 꺼요.', () => pop('설정', ['배경 음악', '효과음', '진동'].map((x) => row(x, B('켜짐', `say:${x} 꺼짐`, 'on'))).join(''), from)],
   start: ['첫 화면', '이어하기가 가장 눈에 띄어요.', () => `<div class="ask"><b style="font-size:30px;margin-bottom:8px">피싱토리</b>${B('이어하기', 'tank', 'go')}${B('새로 시작', 'say:저장된 게임이 지워져요')}${B('설정', 'settings')}</div>`],
 };
 let cur = 'tank', from = 'start', big = false, tt;
@@ -100,6 +114,11 @@ function show() {
   document.querySelectorAll('#list button').forEach((b) => b.setAttribute('aria-current', b.dataset.open === cur));
 }
 function go(k) {
+  if (k === 'feed') { go('tank'); go('say:먹이를 줬어요'); return; }
+  if (k === 'sleep') { go('tank'); go('say:다음 날이에요'); return; }
+  if (k.startsWith('dd:')) { openDd = openDd === k.slice(3) ? '' : k.slice(3); show(); return; }
+  if (k.startsWith('pick:')) { const [, key, v] = k.split(':'); val[key] = v; openDd = ''; show(); return; }
+  if (openDd) { openDd = ''; show(); if (k === 'view') return; }
   if (k.startsWith('say:')) {
     clearTimeout(tt); $('.toast')?.remove();
     const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = k.slice(4);
