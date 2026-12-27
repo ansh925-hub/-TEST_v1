@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.12</title>
+<title>피싱토리 와이어프레임 v0.13</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -94,11 +94,12 @@ h1{font-size:19px;margin:0 4px 10px}
 .bar .tabs{flex:1;display:flex;justify-content:center;gap:4px}.chips{flex:1;min-width:0;display:flex;gap:6px;align-items:center;overflow-x:auto;padding-bottom:3px}.chips>*{flex:none}.chips .on{box-shadow:none}.chips small{font-size:12px;font-weight:400}
 .pad{position:absolute;bottom:84px;display:grid;grid-template:repeat(3,34px)/repeat(3,34px);gap:2px}.pad button{padding:0;display:grid;place-content:center;background:#fbfcfdee;touch-action:none}
 .seg{display:flex;gap:4px}.bd .bg{fill:#fff0;stroke:#22303d;stroke-opacity:.4;stroke-width:.8;stroke-dasharray:3 4}.lb rect{fill:#fbfcfd}.lb text{font-size:12px;font-weight:600;fill:#22303d;stroke:none}.lb.now rect{fill:#22303d}.lb.now text{fill:#fff}.bd.now .bg{fill:#e8a23a;fill-opacity:.5;stroke-opacity:.8}
+.toast button{margin-left:10px;pointer-events:auto;color:var(--ink)}.bulk{display:flex;gap:5px;flex:none}.bulk button{padding:0 7px}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.12 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.13 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -357,6 +358,7 @@ const VIEW = {
     const ar = (a, n, off, c) => `<button data-a="nudge:${a}" data-hold="${a}" style="grid-area:${c}" aria-label="${n}" ${off ? 'disabled' : ''}><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${{ u: 'M6 14l6-6 6 6', d: 'M6 10l6 6 6-6', l: 'M14 6l-6 6 6 6', r: 'M10 6l6 6-6 6' }[a]}"/></svg></button>`;
     const pad = d ? `<div class="pad" style="${d[1] > 300 ? 'left:60' : 'right:8'}px">${ar('u', '뒤로 보내기', d[2] <= YMIN, '1/2')}${ar('l', '왼쪽으로', d[1] <= 30, '2/1')}${ar('r', '오른쪽으로', d[1] >= 450, '2/3')}${ar('d', '앞으로 가져오기', d[2] >= YMAX, '3/2')}</div>` : '';
     const tray = d ? `<div class="chips"><b>${ITEM[d[0]].n}</b><div class="seg" role="group" aria-label="깊이">${LAYER.map(([n], i) => B(n, 'layer:' + i, i === z ? 'on' : '', `aria-pressed="${i === z}"`)).join('')}</div></div>${B('빼기', 'takeout')}${B('확인', 'pick', 'go')}`
+      : k === 'plant' || k === 'item' ? `<div class="chips">${L}</div><div class="bulk">${B('모두 빼기', 'clear', '', mine(k).length ? '' : 'disabled')}${B(stock(k).length ? '랜덤 넣기' : '랜덤 섞기', 'random', '', mine(k).length + stock(k).length ? '' : 'disabled')}${B('상점', 'more')}</div>`
       : `<div class="chips">${L}</div>${B('빼기', 'takeout', U.pick ? 'go' : '', U.pick ? '' : 'disabled')}${B('상점', 'more')}`;
     return scene(1) + pad + `<div class="bar">${B('취소', 'undeco')}<div class="tabs">${tab.map(([v, l]) => B(l, 'tray:' + v, v === k ? 'on' : '')).join('')}</div>${B('저장', 'home', 'go')}</div>
     <div class="tray" style="min-height:67px">${tray}</div>`;
@@ -374,7 +376,7 @@ const LIST = [
   ['water', '수질 관리', '초록이 안전 범위, 검은 선이 지금 값이에요. 원인과 해결 버튼을 하나 보여줘요.'],
   ['fishes', '물고기 관리', '모든 물고기를 한 줄씩 비교해요. 콤보박스로 정렬을 바꿔요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비마다 켜고 끄고 단계를 올려요.'],
-  ['deco', '꾸미기', '아래에서 누르면 들어가고, 어항에서 고른 뒤 빼기를 누르면 나와요. 수초와 장식품은 화살표로 옮기고, 바닥의 후경·중경·전경을 터치하면 그 층으로 가요.'],
+  ['deco', '꾸미기', '아래에서 누르면 들어가고, 어항에서 고른 뒤 빼기를 누르면 나와요. 모두 빼기와 랜덤 넣기도 있어요. 수초와 장식품은 화살표로 옮기고, 바닥의 후경·중경·전경을 터치하면 그 층으로 가요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여줘요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '발견하기, 함께 살기, 7일 건강하게의 3단계로 모아요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -390,9 +392,26 @@ function show() {
   $('#name').textContent = l[1]; $('#desc').textContent = l[2]; $$('#list button').forEach((b) => b.setAttribute('aria-current', b.dataset.open === cur));
   try { history.replaceState(null, '', '#' + cur); } catch { /* 미리보기 */ }
 }
-function toast(m) { clearTimeout(tt); $('.toast')?.remove(); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = m; $('.f').append(d); tt = setTimeout(() => d.remove(), 2000); }
+function toast(m, undo) {
+  clearTimeout(tt); $('.toast')?.remove(); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = m;
+  if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.dataset.a = 'back'; d.append(b); }
+  $('.f').append(d); tt = setTimeout(() => d.remove(), undo ? 5000 : 2000);
+}
 const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '' }, x); show(); };
 const pull = (id) => { for (const l of [S.bag, ...S.tanks.map((t) => t.fish)]) { const i = l.findIndex((f) => f.id === +id); if (i >= 0) return l.splice(i, 1)[0]; } };
+/* 지금 칸(수초 또는 장식품)에 해당하는 것: 어항에 놓인 것과 보관함에 있는 것 */
+const kind = (id) => (ITEM[id].plant ? 'plant' : 'item'), KN = { plant: ['수초', '포기'], item: ['장식품', '개'] };
+const mine = (k) => T().deco.filter((d) => kind(d[0]) === k);
+const stock = (k) => Object.keys(ITEM).filter((id) => kind(id) === k).flatMap((id) => Array(S.own[id]).fill(id));
+/* 키가 큰 것은 뒤, 작은 것은 앞에 두고, 후보 자리 24곳 중 다른 것과 가장 멀리 떨어진 곳을 고른다 */
+function spot(id, placed) {
+  const h = ITEM[id].h, z = Math.random() < 0.2 ? 1 : h > 70 ? 0 : h > 45 ? 1 + (Math.random() < 0.5) : 2; let best, far = -1;
+  for (let i = 0; i < 24; i++) {
+    const x = 60 + Math.random() * 360, y = clamp(LAYER[z][1] + 2 + Math.random() * 11, YMIN, YMAX), d = Math.min(...placed.map((p) => Math.abs(p[1] - x) + (layer(p[2]) === z ? 0 : 25)), 999);
+    if (d > far) { far = d; best = [id, x, y]; }
+  }
+  return best;
+}
 const full = (t) => t.fish.length >= cap(t) && (toast(`자리가 없어요. ${t.name}에는 ${cap(t)}마리까지 살 수 있어요`), true);
 const A = {
   home() { to('home'); }, hide() { to(U.v === 'hide' ? 'home' : 'hide'); }, menu() { U.menu = !U.menu; U.dd = ''; show(); }, open(v) { if (v === 'shop') A.tab('fish'); else to(v, { eq: '' }); },
@@ -426,6 +445,18 @@ const A = {
   more() { A.tab({ plant: 'deco', item: 'deco' }[U.tray] || U.tray); },
   pick(t, v) { U.pick = t && !(U.pick && U.pick[0] === t && U.pick[1] == v) ? [t, v] : null; show(); },
   place(k) { S.own[k]--; T().deco.push([k, 110 + Math.random() * 180, 245]); U.pick = ['deco', T().deco.length - 1]; show(); toast(`${ITEM[k].n}, 중경에 놓았어요`); },
+  clear() {
+    const k = U.tray, n = mine(k).length; if (!n) return; U.back = JSON.stringify([T().deco, S.own]);
+    mine(k).forEach((d) => { S.own[d[0]]++; }); T().deco = T().deco.filter((d) => kind(d[0]) !== k); U.pick = null; show(); toast(`${KN[k][0]} ${n}${KN[k][1]}, 보관함에 넣었어요`, 1);
+  },
+  random() {
+    const k = U.tray, add = stock(k), old = mine(k); U.back = JSON.stringify([T().deco, S.own]);
+    if (add.length) { add.forEach((id) => { S.own[id]--; T().deco.push(spot(id, T().deco)); }); } else {
+      const rest = T().deco.filter((d) => kind(d[0]) !== k); old.forEach((d) => rest.push(spot(d[0], rest))); T().deco = rest;
+    }
+    U.pick = null; show(); toast(add.length ? `${KN[k][0]} ${add.length}${KN[k][1]}, 랜덤으로 넣었어요` : `${KN[k][0]} 자리를 섞었어요`, 1);
+  },
+  back() { [T().deco, S.own] = JSON.parse(U.back); U.pick = null; show(); toast('되돌렸어요'); },
   nudge(a) { const d = U.pick && U.pick[0] === 'deco' && T().deco[U.pick[1]]; if (!d) return; if (a === 'l' || a === 'r') d[1] = clamp(d[1] + (a === 'l' ? -6 : 6), 30, 450); else d[2] = clamp(d[2] + (a === 'u' ? -2 : 2), YMIN, YMAX); show(); },
   layer(z) { if (!U.pick) return toast('먼저 수초나 장식품을 골라 주세요'); T().deco[U.pick[1]][2] = [230, 245, 260][z]; show(); },
   addf(id) { const t = T(); if (full(t)) return; const f = pull(id), w = issues(f.k, t)[0]; t.fish.push(f); U.pick = ['fish', f.id]; show(); toast(`${F[f.k].name}, 넣었어요${w ? '. ' + w : ''}`); },
