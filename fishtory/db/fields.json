@@ -28,5 +28,8 @@
   {"key": "tanks.no2", "name": "아질산", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "tanks.o2", "name": "산소", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.health", "name": "건강", "where": "전체 관리 > 물고기", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
-  {"key": "fish.stress", "name": "스트레스", "where": "전체 관리 > 물고기", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
+  {"key": "fish.stress", "name": "스트레스", "where": "전체 관리 > 물고기", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "plants.one", "name": "수초 한 줄 소개", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "plants.days", "name": "한 단계 자라는 기간", "where": "도감 > 수초, 상점", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "plants.light", "name": "필요한 빛", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
 ]
