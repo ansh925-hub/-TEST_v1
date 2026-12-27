@@ -21,10 +21,12 @@ for (const f of fields) {
 }
 
 const json = JSON.stringify({ db, fields }).replaceAll('<', '\\u003c');
-const page = readFileSync(at('index.html'), 'utf8');
 const slot = /(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/;
-if (!slot.test(page)) throw new Error('index.html에서 정보 넣을 자리를 찾지 못함');
-writeFileSync(at('index.html'), page.replace(slot, (_, a, b) => a + json + b));
+for (const name of ['index.html', 'flow-v0.6.html']) {
+  const page = readFileSync(at(name), 'utf8');
+  if (!slot.test(page)) throw new Error(`${name}에서 정보 넣을 자리를 찾지 못함`);
+  writeFileSync(at(name), page.replace(slot, (_, a, b) => a + json + b));
+}
 
 const cell = (s) => String(s || '-').replaceAll('|', '\\|');
 const table = (head, rows) =>
@@ -49,7 +51,7 @@ ${table(['정보', '지금 보이는 화면', '제안 이유', '원본 위치'],
 
 ## 나중에 만들 화면
 
-1차는 어항과 상점만 만든다. 아래 화면은 지우지 않고 와이어프레임의 "나중에" 묶음에 남겨 둔다.
+1차는 어항과 상점만 만든다. 아래 화면은 지우지 않고 \`flow-v0.6.html\`의 "나중에" 묶음에 남겨 둔다.
 
 ${table(['기능', '화면'], later.map((x) => [x.name, x.screens]))}
 `);
