@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.9</title>
+<title>피싱토리 와이어프레임 v0.10</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -91,11 +91,12 @@ h1{font-size:19px;margin:0 4px 10px}
 .rep h3{margin:0;font-size:17px}.rep .g{display:grid;grid-template-columns:1fr 1fr;gap:3px 22px}.rep p{margin:0}
 .toast{position:absolute;z-index:8;left:50%;top:50px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:7px 14px;white-space:nowrap;pointer-events:none}
 .pan~.toast{top:6px}
+.bar .tabs{flex:1;display:flex;justify-content:center;gap:4px}.chips{flex:1;min-width:0;display:flex;gap:6px;align-items:center;overflow-x:auto;padding-bottom:3px}.chips>*{flex:none}.chips .on{box-shadow:none}.chips small{font-size:12px;font-weight:400}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.9 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.10 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -116,14 +117,16 @@ let uid = 1;
 const mk = (k, fresh) => ({ id: uid++, k, full: fresh ? 70 : F[k].full, health: fresh ? 96 : F[k].health, stress: fresh ? 15 : F[k].stress, days: fresh ? 0 : F[k].days });
 const S = {
   ti: 0, day: db.player.day, food: db.player.food, bacteria: db.player.bacteria, phkit: db.player.phkit, bag: [mk('danio', 1)],
-  own: { val: 1, fern: 1, bush: 0, wood: 0, rock: 1, pot: 0 }, seen: { betta: 1, guppy: 1, platy: 1, danio: 1 },
+  own: { val: 1, fern: 1, bush: 0, wood: 0, rock: 1, pot: 1, chest: 0 }, gear: [{ k: 'air', lv: 1, on: 1 }], seen: { betta: 1, guppy: 1, platy: 1, danio: 1 },
   tanks: db.tanks.map((t, i) => ({
     ...t, waste: 0, fish: t.fish.map((k) => mk(k)),
     deco: i ? [['val', 90], ['rock', 330]] : [['val', 74], ['val', 112], ['wood', 222], ['fern', 268], ['rock', 330], ['bush', 384]],
-    eq: { filter: { lv: 1, dirt: i ? 10 : 68, on: 1 }, heater: { lv: 1, on: 1 }, light: { mode: t.light }, air: { lv: 1, on: i ? 1 : 0 } },
+    eq: { filter: { lv: 1, dirt: i ? 10 : 68, on: 1 }, heater: { lv: 1, on: 1 }, light: { lv: 1, on: 1, mode: t.light }, air: i ? { lv: 1, on: 1 } : null },
   })),
 };
 const T = () => S.tanks[S.ti];
+const on = (e) => !!(e && e.on); // 설치되어 있고 켜져 있는지
+const EQ = { filter: '여과기', heater: '히터', air: '에어펌프', light: '조명' };
 
 /* ---------- 규칙 (숫자는 시안용 예시) ---------- */
 const W = [
@@ -140,6 +143,7 @@ const score = (t) => clamp(100 - W.reduce((s, p) => s + [0, 9, 24][lv(p, t[p.k])
 const grade = (s) => (s >= 85 ? ['좋음', 0] : s >= 60 ? ['주의', 1] : ['위험', 2]);
 const cap = (t) => Math.floor(t.vol / 5);
 const plants = (t) => t.deco.filter((d) => ITEM[d[0]].plant).length;
+const grow = (t) => (on(t.eq.light) && t.eq.light.mode !== '끄기' ? plants(t) : 0); // 빛이 있어야 수초가 일한다
 function issues(k, t, has) {
   const f = F[k], o = [], ph = shown('fish.ph') ? f.ph.split('~').map(Number) : null, ks = t.fish.map((x) => x.k);
   const same = ks.filter((x) => x === k).length + (has ? 0 : 1), others = ks.length - (has ? 1 : 0);
@@ -154,9 +158,10 @@ function issues(k, t, has) {
 const mood = (f, t) => { const n = issues(f.k, t, 1).filter((x) => x !== '베타와 다퉈요').length; return f.health < 50 || f.stress > 70 ? 2 : n || f.full < 35 || f.stress > 40 ? 1 : 0; };
 function advice(t) {
   const L = Object.fromEntries(W.map((p) => [p.k, lv(p, t[p.k])]));
+  if (!t.eq.filter) return ['여과기가 없어요', '설치하기', 'tray:equip'];
   if (t.eq.filter.dirt > 60) return ['여과기가 막혀 암모니아가 쌓여요', '여과기 청소', 'clean'];
   if (L.nh3 || L.no2) return ['독성 물질이 남아 있어요', '물 25% 갈기', 'change'];
-  if (L.o2) return ['산소가 부족해요', t.eq.air.on ? '물 25% 갈기' : '에어펌프 켜기', t.eq.air.on ? 'change' : 'power:air'];
+  if (L.o2) return ['산소가 부족해요', on(t.eq.air) ? '물 25% 갈기' : t.eq.air ? '에어펌프 켜기' : '에어펌프 설치', on(t.eq.air) ? 'change' : t.eq.air ? 'power:air' : 'tray:equip'];
   if (L.temp) return ['온도가 벗어났어요', '히터 조절', 'open:equip'];
   if (L.no3) return ['질산염이 쌓였어요', '물 25% 갈기', 'change'];
   if (L.ph) return ['pH가 벗어났어요', t.ph > 7.5 ? 'pH 내리기' : 'pH 올리기', 'ph:' + (t.ph > 7.5 ? -1 : 1)];
@@ -168,12 +173,12 @@ function alertOf(t) {
   const a = advice(t); return a && [a[0], 'open:water', 1];
 }
 function nextDay(t) {
-  const n = t.fish.length, e = t.eq, eff = e.filter.on ? e.filter.lv * clamp(1 - e.filter.dirt / 110, 0, 1) : 0, waste = n * 0.03 + t.waste * 0.06;
+  const n = t.fish.length, e = t.eq, eff = on(e.filter) ? e.filter.lv * clamp(1 - e.filter.dirt / 110, 0, 1) : 0, waste = n * 0.03 + t.waste * 0.06;
   t.nh3 = clamp(t.nh3 + waste - eff * 0.32, 0, 2); t.no2 = clamp(t.no2 + waste * 0.5 - eff * 0.2, 0, 2);
-  t.no3 = clamp(t.no3 + waste * 20 - plants(t), 0, 200); t.ph = clamp(t.ph - 0.02 * Math.min(n, 5), 5, 9);
-  t.o2 = clamp(7.6 - n * 0.16 - (t.temp - 24) * 0.12 + (e.air.on ? 0.9 * e.air.lv : 0) + plants(t) * 0.08, 2, 9.5);
-  e.filter.dirt = clamp(e.filter.dirt + n * 1.6 + t.waste * 3, 0, 100); t.waste = 0;
-  if (!e.heater.on) t.temp = Math.max(20, t.temp - 1);
+  t.no3 = clamp(t.no3 + waste * 20 - grow(t), 0, 200); t.ph = clamp(t.ph - 0.02 * Math.min(n, 5), 5, 9);
+  t.o2 = clamp(7.6 - n * 0.16 - (t.temp - 24) * 0.12 + (on(e.air) ? 0.9 * e.air.lv : 0) + grow(t) * 0.08, 2, 9.5);
+  if (e.filter) e.filter.dirt = clamp(e.filter.dirt + n * 1.6 + t.waste * 3, 0, 100); t.waste = 0;
+  if (!on(e.heater)) t.temp = Math.max(20, t.temp - 1);
   t.fish.forEach((f) => {
     const w = W.reduce((s, p) => s + lv(p, t[p.k]), 0);
     f.full = Math.max(0, f.full - 25); f.days++; f.stress = clamp(issues(f.k, t, 1).length * 18 + w * 6 + (f.full < 30 ? 15 : 0), 0, 100);
@@ -208,30 +213,35 @@ const ITEM = {
   bush: { n: '붕어마름', plant: 1, p: 35, h: 76, d: `<path d="M0 0V-76M-14 0c0-24 4-34 2-56M15 0c-2-20 0-30 4-48"/>${[...Array(9)].map((_, i) => `<path d="M-9 ${-8 - i * 8}L0 ${-4 - i * 8} 9 ${-8 - i * 8}M${-20} ${-6 - i * 6}l7 3 7-3M${9} ${-6 - i * 5}l7 3 7-3" stroke="#7f95a6"/>`).join('')}` },
   wood: { n: '유목', p: 80, h: 54, d: '<path d="M-46 0c10-16 26-16 34-30 2-10-6-16-10-22 10 2 16 8 18 16 10-8 18-6 28-16-2 14-12 18-20 26 14 6 26 10 40 26z" fill="#c9cfd3"/><path d="M-24-6c10-8 18-10 24-20M10-10c10 0 16 4 24 8"/>' },
   rock: { n: '청룡석', p: 30, h: 36, d: '<path d="M-28 0l6-18 14-14 16 6 10 12 8 14z" fill="#d3dae0"/><path d="M-8-32l4 16-8 16M8-26l-4 12 10 14"/>' },
+  chest: { n: '보물상자', p: 90, h: 34, d: '<path d="M-24 0v-18h48V0z" fill="#d8d2c8"/><path d="M-24-18c0-18 48-18 48 0z" fill="#e4dfd6"/><path d="M-4-22h8v9h-8zM-14-30V0M14-30V0"/>' },
   pot: { n: '항아리 집', p: 45, h: 34, d: '<path d="M-24 0c-6-20 2-32 24-32s30 12 24 32z" fill="#dcd9d5"/><path d="M-12 0c-2-14 4-19 12-19s14 5 12 19z" fill="#8c98a3"/>' },
 };
-const dec = ([k, x], i, a = '') => `<g class="deco" data-i="${i}" transform="translate(${x} ${232 + (i % 3) * 5})" ${a}>${ITEM[k].d}<rect class="hit" x="-26" y="${-ITEM[k].h}" width="52" height="${ITEM[k].h + 4}"/></g>`;
+const ring = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" stroke="#d9482b" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/>`;
+const picked = (t, v) => U.v === 'deco' && U.pick && U.pick[0] === t && U.pick[1] == v;
+const dec = ([k, x], i, a = '') => `<g class="deco" data-i="${i}" transform="translate(${x} ${232 + (i % 3) * 5})" ${a}>${ITEM[k].d}<rect class="hit" x="-26" y="${-ITEM[k].h}" width="52" height="${ITEM[k].h + 4}"/>${picked('deco', i) ? ring(-30, -ITEM[k].h - 4, 60, ITEM[k].h + 8) : ''}</g>`;
 function scene(edit) {
-  const t = T(), e = t.eq, dirty = clamp((100 - score(t)) / 260, 0, 0.3), night = { 밝게: 0, 은은하게: 0.1, 끄기: 0.26 }[e.light.mode] || 0;
-  return `<svg id="scene" viewBox="0 0 480 270" ${edit ? 'style="top:-52px;box-shadow:0 80px 0 #d8d5cf"' : ''} aria-label="${t.name}">
-  <rect class="hit" width="480" height="270" style="fill:#e6eef4" data-a="${edit ? '' : 'hide'}"/>
+  const t = T(), e = t.eq, dirty = clamp((100 - score(t)) / 260, 0, 0.3), night = on(e.light) ? { 밝게: 0, 은은하게: 0.1, 끄기: 0.26 }[e.light.mode] || 0 : 0.26, ft = edit && U.tray === 'fish', et = edit && U.tray === 'equip';
+  const ga = (k) => (edit ? (et ? `data-a="pick:gear:${k}"` : 'pointer-events="none"') : `data-a="equip:${k}" role="button" tabindex="0" aria-label="${EQ[k]}"`);
+  return `<svg id="scene" viewBox="0 0 480 270" ${edit ? `style="top:${ft ? 0 : et ? -22 : -52}px;box-shadow:0 80px 0 #d8d5cf"` : ''} aria-label="${t.name}">
+  <rect class="hit" width="480" height="270" style="fill:#e6eef4" data-a="${edit ? 'pick' : 'hide'}"/>
   <g stroke="#a9b8c5" pointer-events="none"><circle cx="318" cy="62" r="13" fill="#f3f7fa"/><path d="M0 128l54-46 34 26 50-52 58 60 40-28 52 40 60-50 48 40 40-26 44 36v24H0z" fill="#dae4ec"/><path d="M0 128h480M30 140h70M150 146h90M290 139h60M390 148h60"/>
   ${[16, 34, 250, 268, 432, 452].map((x) => `<path d="M${x} 128v-20l-8 12h4l-7 8zM${x} 108l8 12h-4l7 8z" fill="#cfdbe4"/>`).join('')}</g>
   <path d="M0 46q15-5 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0V270H0z" fill="#bcd3e2" fill-opacity=".42" stroke="#6f8ba0" pointer-events="none"/>
   <path d="M0 236q60-12 130-4t140-2 120 2 90-4v42H0z" fill="#d8d5cf" pointer-events="none"/>
   <g stroke="#a39e95" pointer-events="none">${[...Array(46)].map((_, i) => `<circle cx="${(i * 73) % 478}" cy="${246 + (i * 29) % 22}" r="${1.5 + (i % 3)}"/>`).join('')}</g>
-  <g ${edit ? '' : 'data-a="equip:heater" role="button" tabindex="0" aria-label="히터"'}><path d="M22 60v28" stroke-width="2"/><rect x="16" y="88" width="12" height="72" rx="5" fill="#fff"/><path d="M19 100h6M19 108h6M19 116h6M19 124h6M19 132h6"/><circle cx="22" cy="150" r="3" fill="${e.heater.on ? '#b8261b' : '#fff'}"/><rect class="hit" x="4" y="80" width="38" height="88"/></g>
-  <g ${edit ? '' : 'data-a="equip:filter" role="button" tabindex="0" aria-label="여과기"'}><rect x="436" y="58" width="34" height="50" rx="4" fill="#fff"/><path d="M442 68h22M442 75h22M442 82h22M453 108v64M447 172h12v14h-12zM447 177h12M447 181h12"/>${e.filter.dirt > 60 ? '<circle cx="436" cy="58" r="9" fill="#a85a00" stroke="#fff"/><path d="M436 53v5M436 62v.1" stroke="#fff" stroke-width="2.200"/>' : ''}<rect class="hit" x="426" y="50" width="50" height="138"/></g>
-  <g ${edit ? '' : 'data-a="equip:air" role="button" tabindex="0" aria-label="에어펌프"'}><rect x="346" y="240" width="22" height="8" rx="3" fill="#fff"/><rect class="hit" x="337" y="210" width="40" height="42"/></g>
-  ${e.air.on ? [0, 1, 2, 3, 4].map((i) => `<circle class="bub" data-i="${i}" cx="${353 + (i % 3) * 4}" cy="0" r="${2 + (i % 3)}" pointer-events="none"/>`).join('') : ''}
+  ${e.heater ? `<g ${ga('heater')}><path d="M22 60v28" stroke-width="2"/><rect x="16" y="88" width="12" height="72" rx="5" fill="#fff"/><path d="M19 100h6M19 108h6M19 116h6M19 124h6M19 132h6"/><circle cx="22" cy="150" r="3" fill="${e.heater.on ? '#b8261b' : '#fff'}"/><rect class="hit" x="4" y="80" width="38" height="88"/>${picked('gear', 'heater') ? ring(8, 80, 28, 88) : ''}</g>` : ''}
+  ${e.light ? `<g ${ga('light')}><path d="M214 0v20M290 0v20"/><rect x="196" y="20" width="112" height="10" rx="3" fill="#fff"/>${e.light.mode === '끄기' ? '' : '<path d="M212 34l-4 8M236 34l-2 8M268 34l2 8M292 34l4 8" stroke="#a9b8c5"/>'}<rect class="hit" x="190" y="4" width="124" height="38"/>${picked('gear', 'light') ? ring(190, 14, 124, 22) : ''}</g>` : ''}
+  ${e.filter ? `<g ${ga('filter')}><rect x="436" y="58" width="34" height="50" rx="4" fill="#fff"/><path d="M442 68h22M442 75h22M442 82h22M453 108v64M447 172h12v14h-12zM447 177h12M447 181h12"/>${e.filter.dirt > 60 ? '<circle cx="436" cy="58" r="9" fill="#a85a00" stroke="#fff"/><path d="M436 53v5M436 62v.1" stroke="#fff" stroke-width="2.200"/>' : ''}<rect class="hit" x="426" y="50" width="50" height="138"/>${picked('gear', 'filter') ? ring(430, 52, 46, 138) : ''}</g>` : ''}
+  ${e.air ? `<g ${ga('air')}><rect x="346" y="240" width="22" height="8" rx="3" fill="#fff"/><rect class="hit" x="337" y="210" width="40" height="42"/>${picked('gear', 'air') ? ring(340, 232, 34, 22) : ''}</g>` : ''}
+  ${on(e.air) ? [0, 1, 2, 3, 4].map((i) => `<circle class="bub" data-i="${i}" cx="${353 + (i % 3) * 4}" cy="0" r="${2 + (i % 3)}" pointer-events="none"/>`).join('') : ''}
   <g>${t.deco.map((d, i) => dec(d, i, edit ? 'style="cursor:grab;touch-action:none"' : 'pointer-events="none"')).join('')}</g>
   <g id="pel" pointer-events="none"></g>
-  <g>${t.fish.map((f) => { const m = mood(f, t), z = { angel: 1.5, betta: 1.35, sword: 1.2, neon: 0.8, pearl: 0.7 }[f.k] || 1; return `<g class="sw" data-id="${f.id}" ${edit ? 'opacity=".45" pointer-events="none"' : `data-a="fish:${f.id}" role="button" tabindex="0" aria-label="${F[f.k].name}"`}><g class="fl"><g transform="scale(${z}) translate(-20 -14)">${SH[f.k]}</g></g>${m && !edit ? `<circle cx="0" cy="${-15 * z}" r="6.500" fill="${m > 1 ? '#b8261b' : '#a85a00'}" stroke="#fff"/><path d="M0 ${-15 * z - 3}v3.500M0 ${-15 * z + 3}v.1" stroke="#fff" stroke-width="1.800"/>` : ''}<rect class="hit" x="-24" y="-18" width="48" height="36"/></g>`; }).join('')}</g>
+  <g>${t.fish.map((f) => { const m = mood(f, t), z = { angel: 1.5, betta: 1.35, sword: 1.2, neon: 0.8, pearl: 0.7 }[f.k] || 1; return `<g class="sw" data-id="${f.id}" ${edit && !ft ? 'opacity=".45" pointer-events="none"' : `data-a="${ft ? 'pick:' : ''}fish:${f.id}" role="button" tabindex="0" aria-label="${F[f.k].name}"`}><g class="fl"><g transform="scale(${z}) translate(-20 -14)">${SH[f.k]}</g></g>${m && !edit ? `<circle cx="0" cy="${-15 * z}" r="6.500" fill="${m > 1 ? '#b8261b' : '#a85a00'}" stroke="#fff"/><path d="M0 ${-15 * z - 3}v3.500M0 ${-15 * z + 3}v.1" stroke="#fff" stroke-width="1.800"/>` : ''}<rect class="hit" x="-24" y="-18" width="48" height="36"/>${picked('fish', f.id) ? ring(-26, -19, 52, 38) : ''}</g>`; }).join('')}</g>
   <rect width="480" height="270" fill="#8a7a3a" fill-opacity="${dirty}" stroke="none" pointer-events="none"/><rect width="480" height="270" fill="#1b2a44" fill-opacity="${night}" stroke="none" pointer-events="none"/></svg>`;
 }
 
 /* ---------- 화면 ---------- */
-const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', shop: 'fish', sel: 'neon', dex: 'betta', dexf: 'all', rep: null, undo: null, tray: 0 };
+const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'plant', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: 'all', rep: null, undo: null };
 const B = (l, a, c = '', x = '') => `<button data-a="${a}" class="${c}" ${x}>${l}</button>`;
 const combo = (id, now, list, a, c = '') => `<div class="dd ${c}">${B(now + ' ▾', 'dd:' + id, '', `aria-expanded="${U.dd === id}"`)}${U.dd === id ? `<div>${list.map(([v, l]) => B(l, a + ':' + v, l === now ? 'on' : '')).join('')}</div>` : ''}</div>`;
 const tankCombo = (c) => combo('tank', T().name, S.tanks.map((t, i) => [i, t.name]), 'tank', c);
@@ -262,10 +272,11 @@ const fishPop = () => {
 };
 const gauge = (p, t) => { const x = (v) => clamp((v - p.lo) / (p.hi - p.lo) * 100, 0, 100); return `<div class="gz"><i style="left:${x(p.a)}%;width:${x(p.b) - x(p.a)}%"></i><u style="left:${x(t[p.k])}%"></u></div>`; };
 const GOODS = {
-  equip: [['filter', '여과기', '암모니아와 아질산을 줄여요', 200], ['heater', '히터', '온도를 지켜 줘요', 120], ['air', '에어펌프', '산소를 늘려요', 90]],
+  equip: [['filter', '여과기', '암모니아와 아질산을 줄여요', 200], ['heater', '히터', '온도를 지켜 줘요', 120], ['air', '에어펌프', '산소를 늘려요', 90], ['light', '조명', '수초가 자라게 해요', 70]],
   use: [['food', '먹이', '물고기 배를 채워요', 10], ['bacteria', '박테리아제', '암모니아와 아질산을 반으로 줄여요', 60], ['phkit', 'pH 조절제', 'pH를 0.2씩 바꿔요', 40]],
 };
 const best = (k) => S.tanks.map((t) => { const o = issues(k, t); return `<div class="kv"><span>${t.name}</span><b class="t${o.length ? 1 : 0}">${o.length ? `문제 ${o.length}개` : '잘 맞음'}</b></div>${o.length ? `<small>${o[0]}</small>` : ''}`; }).join('');
+const have = (k) => S.gear.some((g) => g.k === k);
 function shop() {
   const k = U.shop, tabs = [['fish', 'fish', '물고기', 'tab:fish'], ['equip', 'gear', '장비', 'tab:equip'], ['deco', 'deco', '꾸미기', 'tab:deco'], ['use', 'food', '용품', 'tab:use'], ['sell', 'sell', '팔기', 'tab:sell']];
   const it = (id, p, n, s) => B(`${p}<span>${n}</span><small>${s}</small>`, 'sel:' + id, U.sel == id ? 'sel' : '');
@@ -281,9 +292,10 @@ function shop() {
     const f = S.bag.find((x) => x.id == U.sel) || S.bag[0], pr = f && Math.round(F[f.k].price * 0.5 * f.health / 100);
     d = f ? `<div class="pic">${pic(f.k, 60)}</div><h4>${F[f.k].name}</h4><small>건강할수록 비싸게 팔려요</small><div class="acts">${S.tanks.map((t, i) => B(t.name + '에', `put:${f.id}:${i}`, '', 'style="margin:4px 0"')).join('')}</div>${B(V('fish.price', () => pr + ' G ') + '팔기', 'sell:' + f.id, 'go')}` : '<small>팔 물고기가 없어요</small>';
   } else {
-    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic({ filter: 'care', heater: 'gear', air: 'all', food: 'food', bacteria: 'heart', phkit: 'care' }[id]), n, k === 'equip' ? `Lv ${T().eq[id].lv}` : `${S[id]}개`)).join('');
-    const x = L.find((y) => y[0] === U.sel) || L[0], max = k === 'equip' && T().eq[x[0]].lv >= 3;
-    d = `<h4>${x[1]}</h4><small>${x[2]}</small>${k === 'equip' ? `<div class="kv"><span>${T().name}</span><b>Lv ${T().eq[x[0]].lv}${max ? ' 최고' : ' → ' + (T().eq[x[0]].lv + 1)}</b></div>` : `<div class="kv"><span>가진 개수</span><b>${S[x[0]]}</b></div>`}${B(max ? '최고 단계' : `${x[3]} G ${k === 'equip' ? '올리기' : '사기'}`, 'buy:' + x[0], 'go', max ? 'disabled' : '')}`;
+    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic({ filter: 'care', heater: 'gear', air: 'all', light: 'moon', food: 'food', bacteria: 'heart', phkit: 'care' }[id]), n, k === 'equip' ? (T().eq[id] ? `Lv ${T().eq[id].lv}` : have(id) ? '보관 중' : '없음') : `${S[id]}개`)).join('');
+    const x = L.find((y) => y[0] === U.sel) || L[0], e = k === 'equip' && T().eq[x[0]], max = e && e.lv >= 3;
+    const info = k !== 'equip' ? `<div class="kv"><span>가진 개수</span><b>${S[x[0]]}</b></div>` : `<div class="kv"><span>${T().name}</span><b>${e ? `Lv ${e.lv}${max ? ' 최고' : ' → ' + (e.lv + 1)}` : '설치 안 됨'}</b></div><small>어항마다 1개만 설치할 수 있어요</small>`;
+    d = `<h4>${x[1]}</h4><small>${x[2]}</small>${info}${k === 'equip' && !e && have(x[0]) ? B('꾸미기에서 넣기', 'tray:equip', 'go') : B(max ? '최고 단계' : `${x[3]} G ${e ? '올리기' : '사기'}`, 'buy:' + x[0], 'go', max ? 'disabled' : '')}`;
   }
   return `<div class="pan">${rail(tabs, k)}<div class="con"><div class="hd"><h3>상점</h3>${k === 'equip' ? tankCombo('r') : `<span>가방 ${S.bag.length}마리</span>`}<b>${gold()}</b></div><div class="split"><div class="items sc">${g}</div><div class="det">${d}</div></div></div></div>`;
 }
@@ -315,15 +327,22 @@ const VIEW = {
     <div class="sc">${L.map((f) => { const m = mood(f, t); return B(`${pic(f.k, 38)}<span><b>${F[f.k].name}</b><br><small>${f.days}일째</small></span>${V('fish.health', () => br(f.health, hi(f.health)))}${V('fish.full', () => br(f.full, hi(f.full)))}${V('fish.stress', () => br(f.stress, lo(f.stress)))}<span class="tag t${m}">${MW[m]}</span>`, 'fish:' + f.id, 'fr'); }).join('') || '<p style="margin:8px">물고기가 없어요. 상점에서 데려올 수 있어요.</p>'}</div>`);
   },
   equip: () => {
-    const t = T(), e = t.eq, w = 'border-color:var(--ink)', c = (k, n, s, b, a) => `<div class="card" ${U.eq === k ? `style="${w}"` : ''}><div class="kv"><b>${n}</b>${s}</div>${b}<div class="acts">${a}</div></div>`;
-    const pw = (k) => B(e[k].on ? '켜짐' : '꺼짐', 'power:' + k, e[k].on ? 'on' : ''), l = (k) => `<span>Lv ${e[k].lv}</span>`;
-    return care('equip', '장비', `<div class="eq">${c('filter', '여과기', l('filter'), `<div class="kv"><span>막힘</span><b class="t${lo(e.filter.dirt)}">${Math.round(e.filter.dirt)}%</b></div>${br(e.filter.dirt, lo(e.filter.dirt))}`, B('청소', 'clean', e.filter.dirt > 60 ? 'go' : '') + pw('filter'))}
-    ${c('heater', '히터', l('heater'), `<div class="kv"><span>설정 온도</span><b>${t.temp}°C</b></div>`, B('−', 'temp:-1', '', 'aria-label="온도 내리기"') + B('+', 'temp:1', '', 'aria-label="온도 올리기"') + pw('heater'))}
-    ${c('air', '에어펌프', l('air'), `<div class="kv"><span>산소</span><b class="t${lv(W.find((p) => p.k === 'o2') || { a: 0, b: 99 }, t.o2)}">${t.o2.toFixed(1)}</b></div>`, pw('air') + B('올리기', 'up:air'))}
-    ${c('light', '조명', `<span>${plants(t)}포기</span>`, '<span>수초가 자라는 데 필요해요</span>', ['밝게', '은은하게', '끄기'].map((x) => B(x === '은은하게' ? '은은' : x, 'light:' + x, x === e.light.mode ? 'on' : '')).join(''))}</div>`);
+    const t = T(), e = t.eq, c = (k, b, a) => `<div class="card" ${U.eq === k ? 'style="border-color:var(--ink)"' : ''}><div class="kv"><b>${EQ[k]}</b><span>${e[k] ? 'Lv ' + e[k].lv : ''}</span></div>${e[k] ? b() : '<span style="color:var(--mut)">설치 안 됨</span>'}<div class="acts">${e[k] ? a() : B('설치하러 가기', 'tray:equip')}</div></div>`;
+    const pw = (k) => B(e[k].on ? '켜짐' : '꺼짐', 'power:' + k, e[k].on ? 'on' : '');
+    return care('equip', '장비', `<div class="eq">${c('filter', () => `<div class="kv"><span>막힘</span><b class="t${lo(e.filter.dirt)}">${Math.round(e.filter.dirt)}%</b></div>${br(e.filter.dirt, lo(e.filter.dirt))}`, () => B('청소', 'clean', e.filter.dirt > 60 ? 'go' : '') + pw('filter'))}
+    ${c('heater', () => `<div class="kv"><span>설정 온도</span><b>${t.temp}°C</b></div>`, () => B('−', 'temp:-1', '', 'aria-label="온도 내리기"') + B('+', 'temp:1', '', 'aria-label="온도 올리기"') + pw('heater'))}
+    ${c('air', () => `<div class="kv"><span>산소</span><b class="t${lv(W.find((p) => p.k === 'o2') || { a: 0, b: 99 }, t.o2)}">${t.o2.toFixed(1)}</b></div>`, () => pw('air') + B('올리기', 'up:air'))}
+    ${c('light', () => `<div class="kv"><span>자라는 수초</span><b>${grow(t)}포기</b></div>`, () => ['밝게', '은은하게', '끄기'].map((x) => B(x === '은은하게' ? '은은' : x, 'light:' + x, x === e.light.mode ? 'on' : '')).join(''))}</div>`);
   },
-  deco: () => scene(1) + `<div class="bar">${B('취소', 'undeco')}<span><em>수초 ${plants(T())}포기 · 산소 +${(plants(T()) * 0.08).toFixed(1)}</em></span>${B('저장', 'home', 'go')}</div>
-    <div class="tray">${Object.entries(ITEM).map(([k, x]) => B(`${dimg(k, 24)}<span>${S.own[k]}개</span>`, 'place:' + k, 'chip', `aria-label="${x.n} 놓기" ${S.own[k] ? '' : 'disabled'}`)).join('')}<div style="flex:1"></div>${U.sel in T().deco && U.picked ? B('빼기', 'unplace') : B('더 사기', 'more')}</div>`,
+  deco: () => {
+    const t = T(), k = U.tray, tab = [['plant', '수초'], ['item', '장식품'], ['fish', '물고기'], ['equip', '장비']];
+    let L = '';
+    if (k === 'fish') L = S.bag.map((f) => { const n = issues(f.k, t).length; return B(`${pic(f.k, 32)}<span class="t${n ? 1 : 0}">${n ? '주의' : '잘 맞음'}</span>`, 'addf:' + f.id, 'chip', `aria-label="${F[f.k].name} 넣기"`); }).join('') || '<span>가방에 물고기가 없어요</span>';
+    else if (k === 'equip') L = Object.keys(EQ).map((g) => { const n = S.gear.filter((x) => x.k === g).length; return B(`<span>${EQ[g]}</span><small>${t.eq[g] ? '설치됨' : n ? '넣기' : '없음'}</small>`, 'gear:' + g, 'chip' + (t.eq[g] ? ' on' : ''), `style="min-width:64px" ${t.eq[g] || n ? '' : 'disabled'}`); }).join('');
+    else L = Object.entries(ITEM).filter(([, x]) => !!x.plant === (k === 'plant')).map(([id, x]) => B(`${dimg(id, 24)}<span>${S.own[id]}개</span>`, 'place:' + id, 'chip', `aria-label="${x.n} 넣기" ${S.own[id] ? '' : 'disabled'}`)).join('');
+    return scene(1) + `<div class="bar">${B('취소', 'undeco')}<div class="tabs">${tab.map(([v, l]) => B(l, 'tray:' + v, v === k ? 'on' : '')).join('')}</div>${B('저장', 'home', 'go')}</div>
+    <div class="tray"><div class="chips">${L}</div>${B('빼기', 'takeout', U.pick ? 'go' : '', U.pick ? '' : 'disabled')}${B('상점', 'more')}</div>`;
+  },
   shop, dex,
   report: () => {
     const r = U.rep; if (!r) return VIEW.home();
@@ -337,7 +356,7 @@ const LIST = [
   ['water', '수질 관리', '초록이 안전 범위, 검은 선이 지금 값이에요. 원인과 해결 버튼을 하나 보여줘요.'],
   ['fishes', '물고기 관리', '모든 물고기를 한 줄씩 비교해요. 콤보박스로 정렬을 바꿔요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비마다 켜고 끄고 단계를 올려요.'],
-  ['deco', '꾸미기', '수초와 돌을 끌어서 옮겨요. 수초는 산소를 늘리고 질산염을 줄여요.'],
+  ['deco', '꾸미기', '아래에서 누르면 들어가고, 어항에서 고른 뒤 빼기를 누르면 나와요. 장비는 종류별로 1개만 들어가요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여줘요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '발견하기, 함께 살기, 7일 건강하게의 3단계로 모아요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -356,6 +375,7 @@ function show() {
 function toast(m) { clearTimeout(tt); $('.toast')?.remove(); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = m; $('.f').append(d); tt = setTimeout(() => d.remove(), 2000); }
 const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '' }, x); show(); };
 const pull = (id) => { for (const l of [S.bag, ...S.tanks.map((t) => t.fish)]) { const i = l.findIndex((f) => f.id === +id); if (i >= 0) return l.splice(i, 1)[0]; } };
+const full = (t) => t.fish.length >= cap(t) && (toast(`자리가 없어요. ${t.name}에는 ${cap(t)}마리까지 살 수 있어요`), true);
 const A = {
   home() { to('home'); }, hide() { to(U.v === 'hide' ? 'home' : 'hide'); }, menu() { U.menu = !U.menu; U.dd = ''; show(); }, open(v) { if (v === 'shop') A.tab('fish'); else to(v, { eq: '' }); },
   dd(k) { U.dd = U.dd === k ? '' : k; show(); }, tank(i) { S.ti = +i; U.dd = ''; show(); }, sort(v) { U.sort = v; U.dd = ''; show(); },
@@ -370,20 +390,36 @@ const A = {
   ph(d) { if (!S.phkit) return toast('pH 조절제가 없어요. 상점에서 살 수 있어요'); S.phkit--; T().ph = clamp(T().ph + d * 0.2, 5, 9); show(); toast(`pH 조절제 ${S.phkit}개 남음`); },
   clean() { const t = T(); t.eq.filter.dirt = 8; show(); toast('여과기를 청소했어요. 내일부터 수질이 좋아져요'); },
   power(k) { const e = T().eq[k]; e.on = e.on ? 0 : 1; if (k === 'air') T().o2 = clamp(T().o2 + (e.on ? 0.9 : -0.9) * e.lv, 2, 9.5); show(); },
-  temp(d) { if (!T().eq.heater.on) return toast('히터가 꺼져 있어요'); T().temp = clamp(T().temp + +d, 18, 32); show(); }, light(m) { T().eq.light.mode = m; show(); }, up(k) { to('shop', { shop: 'equip', sel: k }); },
-  move(id, i) { const f = pull(id); if (i === 'bag') { S.bag.push(f); to('home'); toast(`${F[f.k].name}, 가방으로 옮겼어요`); } else A.arrive(f, i); },
-  put(id, i) { A.arrive(pull(id), i); }, arrive(f, i) { S.tanks[i].fish.push(f); f.stress = Math.min(f.stress, 25); S.ti = +i; to('home'); toast(`${F[f.k].name}, ${T().name}에 도착했어요`); },
+  temp(d) { if (!on(T().eq.heater)) return toast('히터가 꺼져 있어요'); T().temp = clamp(T().temp + +d, 18, 32); show(); }, light(m) { T().eq.light.mode = m; show(); }, up(k) { to('shop', { shop: 'equip', sel: k }); },
+  move(id, i) { if (i !== 'bag' && full(S.tanks[i])) return; const f = pull(id); if (i === 'bag') { S.bag.push(f); to('home'); toast(`${F[f.k].name}, 가방으로 옮겼어요`); } else A.arrive(f, i); },
+  put(id, i) { if (full(S.tanks[i])) return; A.arrive(pull(id), i); }, arrive(f, i) { S.tanks[i].fish.push(f); f.stress = Math.min(f.stress, 25); S.ti = +i; to('home'); toast(`${F[f.k].name}, ${T().name}에 도착했어요`); },
   tab(k) { to('shop', { shop: k, sel: { fish: 'neon', equip: 'filter', deco: 'val', use: 'food', sell: S.bag[0]?.id }[k] }); }, sel(k) { U.sel = k; show(); },
   buy(k) {
     let m = '샀어요';
     if (F[k]) { S.bag.push(mk(k, 1)); m = `${F[k].name}, 가방에 넣었어요${S.seen[k] ? '' : '. 도감에 새로 등록!'}`; S.seen[k] = 1; } else if (ITEM[k]) { S.own[k]++; m = `${ITEM[k].n}을 샀어요`.replace(/([가-힣])을 /, (_, c) => c + ((c.charCodeAt(0) - 44032) % 28 ? '을 ' : '를 ')); }
-    else if (T().eq[k]) { T().eq[k].lv++; m = '장비 단계를 올렸어요'; } else S[k] += k === 'food' ? 5 : 1; show(); toast(m);
+    else if (EQ[k]) { if (T().eq[k]) { T().eq[k].lv++; m = '장비 단계를 올렸어요'; } else { S.gear.push({ k, lv: 1, on: 1, dirt: 0, mode: '밝게' }); m = `${EQ[k]}, 보관함에 넣었어요`; } } else S[k] += k === 'food' ? 5 : 1; show(); toast(m);
   },
   sell(id) { const f = pull(id); U.sel = S.bag[0]?.id; show(); toast(`${F[f.k].name}, 팔았어요`); },
   dex(k) { U.dex = k; show(); }, dexof(k) { to('dex', { dex: k, dexf: 'all' }); }, dexf(k) { U.dexf = k; const l = db.fish.find((f) => (k === 'no' ? !S.seen[f.id] : k === 'own' ? stars(f.id)[1] : 1)); if (l) U.dex = l.id; show(); }, find(k) { to('shop', { shop: 'fish', sel: k }); },
-  deco() { U.undo = JSON.stringify([T().deco, S.own]); to('deco', { picked: 0 }); }, undeco() { [T().deco, S.own] = JSON.parse(U.undo); to('home'); }, more() { to('shop', { shop: 'deco', sel: 'val' }); },
-  place(k) { S.own[k]--; T().deco.push([k, 150 + Math.random() * 180]); U.sel = T().deco.length - 1; U.picked = 1; show(); toast(`${ITEM[k].n}, 끌어서 옮겨 보세요`); },
-  unplace() { const [d] = T().deco.splice(U.sel, 1); S.own[d[0]]++; U.picked = 0; show(); },
+  /* 꾸미기: 넣고 빼기. 취소하면 들어올 때 상태로 모두 되돌린다 */
+  deco(k = 'plant') { U.undo = JSON.stringify([T(), S.own, S.bag, S.gear]); to('deco', { pick: null, tray: k }); },
+  tray(k) { if (U.v !== 'deco') return A.deco(k); U.tray = k; U.pick = null; show(); },
+  undeco() { [S.tanks[S.ti], S.own, S.bag, S.gear] = JSON.parse(U.undo); to('home'); },
+  more() { A.tab({ plant: 'deco', item: 'deco' }[U.tray] || U.tray); },
+  pick(t, v) { U.pick = t && !(U.pick && U.pick[0] === t && U.pick[1] == v) ? [t, v] : null; show(); },
+  place(k) { S.own[k]--; T().deco.push([k, 90 + Math.random() * 290]); U.pick = ['deco', T().deco.length - 1]; show(); toast(`${ITEM[k].n}, 끌어서 옮겨 보세요`); },
+  addf(id) { const t = T(); if (full(t)) return; const f = pull(id), w = issues(f.k, t)[0]; t.fish.push(f); U.pick = ['fish', f.id]; show(); toast(`${F[f.k].name}, 넣었어요${w ? '. ' + w : ''}`); },
+  gear(k) {
+    const e = T().eq, o2 = (d) => { if (k === 'air') T().o2 = clamp(T().o2 + d, 2, 9.5); };
+    if (e[k]) { if (on(e[k])) o2(-0.9 * e[k].lv); S.gear.push({ k, ...e[k] }); e[k] = null; U.pick = null; show(); return toast(`${EQ[k]}, 보관함에 넣었어요`); }
+    const g = S.gear.filter((x) => x.k === k).sort((a, b) => b.lv - a.lv)[0]; if (!g) return toast(`보관함에 없어요. 상점에서 살 수 있어요`);
+    S.gear.splice(S.gear.indexOf(g), 1); e[k] = g; if (on(g)) o2(0.9 * g.lv); U.pick = ['gear', k]; show(); toast(`${EQ[k]}, 설치했어요`);
+  },
+  takeout() {
+    if (!U.pick) return; const [t, v] = U.pick; U.pick = null;
+    if (t === 'gear') return A.gear(v); let m;
+    if (t === 'fish') { const f = pull(v); S.bag.push(f); m = `${F[f.k].name}, 가방으로 옮겼어요`; } else { const [d] = T().deco.splice(v, 1); S.own[d[0]]++; m = `${ITEM[d[0]].n}, 보관함에 넣었어요`; } show(); toast(m);
+  },
   sleep() {
     const b = { ...T() }, h = T().fish.reduce((s, f) => s + f.health, 0); S.tanks.forEach(nextDay); S.day++; const t = T(), n = t.fish.length, dh = n ? (t.fish.reduce((s, f) => s + f.health, 0) - h) / n : 0, hungry = t.fish.filter((f) => f.full < 40).length;
     U.rep = { w: W.map((p) => [p.n, b[p.k].toFixed(p.d), t[p.k].toFixed(p.d), lv(p, t[p.k])]), t: !n ? '이 어항은 조용한 밤을 보냈어요.' : `${dh < -0.5 ? '물고기들이 조금 약해졌어요.' : '물고기들이 잘 잤어요.'} ${hungry ? `${hungry}마리가 배고파해요.` : ''}` }; to('report');
@@ -414,14 +450,14 @@ function swim(dt) {
 box.addEventListener('pointerdown', (e) => {
   const g = U.v === 'deco' && e.target.closest('.deco'); if (!g) return; const svg = $('#scene'), i = +g.dataset.i, at = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform(svg.getScreenCTM().inverse()).x, off = at(e) - T().deco[i][1];
   e.preventDefault(); const mv = (v) => { T().deco[i][1] = clamp(at(v) - off, 30, 450); g.setAttribute('transform', `translate(${T().deco[i][1]} ${232 + (i % 3) * 5})`); };
-  const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); U.sel = i; U.picked = 1; show(); };
+  const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); U.pick = ['deco', i]; show(); };
   addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
 });
 const run = (el) => { const [f, ...a] = el.dataset.a.split(':'); if (f) A[f](...a); };
 const openV = (k) => { if (k === 'menu') to('home', { menu: 1 }); else if (k === 'deco') A.deco(); else if (k === 'report') { if (U.rep) to('report'); else A.sleep(); } else if (k === 'fish') { const b = T().fish.find((f) => mood(f, T())) || T().fish[0]; if (b) A.fish(b.id); else to('fishes'); } else A.open(k); };
 document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { openV(o.dataset.open); scrollTo(0, 0); return; }
-  const b = e.target.closest('#box [data-a]'); if (b && !b.disabled) { if (U.dd && b.dataset.a === 'hide') { U.dd = ''; show(); } else run(b); }
+  const b = e.target.closest('#box [data-a]'); if (b && !b.disabled && !e.target.closest('.deco')) { if (U.dd && b.dataset.a === 'hide') { U.dd = ''; show(); } else run(b); }
 });
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
 function size() {
