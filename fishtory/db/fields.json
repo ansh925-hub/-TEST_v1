@@ -9,7 +9,7 @@
   {"key": "tanks.light", "name": "조명", "where": "전체 관리 > 장비", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "tanks.no3", "name": "질산염 수치", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "tanks.ph", "name": "어항 pH", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
-  {"key": "fish.one", "name": "한 줄 소개", "where": "상점, 도감", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "fish.one", "name": "한 줄 소개", "where": "상점, 도감, 보관함", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.count", "name": "몇 마리가 좋은지", "where": "상점, 도감", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.mate", "name": "누구와 어울리는지", "where": "상점, 도감", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.vol", "name": "필요한 물의 양", "where": "상점, 도감", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
