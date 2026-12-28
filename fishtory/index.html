@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.31</title>
+<title>피싱토리 와이어프레임 v0.32</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -143,11 +143,13 @@ h1{font-size:19px;margin:0 4px 10px}
 .bcard{position:absolute;right:189px;width:142px;background:var(--pap);border:1px solid var(--ink);border-radius:8px;padding:6px 8px 8px;display:flex;flex-direction:column;gap:1px}.bcard::after{content:"";position:absolute;right:-6px;top:var(--y);width:9px;height:9px;margin-top:-5px;background:var(--pap);border:solid var(--ink);border-width:1px 1px 0 0;transform:rotate(45deg)}.bcard .hd{gap:5px}.bcard .hd h3{flex:1;line-height:1.200}
 .bcard .hd h3{font-size:13px}.bcard .hd h3 small{display:block}.bcard .hd{align-items:flex-start;margin-bottom:3px}.bcard .hd h3 small{line-height:1.300;margin-top:1px}.bcard li::before{content:"· "}.bcard ul{list-style:none;margin:0;padding:0 0 0 2px;font-size:11px;line-height:1.400}.bcard small{color:var(--mut);font-size:11px;font-weight:500}.bcard .kv{font-size:11.500px}.bcard .acts{margin-top:5px}.bcard .acts button{min-height:31px;padding:0 2px}.bcard .acts .go{flex:1.900}.bx~.toast{left:150px;max-width:290px;top:auto;bottom:8px}
 .wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
+.sum~.toast{left:140px;max-width:262px}.sum{position:absolute;right:5px;top:44px;width:200px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:5px 8px 6px;display:flex;flex-direction:column;gap:2px}.sum .hd h3{font-size:13px;flex:1}.sum button.sr{display:flex;align-items:center;gap:5px;min-height:23px;padding:0 1px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;font-weight:500;font-size:11.500px}.sum .sr span{flex:1;text-align:left}.sum .sr svg.i{width:12px;height:12px}.sum .sr svg.i:last-child{opacity:.45;width:10px}.sum .sr::after{inset:0!important}
+.sg{display:grid;grid-template-columns:repeat(3,auto);gap:1px 7px;font-size:10px;letter-spacing:-.2px;color:var(--mut);padding-bottom:3px}.sg span{display:flex;justify-content:space-between;gap:3px}.sa{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:5px;font-size:11px;line-height:1.250}.sa span{flex:1}.sum .sa button{min-height:28px}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.31 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.32 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -368,12 +370,22 @@ const FAN = [['care', '관리', 'open:water'], ['deco', '꾸미기', 'deco'], ['
 const FC = ['#1d7a5a', '#a85a00', '#b8261b'], fl = (v) => (v >= R.hungry ? 0 : v >= 20 ? 1 : 2);
 const ringBg = (v) => `border:3px solid transparent;background:linear-gradient(#fbfcfd,#fbfcfd) padding-box,conic-gradient(${FC[fl(v)]} ${v}%,#b9c4ce 0) border-box`; // 먹이 버튼 테두리가 어항 평균 배부름
 const WI = { 맑음: 'sun', 흐림: 'cloud', 비: 'rain', 눈: 'snow' }, sky = () => db.player.weather[S.day % db.player.weather.length]; // 날씨는 표시만 한다. 아직 어항에 영향은 없다
+/* 요약 팝업: 상세 화면으로 가기 전에 어항 전체를 한눈에 */
+const sumBox = (t) => {
+  const s = score(t), g = grade(s), a = advice(t), n = t.fish.filter((f) => mood(f, t)).length, off = Object.keys(EQ).filter((k) => !on(t.eq[k])), row = (i, l, v, c, to) => B(`${ic(i)}<span>${l}</span><b class="t${c}">${v}</b>${ic('next')}`, to, 'sr');
+  return `<div class="sum" role="dialog" aria-label="${t.name} 요약"><div class="hd"><h3>${t.name} 요약</h3>${B(ic('close'), 'sum', 'x', 'aria-label="요약 닫기"')}</div>
+  ${row('drop', '수질', `${s}점 ${g[0]}`, g[1], 'open:water')}<div class="sg">${W.map((p) => { const l = lv(p, t[p.k], t); return `<span>${p.n}<b class="t${l}">${LN[l]}</b></span>`; }).join('')}</div>
+  ${row('fish', `물고기 ${t.fish.length}마리`, t.fish.length ? (n ? `${n}마리 힘들어요` : '모두 편안해요') : '비어 있어요', n ? 1 : 0, 'open:fishes')}
+  ${row('gear', '장비', off.length ? `${EQ[off[0]]}${off.length > 1 ? ` 외 ${off.length - 1}개` : ''} ${t.eq[off[0]] ? '꺼짐' : '없음'}` : '모두 켜짐', off.length ? 1 : 0, 'open:equip')}
+  ${a ? `<div class="sa"><span>${a[0]}</span>${B(a[1], a[2], 'go')}</div>` : ''}</div>`;
+};
 const hud = () => {
   const t = T(), s = score(t), g = grade(s), al = alertOf(t);
   return `<div class="stat">${tankCombo()}</div>
   ${B(ic('eye'), 'hide', 'eye', 'aria-label="버튼 숨기고 감상하기"')}
-  ${B(`<span class="r1">${V('player.weather', () => `<span>${ic(WI[sky()])}${sky()}</span>`)}${V('player.day', () => `<span>${S.day}일차</span>`)}<b>${gold()}</b></span><span class="r2">${[['drop', g[1], s + '점'], ['temp', lv(W[0], t.temp, t), val(W[0])], ['o2', lv(W.find((p) => p.k === 'o2'), t.o2, t), t.o2.toFixed(1)]].map(([i, l, v]) => `<span class="t${l}">${ic(i)}<b>${v}</b></span>`).join('')}</span>`, 'open:water', 'info', `aria-label="${V('player.weather', () => sky() + ', ')}${S.day}일차, ${gold()}, 수질 100점 만점에 ${s}점 ${g[0]}, 온도 ${val(W[0])}, 산소 ${t.o2.toFixed(1)}. 수질 관리 열기"`)}
-  ${al && !U.menu ? B(`<b class="t${al[2]}">!</b>${al[0]}`, al[1], 'alert') : ''}
+  ${B(`<span class="r1">${V('player.weather', () => `<span>${ic(WI[sky()])}${sky()}</span>`)}${V('player.day', () => `<span>${S.day}일차</span>`)}<b>${gold()}</b></span><span class="r2">${[['drop', g[1], s + '점'], ['temp', lv(W[0], t.temp, t), val(W[0])], ['o2', lv(W.find((p) => p.k === 'o2'), t.o2, t), t.o2.toFixed(1)]].map(([i, l, v]) => `<span class="t${l}">${ic(i)}<b>${v}</b></span>`).join('')}</span>`, 'sum', 'info', `aria-expanded="${!!U.sum}" aria-label="${V('player.weather', () => sky() + ', ')}${S.day}일차, ${gold()}, 수질 100점 만점에 ${s}점 ${g[0]}, 온도 ${val(W[0])}, 산소 ${t.o2.toFixed(1)}. 요약 보기"`)}
+  ${U.sum && !U.menu ? sumBox(t) : ''}
+  ${al && !U.menu && !U.sum ? B(`<b class="t${al[2]}">!</b>${al[0]}`, al[1], 'alert') : ''}
   ${B(`${ic('food')}<span>${S.food}</span>`, 'feed', 'fab', `style="left:6px;${V('fish.full', () => (t.fish.length ? ringBg(avg(t)) : ''))}" aria-label="어항 전체에 먹이 주기, 평균 배부름 ${Math.round(avg(t))}, 먹이 ${S.food}번 남음"`)}
   ${U.menu ? B('', 'menu', 'veil', 'aria-label="메뉴 닫기"') + FAN.map(([i, l, a], n) => { const r = (180 + n * 18) * Math.PI / 180; return B(ic(i) + l, a, 'fab fan', `style="left:${458 + Math.cos(r) * 130 - 19}px;top:${248 + Math.sin(r) * 130 - 19}px"`); }).join('') : ''}
   ${B(ic(U.menu ? 'close' : 'menu'), 'menu', 'fab go', 'style="right:6px" aria-label="메뉴"')}`;
@@ -568,7 +580,7 @@ const VIEW = {
   },
 };
 const LIST = [
-  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위에 날씨, 날짜, 돈, 수질, 온도, 산소가 모여 있어요.'],
+  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위 칸을 누르면 어항 요약이 뜨고, 요약의 줄을 누르면 자세한 화면으로 가요.'],
   ['menu', '메뉴', '메뉴를 누르면 다섯 개가 부채꼴로 펼쳐져요. 평소에는 숨어 있어요.'],
   ['fish', '물고기 상태', '물고기 위의 i 아이콘을 누르면 떠요. 잘 맞는 어항이 있으면 옮기기 버튼이 진해져요.'],
   ['water', '수질 관리', '칸을 누르면 주의와 위험의 뜻, 물고기마다 다른 안전 범위가 떠요. 테두리 친 곳이 안전 범위, 세모가 지금 값이에요. 아래 버튼을 누르면 예상 변화를 먼저 보여주고, 확정해야 실행돼요.'],
@@ -596,7 +608,7 @@ function toast(m, undo) {
   if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.dataset.a = undo === 1 ? 'back' : undo; d.append(b); }
   $('.f').append(d); tt = setTimeout(() => d.remove(), undo ? 5000 : 2000);
 }
-const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, plan: '', tip: '', bs: '' }, x); show(); };
+const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, sum: 0, plan: '', tip: '', bs: '' }, x); show(); };
 const pull = (id) => { for (const l of [S.bag, ...S.tanks.map((t) => t.fish)]) { const i = l.findIndex((f) => f.id === +id); if (i >= 0) return l.splice(i, 1)[0]; } };
 /* 지금 칸(수초 또는 장식품)에 해당하는 것: 어항에 놓인 것과 보관함에 있는 것 */
 const kind = (id) => (ITEM[id].plant ? 'plant' : 'item'), KN = { plant: ['수초', '포기'], item: ['장식품', '개'] };
@@ -641,6 +653,7 @@ const A = {
     const over = f.full > R.over; S.food--; eat(f); if (over) t.waste++;
     show(); toast(over ? '남은 먹이가 가라앉아 물이 더러워져요' : `${F[f.k].name}에게 먹이를 줬어요. 배부름 ${Math.round(f.full)}`);
   },
+  sum() { U.sum = U.sum ? 0 : 1; U.dd = ''; show(); },
   tip(k) { U.tip = k; show(); },
   plan(k) { const P = PLAN[k]; if (P?.item && !S[P.item]) return toast(`${P.none} 없어요. 상점에서 살 수 있어요`); if (U.v !== 'water') to('water'); U.plan = U.plan === k ? '' : k; show(); },
   apply() {
@@ -745,7 +758,7 @@ function hearts(id) {
 let tap = null;
 const toScene = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform($('#scene').getScreenCTM().inverse());
 function wave(e) {
-  if (U.v === 'fish') return to('home'); if (U.v === 'box' && U.bs) return A.bsel(''); if (U.bub) { U.bub = 0; bubble(); return; }
+  if (U.sum) return A.sum(); if (U.v === 'fish') return to('home'); if (U.v === 'box' && U.bs) return A.bsel(''); if (U.bub) { U.bub = 0; bubble(); return; }
   const p = toScene(e), g = $('#fx'); tap = { x: p.x, y: p.y, t: performance.now() };
   [0, 1, 2].forEach((i) => {
     const c = document.createElementNS('http://www.w3.org/2000/svg', 'ellipse'); Object.entries({ cx: p.x, cy: p.y, rx: 6, ry: 4, stroke: i % 2 ? '#6f8ba0' : '#fff', 'stroke-width': 2 }).forEach(([k, v]) => c.setAttribute(k, v)); c.style.transformOrigin = `${p.x}px ${p.y}px`; c.style.opacity = 0; g.append(c);
@@ -809,7 +822,7 @@ document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { openV(o.dataset.open); scrollTo(0, 0); return; }
   const b = e.target.closest('#box [data-a]'); if (b && !b.disabled && !e.target.closest('.deco')) { if (U.dd && b.dataset.a === 'wave') { U.dd = ''; show(); } else if (b.dataset.a === 'wave') wave(e); else if (!(e.detail && b.matches('.sw[data-a^="bub:"]'))) run(b); }
 });
-addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && U.v === 'deco' && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && U.bs) A.bsel(''); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
+addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && U.v === 'deco' && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && U.bs) A.bsel(''); else if (e.key === 'Escape' && U.sum) A.sum(); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
 function size() {
   const f = $('.f'); if (!big) { box.style.cssText = ''; const k = box.clientWidth / 480; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`; return; }
   const w = innerWidth, h = innerHeight, turn = h > w, k = Math.min((turn ? h : w) / 480, (turn ? w : h) / 270); box.style.width = 480 * k + 'px'; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`;
