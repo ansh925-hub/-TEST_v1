@@ -17,6 +17,8 @@
   {"key": "fish.place", "name": "만나는 장소", "where": "물고기 정보", "show": false, "hiddenOn": "2026-12-27", "reason": "낚시를 나중으로 미룸", "suggest": ""},
   {"key": "fish.when", "name": "만나는 시간", "where": "물고기 정보", "show": false, "hiddenOn": "2026-12-27", "reason": "낚시를 나중으로 미룸", "suggest": ""},
   {"key": "fish.rare", "name": "희귀도", "where": "물고기 정보", "show": false, "hiddenOn": "2026-12-27", "reason": "낚시를 나중으로 미룸", "suggest": ""},
+  {"key": "fish.tough", "name": "나쁜 물을 견디는 힘", "where": "수질 설명, 도감, 상점", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "fish.o2", "name": "필요한 산소", "where": "수질 설명", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.price", "name": "상점 가격", "where": "상점, 도감", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.full", "name": "물고기별 배부름", "where": "물고기 상태, 전체 관리 > 물고기", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.days", "name": "함께한 날", "where": "전체 관리 > 물고기", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
