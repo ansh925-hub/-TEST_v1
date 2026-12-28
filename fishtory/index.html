@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.27</title>
+<title>피싱토리 와이어프레임 v0.28</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -136,16 +136,17 @@ h1{font-size:19px;margin:0 4px 10px}
 .tip{position:absolute;left:58px;right:14px;top:12px;max-height:246px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:7px 10px 9px;display:flex;flex-direction:column;gap:5px}.tip p{margin:0 0 6px;line-height:1.400}.tip h5{margin:0 0 4px;font-size:12px}.tc{display:grid;grid-template-columns:1.050fr 1fr;gap:14px;flex:1;min-height:0}.tc>.sc{border-left:1px solid var(--line);padding-left:12px}.tip .nt{color:var(--mut);font-size:11px}
 .tr{display:flex;align-items:center;gap:6px;padding:2px 0;border-bottom:1px solid #e3e9ee;line-height:1.200}.tr>span{flex:1}.tr>b:last-child:not([class]){width:26px;text-align:right}.tr small{color:var(--mut);font-size:10.500px}.tr.sum{border:0;font-weight:700}
 .tip .lb0,.tip .lb1,.tip .lb2{display:inline-block;padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.tip .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
-.stat.bs{left:5px}.bx{position:absolute;right:5px;top:5px;bottom:5px;width:166px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:6px 8px 7px;display:flex;flex-direction:column;gap:5px}.bx .hd{gap:4px}.bx .hd h3{flex:1;white-space:nowrap}
+.stat.bs{left:5px}.bx{position:absolute;right:5px;top:5px;bottom:5px;width:176px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:6px 8px 7px;display:flex;flex-direction:column;gap:5px}.bx .hd{gap:4px}.bx .hd h3{flex:1;white-space:nowrap}
+.bt{display:flex;border-bottom:1px solid var(--line);margin:0 -2px}.bt button{flex:auto;min-width:0;min-height:23px;padding:0 1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mut);font-size:10.500px;letter-spacing:-.3px;margin-bottom:-1px}.bt button.on{background:none;color:var(--ink);border-bottom-color:var(--ink);font-weight:700}.bt button::after{inset:-3px 0!important}
 .slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;align-content:start}.slot,button.slot{height:35px;min-width:0;padding:0;border:1px solid var(--line);border-radius:5px;background:#eef2f5;display:grid;place-items:center;position:relative}button.slot{background:#fff;border-color:#7d8a96}button.slot.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1.500px var(--ink)}button.slot::after{inset:-1px!important}button.slot svg.i{width:17px;height:17px}button.slot>svg{max-width:33px;max-height:26px}
 .slot i{position:absolute;right:2px;bottom:0;font-style:normal;font-weight:700;font-size:10px;line-height:12px;padding:0 1px;border-radius:3px;background:#ffffffd9}.slot em{position:absolute;left:3px;top:3px;display:flex;gap:1.500px}.slot em u{width:3.500px;height:3.500px;border-radius:50%;background:var(--ink)}
-.bn{font-size:11px;color:var(--mut);text-align:center}.bcard{border-top:1px solid var(--line);padding-top:5px;display:flex;flex-direction:column;gap:1px}.bcard .hd h3{font-size:13px}.bcard small{color:var(--mut);font-size:11px;font-weight:500}.bcard .kv{font-size:11.500px}.bcard .acts{margin-top:5px}.bcard .acts button{min-height:31px;padding:0 2px}.bcard .acts .go{flex:1.900}.bx~.toast{left:155px;max-width:290px}
+.bn{font-size:11px;color:var(--mut);text-align:center}.bcard{border-top:1px solid var(--line);padding-top:5px;display:flex;flex-direction:column;gap:1px}.bcard .hd h3{font-size:13px}.bcard small{color:var(--mut);font-size:11px;font-weight:500}.bcard .kv{font-size:11.500px}.bcard .acts{margin-top:5px}.bcard .acts button{min-height:31px;padding:0 2px}.bcard .acts .go{flex:1.900}.bx~.toast{left:150px;max-width:290px}
 .wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.27 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.28 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -476,8 +477,8 @@ function boxCard(x) {
   return `<div class="bcard" role="region" aria-label="${x[3]} 상세 정보"><div class="hd"><h3>${x[3]}${sizeOf(x) ? ` <small>${sizeOf(x)}</small>` : ''}</h3><b>${x[4]}${{ fish: '마리', plant: '포기', item: '개', use: '개' }[x[1]] || ''}</b></div>${d}<div class="acts">${b}</div></div>`;
 }
 function boxView() {
-  const all = boxItems(), L = all.filter((x) => U.box === 'all' || x[1] === U.box), sel = L.find((x) => x[0] === U.bs), blank = Math.max(sel ? 12 : 20, Math.ceil(L.length / 4) * 4) - L.length;
-  return scene() + `<div class="stat bs">${tankCombo()}</div><div class="bx" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${combo('boxf', BT.find((x) => x[0] === U.box)[1], BT, 'box', 'r')}${closeBtn()}</div>
+  const all = boxItems(), L = all.filter((x) => U.box === 'all' || x[1] === U.box), sel = L.find((x) => x[0] === U.bs), blank = Math.max(sel ? 8 : 16, Math.ceil(L.length / 4) * 4) - L.length;
+  return scene() + `<div class="stat bs">${tankCombo()}</div><div class="bx" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${closeBtn()}</div><div class="bt" role="tablist" aria-label="보관함 종류">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `role="tab" aria-selected="${U.box === k}"`)).join('')}</div>
   <div class="slots sc">${L.map((x) => B(`${x[2]}${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[4]}</i>`, 'bsel:' + x[0], 'slot' + (x === sel ? ' sel' : ''), `aria-label="${x[3]} ${sizeOf(x)} ${x[4]}" aria-pressed="${x === sel}"`)).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
   ${sel ? boxCard(sel) : `<div class="bn">${L.length ? '누르면 자세히 볼 수 있어요' : '비어 있어요'}</div>`}</div>`;
 }
@@ -564,7 +565,7 @@ const LIST = [
   ['fishes', '물고기 관리', '모든 물고기를 한 줄씩 비교해요. 콤보박스로 정렬을 바꿔요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비마다 켜고 끄고 단계를 올려요.'],
   ['deco', '꾸미기', '수초는 품종을 고른 뒤 크기를 눌러 심어요. 같은 품종끼리 모여 심겨요. 어항에서 누르면 키, 위치, 층을 바꾸고 뺄 수 있어요.'],
-  ['box', '보관함', '옆에 붙어 있어서 어항을 보면서 넣을 수 있어요. 종류와 크기가 같은 것끼리 한 칸이에요. 왼쪽 위 점 1~3개가 크기예요. 누르면 아래에 상세 정보가 나와요.'],
+  ['box', '보관함', '옆에 붙어 있어서 어항을 보면서 넣을 수 있어요. 위쪽 탭으로 물고기, 수초 등을 골라 봐요. 종류와 크기가 같은 것끼리 한 칸이에요. 왼쪽 위 점 1~3개가 크기예요. 누르면 아래에 상세 정보가 나와요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여줘요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -755,7 +756,7 @@ function swim(dt) {
       const w = tap ? (n - tap.t) / 1000 : 9, dx = tap ? tap.x - p.x : 0, far = tap ? Math.hypot(dx, tap.y - p.y) : 999;
       if (w < 0.6 && far < 70) { p.flee = tap.t; p.d = dx > 0 ? -1 : 1; p.x = clamp(p.x + p.d * 110 * dt, 50, 420); p.y = clamp(p.y + (p.y > tap.y ? 40 : -40) * dt, 68, 212); return; }
       if (w > 0.4 && w < 2.8 && p.flee !== tap.t && far < 230) { if (far > 34) { p.d = dx > 0 ? 1 : -1; p.x = clamp(p.x + p.d * (h[2] + 34) * dt, 50, 420); p.y = clamp(p.y + clamp(tap.y - p.y, -30, 30) * dt, 68, 212); } return; }
-      p.x += p.d * h[2] * (f.stress > 60 ? 0.5 : 1) * dt; if (p.x > (U.v === 'box' ? 285 : 412)) p.d = -1; if (p.x < 58) p.d = 1; let v = Math.sin(n / 1400 + f.id * 2) * 5;
+      p.x += p.d * h[2] * (f.stress > 60 ? 0.5 : 1) * dt; if (p.x > (U.v === 'box' ? 275 : 412)) p.d = -1; if (p.x < 58) p.d = 1; let v = Math.sin(n / 1400 + f.id * 2) * 5;
       if (n < feedT) v -= (p.y - 82) * 1.2; else if (p.y < h[0]) v += 14; else if (p.y > h[1]) v -= 14;
       fs.forEach((o, j) => { if (i !== j && Math.abs(o.p.x - p.x) < 44 && Math.abs(o.p.y - p.y) < 28) v += (p.y > o.p.y || (p.y === o.p.y && i > j) ? 1 : -1) * 16; }); p.y = clamp(p.y + v * dt, 68, 212);
     });
