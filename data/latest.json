@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-27T14:26:25.440Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T01:58:38.860Z",
+  "date": "2026-12-28",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "city": "서울",
-        "temperature": -2.3,
-        "condition": "구름 조금",
-        "max": -0.9,
-        "min": -11.8,
-        "precipitationChance": 59
+        "temperature": -0.6,
+        "condition": "대체로 맑음",
+        "max": 2.9,
+        "min": -2.5,
+        "precipitationChance": 60
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "city": "서울",
-        "pm10": 38.8,
+        "pm10": 56.5,
         "pm10Grade": "보통",
-        "pm25": 26.8,
+        "pm25": 30.3,
         "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "baseDate": "2026-12-24",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "items": [
           {
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5246.43,
-            "previousClose": 5223.44,
-            "change": 22.99,
-            "changePct": 0.44,
-            "date": "2026-12-24",
-            "asOf": "2026-12-24T11:05:40.000Z",
-            "closed": true,
+            "price": 5162.29,
+            "previousClose": 5246.43,
+            "change": -84.14,
+            "changePct": -1.6,
+            "date": "2026-12-28",
+            "asOf": "2026-12-28T01:38:30.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 737.23,
-            "previousClose": 740.53,
-            "change": -3.3,
-            "changePct": -0.45,
-            "date": "2026-12-24",
-            "asOf": "2026-12-24T11:05:40.000Z",
-            "closed": true,
+            "price": 737.73,
+            "previousClose": 737.23,
+            "change": 0.5,
+            "changePct": 0.07,
+            "date": "2026-12-28",
+            "asOf": "2026-12-28T01:38:30.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "items": [
           {
-            "title": "李 “일각 집값 폭락 걱정, 경착륙해도 시장 개입 않겠다”",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NLXZoaHVOWFhVVjR6bElDdV8ydDJaVWh6b1kwRWc4dFhPTHEyYmp2Vy1JYnloUmx6TzBlM2hVRVp1cG1YUVFLLTI3cGV1ZVNvampkMGUxbm51aGNiWW9jU2kzdDFLaU95S2lYT1Mxc2EyNzJOSk5z0gFmQVVfeXFMTUNGTWxWb2Y3ZnVVSGxmNFowM3MzZUtHOWRxNnFNWmRmVk82NV9SMVI1WGVfbFQwemRHZHRXdVZiX00zUmE1Z0IwX0paRFQ3aUJ5dmZXdW5oZlFselFfZjZXMFhpZHlB?oc=5",
-            "source": "동아일보",
-            "publishedAt": "2026-12-27T13:40:15.000Z"
+            "title": "이란, 헤즈볼라 군사령관 암살 규탄…\"테러 행위\"",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qenliRUVvajNaNnJZNzFxM1JtSkhLZXV1eGNsR3IzT0I4bGtacVlfSUkyVlU2cDh0U05vaFVnVVNfM0U2WFJKdGZqMW1nZXNjaHVpQXJWTTVNYkpVcXdTYWFpRzJ5N2M?oc=5",
+            "source": "연합뉴스TV",
+            "publishedAt": "2026-12-28T01:25:00.000Z"
           },
           {
-            "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5",
+            "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-27T13:27:00.000Z"
+            "publishedAt": "2026-12-28T01:21:00.000Z"
           },
           {
-            "title": "국내 모델인 Qwen 3.5 9B와 Gemma 4 12B가 8GB 및 12GB 비디오 카드 부문에서 1위를 차지했습니다.",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGgzRUIxcTN4SmlyYlhOY1A4MzJpZXFYUmlVN2dXb2piVnZwd0lTYUZCS3VtajFLUkdsazJiN18xNkprS3dJVW1fNDJUTlRqdXdnM3IzVndMZGNKX1VXMjJOLTJqbG12SmRtNHlvdnZZUWRYQ3BiOXZpOVVPS01yOWJtUlktOUE3eHQ5SHNjc3NSM0ljd3ZnU1ljNFprYWNLQ2g0VkJld0pWb01lTEh2azNUX09nT1AxZzBWckJpTENCa0Rmc0E?oc=5",
-            "source": "GameGPU",
-            "publishedAt": "2026-12-27T13:25:56.000Z"
+            "title": "“쿠바 공격 안 돼” 마가서도 반대…밴스·루비오 복잡해진 셈법",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbHpRRkdVRDBjWWxDRGgxZWZ1NGcwS2ZkeUZWZEtmeklKWi15NGdtQzNwa2xfSHRqODJ3cVF1TzRPcTJCRnhoenRCQUdyU2ppbEMxOGtBWkM1Z9IBX0FVX3lxTFBqQWNmbWZBbkg5cE9tS0JUd0VpRjJYbV83b09oYldNVG1TQldTbVhKbThObjB1bHJDZ3lkRFBCZ0pvQW1xQVV5NExmeEY5bTNuNGJLRHdWd1FIY1lZb1NB?oc=5",
+            "source": "경향신문",
+            "publishedAt": "2026-12-28T01:16:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-27T14:26:25.440Z",
+      "updatedAt": "2026-12-28T01:58:38.860Z",
       "data": {
         "items": [
           {
-            "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-            "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+            "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T13:34:38.000Z"
+            "publishedAt": "2026-12-27T22:37:54.000Z"
           },
           {
-            "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+            "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T12:53:59.000Z"
+            "publishedAt": "2026-12-27T21:55:31.000Z"
           },
           {
-            "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-            "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+            "title": "Serbia's student-led movement declares victory in presidential election",
+            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T12:01:12.000Z"
+            "publishedAt": "2026-12-27T21:08:48.000Z"
           }
         ]
       }
