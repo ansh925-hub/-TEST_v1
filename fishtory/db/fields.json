@@ -1,5 +1,6 @@
 [
   {"key": "player.day", "name": "며칠째", "where": "공통 상단", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "player.weather", "name": "날씨", "where": "공통 상단", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "player.energy", "name": "체력", "where": "공통 상단, 하루", "show": false, "hiddenOn": "2026-12-27", "reason": "낚시할 때만 쓰여서 낚시와 함께 보류", "suggest": ""},
   {"key": "player.gold", "name": "골드", "where": "상점", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "tanks.vol", "name": "어항 물의 양", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
