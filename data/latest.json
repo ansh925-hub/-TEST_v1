@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-28T01:58:38.860Z",
-  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T17:39:48.743Z",
+  "date": "2026-12-29",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "city": "서울",
-        "temperature": -0.6,
-        "condition": "대체로 맑음",
-        "max": 2.9,
-        "min": -2.5,
-        "precipitationChance": 60
+        "temperature": -4,
+        "condition": "맑음",
+        "max": 3,
+        "min": -5.5,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "city": "서울",
-        "pm10": 56.5,
+        "pm10": 44.7,
         "pm10Grade": "보통",
         "pm25": 30.3,
         "pm25Grade": "보통"
@@ -27,56 +27,56 @@
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
-        "baseDate": "2026-12-24",
+        "baseDate": "2026-12-28",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1334.75
+            "krw": 1339.4
           },
           "JPY": {
             "unit": 100,
-            "krw": 824.17
+            "krw": 823.89
           },
           "EUR": {
             "unit": 1,
-            "krw": 1427.51
+            "krw": 1430.08
           },
           "CNY": {
             "unit": 1,
-            "krw": 199.84
+            "krw": 200.42
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7430.93,
-            "previousClose": 7378.44,
-            "change": 52.49,
-            "changePct": 0.71,
-            "date": "2026-12-24",
-            "asOf": "2026-12-24T18:41:06.000Z",
-            "closed": true,
+            "price": 7404.1,
+            "previousClose": 7430.93,
+            "change": -26.83,
+            "changePct": -0.36,
+            "date": "2026-12-28",
+            "asOf": "2026-12-28T17:39:40.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 28003.51,
-            "previousClose": 27865.04,
-            "change": 138.47,
-            "changePct": 0.5,
-            "date": "2026-12-24",
-            "asOf": "2026-12-24T19:15:59.000Z",
-            "closed": true,
+            "price": 27798.22,
+            "previousClose": 28003.51,
+            "change": -205.29,
+            "changePct": -0.73,
+            "date": "2026-12-28",
+            "asOf": "2026-12-28T17:39:48.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5162.29,
-            "previousClose": 5246.43,
-            "change": -84.14,
-            "changePct": -1.6,
-            "date": "2026-12-28",
-            "asOf": "2026-12-28T01:38:30.000Z",
-            "closed": false,
+            "price": 5246.43,
+            "previousClose": 5223.44,
+            "change": 22.99,
+            "changePct": 0.44,
+            "date": "2026-12-24",
+            "asOf": "2026-12-28T11:05:40.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 737.73,
-            "previousClose": 737.23,
-            "change": 0.5,
-            "changePct": 0.07,
-            "date": "2026-12-28",
-            "asOf": "2026-12-28T01:38:30.000Z",
-            "closed": false,
+            "price": 737.23,
+            "previousClose": 740.53,
+            "change": -3.3,
+            "changePct": -0.45,
+            "date": "2026-12-24",
+            "asOf": "2026-12-28T11:05:40.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "items": [
           {
-            "title": "이란, 헤즈볼라 군사령관 암살 규탄…\"테러 행위\"",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qenliRUVvajNaNnJZNzFxM1JtSkhLZXV1eGNsR3IzT0I4bGtacVlfSUkyVlU2cDh0U05vaFVnVVNfM0U2WFJKdGZqMW1nZXNjaHVpQXJWTTVNYkpVcXdTYWFpRzJ5N2M?oc=5",
-            "source": "연합뉴스TV",
-            "publishedAt": "2026-12-28T01:25:00.000Z"
+            "title": "'두산→LG' 박동원 보상선수, 애틋한 작별 인사…동료들도 뭉클했다 \"전력으로 승부하자, 지훈아\"",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9acXp1YkdjVFJuS2NHSEZzd2ZoWmhnazBZZ0wzaUNCRWV4Tno2dW1UVnhoYkdEbDdsTXpXcWFoMThUa3NyN3UtYW1hdW5HYjd0M1kzdmNMdWlyNjI1d1o4b3hZa0NSMnlrRUHSAW9BVV95cUxOMFc4SXhZN1dxZjFXY1RDNEV0dzg4ZlJReElJZC1DVXBDNG1faGhadTM1cGp1YXQwc2dfbTJneUh5Y3ZzSjlfaktsSDJPMkMyQWpWWHUtTi1hcDg0Q3p1RzFBWWZGaTAtQmxLOVpIV1E?oc=5",
+            "source": "머니투데이",
+            "publishedAt": "2026-12-28T16:10:00.000Z"
           },
           {
-            "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-28T01:21:00.000Z"
+            "title": "여자농구 ‘꼴찌’ 하나은행, KB 이어 삼성생명도 제압…2연승",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NWE9Dc0Q4SjRuU1lrWF9uLVVSZVZFU2ExeU1GbWNlNTFKWnI0ZUNDdHN4T1g3M09lZ1k2SS1DV0l3ODhKUlEyd2ZVMDk4emppWk1jZVJQY3dHT1VFd080eWVfVzNMdHRTTFZkVVV1RDUwNnBi0gFmQVVfeXFMTjlmTUZsTFFYc1lWamM2MkFiOTc0UUdDRVVVVW9ad0xaalJwRXpfNklFM1pKLUpCME94TUtCaFI3YzlsWW9odGEycHU0QkVFNVhyempYeWVTWTl2UU11TU1jbHRmWUh3?oc=5",
+            "source": "동아일보",
+            "publishedAt": "2026-12-28T16:01:50.000Z"
           },
           {
-            "title": "“쿠바 공격 안 돼” 마가서도 반대…밴스·루비오 복잡해진 셈법",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbHpRRkdVRDBjWWxDRGgxZWZ1NGcwS2ZkeUZWZEtmeklKWi15NGdtQzNwa2xfSHRqODJ3cVF1TzRPcTJCRnhoenRCQUdyU2ppbEMxOGtBWkM1Z9IBX0FVX3lxTFBqQWNmbWZBbkg5cE9tS0JUd0VpRjJYbV83b09oYldNVG1TQldTbVhKbThObjB1bHJDZ3lkRFBCZ0pvQW1xQVV5NExmeEY5bTNuNGJLRHdWd1FIY1lZb1NB?oc=5",
-            "source": "경향신문",
-            "publishedAt": "2026-12-28T01:16:00.000Z"
+            "title": "우크라, 자국산 미사일로 러 타격… 美·이란 협상시계는 멈춰",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcERaTC1tQlFmakZ0c0RHSEpQa3VTYzlUdDZTUUhENHVHRnVwbzNMejBLemd1U01GcUNPQmlrWjJLOEZ1WUFCRWh6dVdIZkVjSVNvS29faHE5bXVtZEhyTlpjdXZuSVE4cWJkX3U3em9NSk43Nzg5c1BKc1IyM3pubUt5dzV1V1BQZGVWbmJhdnllbXJlX1FkQ2xEUlZmdw?oc=5",
+            "source": "조선일보",
+            "publishedAt": "2026-12-28T15:45:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-28T01:58:38.860Z",
+      "updatedAt": "2026-12-28T17:39:48.743Z",
       "data": {
         "items": [
           {
-            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-            "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T22:37:54.000Z"
+            "publishedAt": "2026-12-28T16:36:02.000Z"
           },
           {
-            "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-            "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+            "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+            "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T21:55:31.000Z"
+            "publishedAt": "2026-12-28T14:47:15.000Z"
           },
           {
-            "title": "Serbia's student-led movement declares victory in presidential election",
-            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+            "title": "Why has the US launched an attack on Cuba?",
+            "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-27T21:08:48.000Z"
+            "publishedAt": "2026-12-28T14:19:07.000Z"
           }
         ]
       }
