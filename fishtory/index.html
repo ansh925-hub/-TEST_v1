@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.30</title>
+<title>피싱토리 와이어프레임 v0.31</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -134,7 +134,7 @@ h1{font-size:19px;margin:0 4px 10px}
 .why span{font-size:10.500px;color:var(--mut)}.why.plan{background:#fff;border-color:var(--ink)}.why.plan b[class]{font-size:11px}.pan .why button,.wa button{min-height:32px}.pan .why button{min-width:44px;padding:0 9px}
 .pan:has(.wa)~.toast{top:auto;bottom:44px}button.card{display:block;text-align:left;font-weight:400;font-size:12px;border-color:var(--line)!important;width:100%}button.card .kv{line-height:1.250}.card>.kv{gap:2px}.card .kv>span svg.i{margin-left:1px!important}.card .kv>b{white-space:nowrap}.card .kv>span svg.i,.ti svg.i{width:11px;height:11px;display:inline-block;vertical-align:-2px;margin-left:3px;opacity:.7}.ti{border-color:transparent!important;background:none!important;padding:0!important}.hd h3 .ti{margin-left:1px}
 .tip{position:absolute;left:58px;right:14px;top:12px;max-height:246px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:7px 10px 9px;display:flex;flex-direction:column;gap:5px}.tip p{margin:0 0 6px;line-height:1.400}.tip h5{margin:0 0 4px;font-size:12px}.tc{display:grid;grid-template-columns:1.050fr 1fr;gap:14px;flex:1;min-height:0}.tc>.sc{border-left:1px solid var(--line);padding-left:12px}.tip .nt{color:var(--mut);font-size:11px}
-.tr{display:flex;align-items:center;gap:6px;padding:2px 0;border-bottom:1px solid #e3e9ee;line-height:1.200}.tr>span{flex:1}.tr>b:last-child:not([class]){width:26px;text-align:right}.tr small{color:var(--mut);font-size:10.500px}.tr.sum{border:0;font-weight:700}
+.tr{display:flex;align-items:center;gap:6px;padding:2px 0;border-bottom:1px solid #e3e9ee;line-height:1.200}.tr>span{flex:1}.tr>b:last-child:not([class]){width:26px;text-align:right}.tr small{color:var(--mut);font-size:10.500px}.tc.wide{grid-template-columns:.8fr 1fr}.tr .n{font-weight:500;color:var(--mut);font-size:11px}.tr.sm1{gap:4px;padding:2px 0;font-size:11px}.tr.sm1>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.3px}.tr.sm1 small{white-space:nowrap}.tr.sum{border:0;font-weight:700}
 .tip .lb0,.tip .lb1,.tip .lb2{display:inline-block;padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.tip .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
 .stat.bs{left:5px}.bx{position:absolute;right:5px;top:5px;bottom:5px;width:176px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:6px 8px 7px;display:flex;flex-direction:column;gap:5px}.bx .hd{gap:4px}.bx .hd h3{flex:1;white-space:nowrap}
 .bt{display:flex;border-bottom:1px solid var(--line);margin:0 -2px}.bt button{flex:auto;min-width:0;min-height:23px;padding:0 1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mut);font-size:10.500px;letter-spacing:-.3px;margin-bottom:-1px}.bt button.on{background:none;color:var(--ink);border-bottom-color:var(--ink);font-weight:700}.bt button::after{inset:-3px 0!important}
@@ -147,7 +147,7 @@ h1{font-size:19px;margin:0 4px 10px}
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.30 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.31 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -403,13 +403,15 @@ const tipBox = (t) => {
     L = `<p>${lb(0)} 물고기가 편해요. 점수를 빼지 않아요</p><p>${lb(1)} 조금 벗어났어요. 스트레스가 오르기 시작해요. <b>-${PT[1]}점</b></p><p>${lb(2)} 많이 벗어났어요. 스트레스가 크게 오르고, 쌓이면 건강이 줄어요. <b>-${PT[2]}점</b></p><p class="nt">85점부터 좋음, 60점부터 주의, 그 아래는 위험이에요. 범위는 이 어항 물고기에 맞춰져요.</p>`;
     Rr = `<h5>100점에서 뺀 점수</h5>${W.map((x) => { const l = lv(x, t[x.k], t); return `<div class="tr"><span>${x.n}</span>${lb(l)}<b>${l ? '-' + PT[l] : 0}</b></div>`; }).join('')}<div class="tr sum"><span>남은 점수</span>${lb(g[1], g[0])}<b>${s}</b></div>`;
   } else {
-    const l = lv(p, t[p.k], t), g = range(p, t), tox = p.a === p.lo, f = (v) => +v.toFixed(2), ks = kinds(t).map((k) => { const n = need(p, k); return [k, n, lvl(n, t[p.k])]; }).sort((a, b) => b[2] - a[2] || (tox ? a[1].b - b[1].b : b[1].a - a[1].a));
+    const l = lv(p, t[p.k], t), g = range(p, t), tox = p.a === p.lo, f = (v) => +v.toFixed(2), ks = kinds(t).map((k) => { const n = need(p, k); return [k, n, lvl(n, t[p.k])]; }).sort((a, b) => b[2] - a[2] || (tox ? a[1].b - b[1].b : b[1].a - a[1].a)), num = (k) => t.fish.filter((x) => x.k === k).length, bad2 = [2, 1].map((v) => [v, ks.filter((x) => x[2] === v).reduce((a, x) => a + num(x[0]), 0)]).filter((x) => x[1]);
     h = `${p.n} ${val(p, t)} ${lb(l)}`; const w = tox ? g.b : p.w;
     const lo2 = f(g.a - w), hi2 = f(g.b + w), [mid, bad] = tox ? [`${g.b} 초과, ${hi2} 이하`, `${hi2} 초과`] : p.k === 'o2' ? [`${lo2} 이상, ${g.a} 미만`, `${lo2} 미만`] : [`안전을 벗어나 ${lo2}~${hi2}까지`, `${lo2} 미만이나 ${hi2} 초과`];
-    L = `<p>${ABOUT[p.k][0]}</p>${g.a > g.b ? '<p class="t2"><b>모두에게 맞는 범위가 없어요. 어항을 나누는 게 좋아요.</b></p>' : `<p>${lb(0)} ${safe(g)}</p><p>${lb(1)} ${mid}</p><p>${lb(2)} ${bad}</p>`}<p class="nt">${ABOUT[p.k][1]}</p>`;
-    Rr = `<h5>${ks.length ? '물고기마다 편한 범위' : '아직 물고기가 없어요'}</h5>${ks.length ? ks.map(([k, n, x]) => `<div class="tr">${pic(k, 24)}<span>${F[k].name}<br><small>${safe({ ...p, ...n })}</small></span>${lb(x)}</div>`).join('') : '<p>지금은 기본 범위로 보여줘요. 물고기를 넣으면 그 물고기에 맞게 바뀌어요.</p>'}`;
+    L = `<p>${ABOUT[p.k][0]}</p>${g.a > g.b ? '<p class="t2"><b>모두에게 맞는 범위가 없어요. 어항을 나누는 게 좋아요.</b></p>' : `<p>${lb(0)} ${safe(g)}</p><p>${lb(1)} ${mid}</p><p>${lb(2)} ${bad}</p>`}${ks.length > 1 && g.a <= g.b ? '<p class="nt">여러 종이 함께 살면 모두가 편한 범위로 맞춰요.</p>' : ''}<p class="nt">${ABOUT[p.k][1]}</p>`;
+    /* 같은 종은 마릿수로 묶고 힘든 순서로 놓는다. 5종부터는 한 줄로 줄인다 */
+    const many = ks.length > 4;
+    Rr = ks.length ? `<h5>${t.fish.length}마리 ${bad2.length && bad2[0][1] < t.fish.length ? '중 ' + bad2.map(([v, n]) => `<span class="t${v}">${LN[v]} ${n}마리</span>`).join(', ') : `${t.fish.length > 1 ? '모두 ' : ''}<span class="t${l}">${LN[l]}</span>`}</h5>${ks.map(([k, n, x]) => { const nm = `${F[k].name} <b class="n">${many ? '×' + num(k) : num(k) + '마리'}</b>`, sf = safe({ ...p, ...n }); return `<div class="tr${many ? ' sm1' : ''}">${pic(k, many ? 18 : 24)}<span>${nm}${many ? '' : `<br><small>안전 ${sf}</small>`}</span>${many ? `<small>${tox ? sf.replace(' 이하', '') : sf.replace(' 이상', '')}</small>` : ''}${lb(x)}</div>`; }).join('')}` : '<h5>아직 물고기가 없어요</h5><p>지금은 기본 범위로 보여줘요. 물고기를 넣으면 그 물고기에 맞게 바뀌어요.</p>';
   }
-  return `<button class="veil" data-a="tip:" aria-label="설명 닫기"></button><div class="tip" role="dialog" aria-label="수질 설명"><div class="hd"><h3>${h}</h3>${B(ic('close'), 'tip:', 'x', 'aria-label="설명 닫기"')}</div><div class="tc"><div>${L}</div><div class="sc">${Rr}</div></div></div>`;
+  return `<button class="veil" data-a="tip:" aria-label="설명 닫기"></button><div class="tip" role="dialog" aria-label="수질 설명"><div class="hd"><h3>${h}</h3>${B(ic('close'), 'tip:', 'x', 'aria-label="설명 닫기"')}</div><div class="tc${kinds(t).length > 4 && p ? ' wide' : ''}"><div>${L}</div><div class="sc">${Rr}</div></div></div>`;
 };
 /* 물 관리 동작의 예상 결과. 미리보기와 확정이 같은 계산을 쓴다 */
 const PLAN = {
