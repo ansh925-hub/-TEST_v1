@@ -2,8 +2,8 @@
   "_설명": "피싱토리 시안용 정보 원본. 숨기기로 한 정보도 여기서는 지우지 않는다. 값은 시안용 예시이며 출시 전에 확인이 필요하다.",
   "player": {"day": 12, "energy": 35, "energyMax": 50, "gold": 320, "goldInfinite": true, "food": 8, "plant": 2, "bacteria": 2, "phkit": 3},
   "tanks": [
-    {"id": "t1", "name": "어항 1", "vol": 60, "temp": 26, "flow": "약", "light": "밝게", "no3": 32, "ph": 7.0, "fish": ["guppy", "guppy", "guppy", "platy", "platy", "platy", "betta"], "nh3": 0.18, "no2": 0.1, "o2": 6.4, "full": 65},
-    {"id": "t2", "name": "어항 2", "vol": 20, "temp": 25, "flow": "약", "light": "은은하게", "no3": 5, "ph": 6.8, "fish": [], "nh3": 0, "no2": 0, "o2": 7.4, "full": 70}
+    {"id": "t1", "name": "어항 1", "vol": 60, "temp": 26, "flow": "약", "light": "밝게", "no3": 32, "ph": 7.0, "fish": ["guppy", "guppy", "guppy", "platy", "platy", "platy", "betta"], "nh3": 0.18, "no2": 0.1, "o2": 6.4},
+    {"id": "t2", "name": "어항 2", "vol": 20, "temp": 25, "flow": "약", "light": "은은하게", "no3": 5, "ph": 6.8, "fish": [], "nh3": 0, "no2": 0, "o2": 7.4}
   ],
   "plants": [
     {"id": "val", "name": "발리스네리아", "one": "리본처럼 길게 뻗는 키다리", "days": 5, "light": "보통"},
