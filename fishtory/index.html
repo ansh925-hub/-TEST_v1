@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.23</title>
+<title>피싱토리 와이어프레임 v0.24</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -125,11 +125,19 @@ h1{font-size:19px;margin:0 4px 10px}
 .stat{left:32px}.eye{position:absolute!important;left:5px;top:5px;height:23px;width:23px;padding:0!important;display:grid;place-content:center}.eye.dim{opacity:.55}
 #scene [tabindex]:focus:not(:focus-visible){outline:none}
 #bub .bg{fill:#fbfcfd;stroke:#22303d;stroke-width:1.300}#bub .bb{cursor:pointer}#bub .bb:active .bg,#bub .over .bg{fill:#ffe3a8;stroke-width:2.500}
+.hd h3 small{font-size:11px;font-weight:500}
+.gz{height:7px!important;margin-top:7px!important;background:#dfe5ea!important;border:1px solid #7d8a96;border-radius:2px!important;overflow:visible!important;position:relative}
+.gz i{position:absolute;top:-3px!important;bottom:-3px!important;height:auto!important;background:#a9dcc6!important;border:1.500px solid #125a41;border-radius:2px;box-sizing:border-box}
+.gz u{position:absolute;top:-8px!important;bottom:-2px!important;width:2px!important;height:auto!important;margin-left:-1px!important;background:var(--ink)!important;border-radius:0!important}.gz u::before{content:"";position:absolute;left:-3px;top:0;border:4px solid transparent;border-top:5px solid var(--ink);border-bottom:0}
+.gz u.q{opacity:.45}
+.w6{gap:4px!important}.w6 .card{height:auto!important;padding:3px 7px 3px}.w6 .ch{border-color:var(--ink);background:#fffaf0}.sf{margin-top:4px;font-size:10.500px;color:var(--mut)}.sf .lb0,.sf .lb1,.sf .lb2{padding:0 4px;border-radius:3px;font-size:10px;line-height:13px}.lb0{color:var(--ok)}.lb1{color:var(--warn);box-shadow:inset 0 0 0 1px var(--warn)}.lb2{color:#fff;background:var(--bad)}
+.why span{font-size:10.500px;color:var(--mut)}.why.plan{background:#fff;border-color:var(--ink)}.why.plan b[class]{font-size:11px}.pan .why button,.wa button{min-height:32px}.pan .why button{min-width:44px;padding:0 9px}
+.pan:has(.wa)~.toast{top:auto;bottom:44px}.wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.23 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.24 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -170,17 +178,19 @@ const on = (e) => !!(e && e.on); // 설치되어 있고 켜져 있는지
 const EQ = { filter: '여과기', heater: '히터', air: '에어펌프', light: '조명' };
 
 /* ---------- 규칙 (숫자는 시안용 예시) ---------- */
+/* a~b 안전, 거기서 w까지 주의, 그 밖은 위험. 독성 물질은 안전 상한의 2배를 넘으면 위험 */
 const W = [
   { k: 'temp', n: '온도', u: '°C', d: 0, a: 24, b: 27, w: 1.5, lo: 18, hi: 32 },
   { k: 'ph', n: 'pH', u: '', d: 1, a: 6.5, b: 7.5, w: 0.5, lo: 5, hi: 9 },
-  { k: 'nh3', n: '암모니아', u: '', d: 2, a: 0, b: 0.05, w: 0.2, lo: 0, hi: 0.5 },
-  { k: 'no2', n: '아질산', u: '', d: 2, a: 0, b: 0.05, w: 0.2, lo: 0, hi: 0.5 },
-  { k: 'no3', n: '질산염', u: '', d: 0, a: 0, b: 25, w: 25, lo: 0, hi: 80 },
-  { k: 'o2', n: '산소', u: '', d: 1, a: 6, b: 10, w: 1.5, lo: 2, hi: 10 },
+  { k: 'nh3', n: '암모니아', u: ' mg/L', d: 2, a: 0, b: 0.05, w: 0.05, lo: 0, hi: 0.5 },
+  { k: 'no2', n: '아질산', u: ' mg/L', d: 2, a: 0, b: 0.05, w: 0.05, lo: 0, hi: 0.5 },
+  { k: 'no3', n: '질산염', u: ' mg/L', d: 0, a: 0, b: 25, w: 25, lo: 0, hi: 80 },
+  { k: 'o2', n: '산소', u: ' mg/L', d: 1, a: 6, b: 10, w: 1.5, lo: 2, hi: 10 },
 ].filter((p) => shown('tanks.' + p.k));
-const lv = (p, v) => (v >= p.a - 1e-9 && v <= p.b + 1e-9 ? 0 : v >= p.a - p.w && v <= p.b + p.w ? 1 : 2);
+const lv = (p, v) => (v >= p.a - 1e-9 && v <= p.b + 1e-9 ? 0 : v >= p.a - p.w - 1e-9 && v <= p.b + p.w + 1e-9 ? 1 : 2);
 const val = (p, t = T()) => t[p.k].toFixed(p.d) + p.u;
-const score = (t) => clamp(100 - W.reduce((s, p) => s + [0, 9, 24][lv(p, t[p.k])], 0), 0, 100);
+const PT = [0, 9, 24], LN = ['안전', '주의', '위험']; // 항목마다 100점에서 깎는 점수
+const score = (t) => clamp(100 - W.reduce((s, p) => s + PT[lv(p, t[p.k])], 0), 0, 100);
 const grade = (s) => (s >= 85 ? ['좋음', 0] : s >= 60 ? ['주의', 1] : ['위험', 2]);
 const cap = (t) => Math.floor(t.vol / 5);
 const plants = (t) => t.deco.filter((d) => ITEM[d[0]].plant).length;
@@ -212,11 +222,11 @@ function advice(t) {
   const L = Object.fromEntries(W.map((p) => [p.k, lv(p, t[p.k])]));
   if (!t.eq.filter) return ['여과기가 없어요', '설치하기', 'tray:equip'];
   if (t.eq.filter.dirt > 60) return ['여과기가 막혀 암모니아가 쌓여요', '여과기 청소', 'clean'];
-  if (L.nh3 || L.no2) return ['독성 물질이 남아 있어요', '물 25% 갈기', 'change'];
-  if (L.o2) return ['산소가 부족해요', on(t.eq.air) ? '물 25% 갈기' : t.eq.air ? '에어펌프 켜기' : '에어펌프 설치', on(t.eq.air) ? 'change' : t.eq.air ? 'power:air' : 'tray:equip'];
+  if (L.nh3 || L.no2) return ['독성 물질이 남아 있어요', '물 25% 갈기', 'plan:change'];
+  if (L.o2) return ['산소가 부족해요', on(t.eq.air) ? '물 25% 갈기' : t.eq.air ? '에어펌프 켜기' : '에어펌프 설치', on(t.eq.air) ? 'plan:change' : t.eq.air ? 'power:air' : 'tray:equip'];
   if (L.temp) return ['온도가 벗어났어요', '히터 조절', 'open:equip'];
-  if (L.no3) return ['질산염이 쌓였어요', '물 25% 갈기', 'change'];
-  if (L.ph) return ['pH가 벗어났어요', t.ph > 7.5 ? 'pH 내리기' : 'pH 올리기', 'ph:' + (t.ph > 7.5 ? -1 : 1)];
+  if (L.no3) return ['질산염이 쌓였어요', '물 25% 갈기', 'plan:change'];
+  if (L.ph) return ['pH가 벗어났어요', t.ph > 7.5 ? 'pH 내리기' : 'pH 올리기', 'plan:ph' + (t.ph > 7.5 ? 'dn' : 'up')];
   return null;
 }
 function alertOf(t) {
@@ -246,6 +256,7 @@ function nextDay(t) {
 
 /* ---------- 그림 ---------- */
 const IC = {
+  tank: 'M4 5v14h16V5M4 9c2.700-2 5.300 2 8 0s5.300-2 8 0M9 14.500c1.500-2 4-2 5.500 0-1.500 2-4 2-5.500 0zM14.500 14.500l2-1.500v3z',
   sun: 'M12 8a4 4 0 1 0 .1 0M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400', cloud: 'M7 18a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 18z', rain: 'M7 14a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 14zM8 17l-1 4M12.500 17l-1 4M17 17l-1 4', snow: 'M7 14a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 14zM8 18v.1M12 20v.1M16 18v.1M10 22v.1M14 22v.1',
   next: 'M10 6l6 6-6 6', temp: 'M10 14V5.500a2 2 0 0 1 4 0V14a4 4 0 1 1-4 0zM12 9v8', o2: 'M9 9a5 5 0 1 0 .1 0M18 5a2 2 0 1 0 .1 0M19 15a1.500 1.500 0 1 0 .1 0', eye: 'M3 12c5-8 13-8 18 0-5 8-13 8-18 0zM12 9.500a2.500 2.500 0 1 0 .1 0', drop: 'M12 4c4 5 6 7 6 10a6 6 0 0 1-12 0c0-3 2-5 6-10z',
   box: 'M4 9h16v10H4zM4 9l2-4h12l2 4M10 13h4', cut: 'M6 6l12 12M18 6L6 18M6 4a2 2 0 1 0 .1 0M18 4a2 2 0 1 0 .1 0',
@@ -328,7 +339,7 @@ const gold = () => V('player.gold', () => (db.player.goldInfinite ? '∞' : db.p
 const br = (v, bad) => `<div class="br"><i class="b${bad}" style="width:${v}%"></i></div>`;
 const hi = (v) => (v >= 60 ? 0 : v >= 35 ? 1 : 2), lo = (v) => (v <= 40 ? 0 : v <= 70 ? 1 : 2);
 const MW = ['좋음', '주의', '위험'];
-const rail = (items, on) => `<div class="rail">${B(ic('back') + '어항', 'home')}${items.map(([k, i, l, a]) => B(ic(i) + l, a, k === on ? 'on' : '')).join('')}</div>`;
+const rail = (items, on) => `<div class="rail">${B(ic('tank') + '어항', 'home')}${items.map(([k, i, l, a]) => B(ic(i) + l, a, k === on ? 'on' : '')).join('')}</div>`;
 const care = (on, h, b) => `<div class="pan">${rail([['water', 'care', '수질', 'open:water'], ['fishes', 'fish', '물고기', 'open:fishes'], ['equip', 'gear', '장비', 'open:equip']], on)}<div class="con"><div class="hd"><h3>${h}</h3>${tankCombo('r')}${closeBtn()}</div>${b}</div></div>`;
 const FAN = [['care', '관리', 'open:water'], ['deco', '꾸미기', 'deco'], ['box', '보관함', 'open:box'], ['shop', '상점', 'open:shop'], ['book', '도감', 'open:dex'], ['moon', '하루 끝', 'sleep']];
 const FC = ['#1d7a5a', '#a85a00', '#b8261b'], fl = (v) => (v >= R.hungry ? 0 : v >= 20 ? 1 : 2);
@@ -338,7 +349,7 @@ const hud = () => {
   const t = T(), s = score(t), g = grade(s), al = alertOf(t);
   return `<div class="stat">${tankCombo()}</div>
   ${B(ic('eye'), 'hide', 'eye', 'aria-label="버튼 숨기고 감상하기"')}
-  ${B(`<span class="r1">${V('player.weather', () => `<span>${ic(WI[sky()])}${sky()}</span>`)}${V('player.day', () => `<span>${S.day}일차</span>`)}<b>${gold()}</b></span><span class="r2">${[['drop', g[1], s], ['temp', lv(W[0], t.temp), val(W[0])], ['o2', lv(W.find((p) => p.k === 'o2'), t.o2), t.o2.toFixed(1)]].map(([i, l, v]) => `<span class="t${l}">${ic(i)}<b>${v}</b></span>`).join('')}</span>`, 'open:water', 'info', `aria-label="${V('player.weather', () => sky() + ', ')}${S.day}일차, ${gold()}, 수질 ${s} ${g[0]}, 온도 ${val(W[0])}, 산소 ${t.o2.toFixed(1)}. 수질 관리 열기"`)}
+  ${B(`<span class="r1">${V('player.weather', () => `<span>${ic(WI[sky()])}${sky()}</span>`)}${V('player.day', () => `<span>${S.day}일차</span>`)}<b>${gold()}</b></span><span class="r2">${[['drop', g[1], s + '점'], ['temp', lv(W[0], t.temp), val(W[0])], ['o2', lv(W.find((p) => p.k === 'o2'), t.o2), t.o2.toFixed(1)]].map(([i, l, v]) => `<span class="t${l}">${ic(i)}<b>${v}</b></span>`).join('')}</span>`, 'open:water', 'info', `aria-label="${V('player.weather', () => sky() + ', ')}${S.day}일차, ${gold()}, 수질 100점 만점에 ${s}점 ${g[0]}, 온도 ${val(W[0])}, 산소 ${t.o2.toFixed(1)}. 수질 관리 열기"`)}
   ${al && !U.menu ? B(`<b class="t${al[2]}">!</b>${al[0]}`, al[1], 'alert') : ''}
   ${B(`${ic('food')}<span>${S.food}</span>`, 'feed', 'fab', `style="left:6px;${V('fish.full', () => (t.fish.length ? ringBg(avg(t)) : ''))}" aria-label="어항 전체에 먹이 주기, 평균 배부름 ${Math.round(avg(t))}, 먹이 ${S.food}번 남음"`)}
   ${U.menu ? B('', 'menu', 'veil', 'aria-label="메뉴 닫기"') + FAN.map(([i, l, a], n) => { const r = (180 + n * 18) * Math.PI / 180; return B(ic(i) + l, a, 'fab fan', `style="left:${458 + Math.cos(r) * 130 - 19}px;top:${248 + Math.sin(r) * 130 - 19}px"`); }).join('') : ''}
@@ -354,7 +365,15 @@ const fishPop = () => {
   <div class="t${m}" style="flex:1;overflow:auto"><b>${[f.full < R.hungry ? '배고파요' : '', ...is].filter(Boolean).join(', ') || '편안하게 지내요'}</b></div>
   <div class="acts">${S.tanks.map((t, i) => (i === S.ti ? '' : B(t.name + '로', `move:${f.id}:${i}`, issues(f.k, t).length ? '' : 'go'))).join('')}${B('가방으로', `move:${f.id}:bag`)}</div><div class="acts" style="margin-top:3px">${B(`먹이 주기 (${S.food})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('도감 보기', 'dexof:' + f.k)}</div></div>`;
 };
-const gauge = (p, t) => { const x = (v) => clamp((v - p.lo) / (p.hi - p.lo) * 100, 0, 100); return `<div class="gz"><i style="left:${x(p.a)}%;width:${x(p.b) - x(p.a)}%"></i><u style="left:${x(t[p.k])}%"></u></div>`; };
+const gauge = (p, t, q) => { const x = (v) => clamp((v - p.lo) / (p.hi - p.lo) * 100, 0, 100); return `<div class="gz"><i style="left:${x(p.a)}%;width:${x(p.b) - x(p.a)}%"></i>${q ? `<u class="q" style="left:${x(q[p.k])}%"></u>` : ''}<u style="left:${x(t[p.k])}%"></u></div>`; };
+const safe = (p) => (p.a <= p.lo ? `${p.b} 이하` : p.b >= p.hi ? `${p.a} 이상` : `${p.a}~${p.b}`);
+/* 물 관리 동작의 예상 결과. 미리보기와 확정이 같은 계산을 쓴다 */
+const PLAN = {
+  change: { n: '물 25% 갈기', f: (t) => ({ nh3: t.nh3 * 0.75, no2: t.no2 * 0.75, no3: t.no3 * 0.75, o2: Math.min(9.5, t.o2 + 0.4), ph: t.ph + (7 - t.ph) * 0.25 }) },
+  bact: { n: '박테리아제 1개 쓰기', item: 'bacteria', none: '박테리아제가', f: (t) => ({ nh3: t.nh3 * 0.5, no2: t.no2 * 0.5 }) },
+  phup: { n: 'pH 올리기', item: 'phkit', none: 'pH 조절제가', f: (t) => ({ ph: clamp(t.ph + 0.2, 5, 9) }) },
+  phdn: { n: 'pH 내리기', item: 'phkit', none: 'pH 조절제가', f: (t) => ({ ph: clamp(t.ph - 0.2, 5, 9) }) },
+};
 const GOODS = {
   equip: [['filter', '여과기', '암모니아와 아질산을 줄여요', 200], ['heater', '히터', '온도를 지켜 줘요', 120], ['air', '에어펌프', '산소를 늘려요', 90], ['light', '조명', '수초가 자라게 해요', 70]],
   use: [['food', '먹이', '물고기 배를 채워요', 10], ['bacteria', '박테리아제', '암모니아와 아질산을 반으로 줄여요', 60], ['phkit', 'pH 조절제', 'pH를 0.2씩 바꿔요', 40]],
@@ -436,10 +455,15 @@ const VIEW = {
   hide: () => scene() + B(ic('eye'), 'hide', 'eye dim', 'aria-label="버튼 다시 보기"'),
   fish: () => scene() + fishPop(),
   water: () => {
-    const t = T(), s = score(t), g = grade(s), a = advice(t);
-    return care('water', `수질 <span class="t${g[1]}">${s} ${g[0]}</span>`, `<div class="w6">${W.map((p) => { const l = lv(p, t[p.k]); return `<div class="card"><div class="kv"><span>${p.n}</span><b class="t${l}">${val(p)}${l ? (t[p.k] > p.b ? ' ↑' : ' ↓') : ''}</b></div>${gauge(p, t)}</div>`; }).join('')}</div>
-    <div class="why ${a ? '' : 'good'}"><div><b>${a ? a[0] : '모든 수치가 안전해요'}</b></div>${a ? B(a[1], a[2], 'go') : ''}</div>
-    <div class="acts" style="margin-top:auto">${B('물 25% 갈기', 'change')}${B(`박테리아제 ${S.bacteria}`, 'bact')}${V('tanks.ph', () => B('pH −', 'ph:-1', '', 'style="flex:.6"') + B('pH +', 'ph:1', '', 'style="flex:.6"'))}</div>`);
+    const t = T(), s = score(t), g = grade(s), a = advice(t), P = PLAN[U.plan], q = P && { ...t, ...P.f(t) }, s2 = q && score(q);
+    const two = (n, m, k) => B(`<span>${n}</span><small>${m}</small>`, 'plan:' + k, U.plan === k ? 'on' : '', `aria-pressed="${U.plan === k}"`);
+    return care('water', `수질 <span class="t${g[1]}">${s}<small>/100점</small> ${g[0]}</span>`, `<div class="w6">${W.map((p) => {
+      const l = lv(p, t[p.k]), ch = q && q[p.k].toFixed(p.d + (p.k === 'no3' ? 1 : 0)) !== t[p.k].toFixed(p.d + (p.k === 'no3' ? 1 : 0)), l2 = ch ? lv(p, q[p.k]) : l, f = (v) => v.toFixed(p.d);
+      return `<div class="card${ch ? ' ch' : ''}"><div class="kv"><span>${p.n}</span>${ch ? `<b>${f(t[p.k])} → <span class="t${l2}">${f(q[p.k])}</span></b>` : `<b class="t${l}">${val(p)}</b>`}</div>${gauge(p, t, ch && q)}<div class="kv sf"><span>안전 ${safe(p)}</span><b class="lb${l2}">${LN[l2]}</b></div></div>`;
+    }).join('')}</div>
+    ${P ? `<div class="why plan"><div><b>${P.n}</b><br><span>${s2 === s ? `수질 ${s}점 그대로` : `수질 ${s}점 → <b class="t${grade(s2)[1]}">${s2}점 ${grade(s2)[0]}</b>`}${P.item ? ` · 쓰면 ${S[P.item] - 1}개 남음` : ''}</span></div>${B('취소', 'plan:')}${B('확정', 'apply', 'go')}</div>`
+      : `<div class="why ${a ? '' : 'good'}"><div><b>${a ? a[0] : '모든 수치가 안전해요'}</b><br><span>100점에서 주의 하나에 ${PT[1]}점, 위험 하나에 ${PT[2]}점을 빼요</span></div>${a ? B(a[1], a[2], 'go') : ''}</div>`}
+    <div class="acts wa">${two('물 갈기', '25%', 'change')}${two('박테리아제', `남은 ${S.bacteria}개`, 'bact')}${V('tanks.ph', () => two('pH 내리기', `남은 ${S.phkit}개`, 'phdn') + two('pH 올리기', `남은 ${S.phkit}개`, 'phup'))}</div>`);
   },
   fishes: () => {
     const t = T(), L = [...t.fish].sort(U.sort === '이름 순' ? (a, b) => F[a.k].name.localeCompare(F[b.k].name) : U.sort === '관심 먼저' ? (a, b) => !!b.fav - !!a.fav || mood(b, t) - mood(a, t) : U.sort === '배고픈 순' ? (a, b) => a.full - b.full : (a, b) => mood(b, t) - mood(a, t) || b.stress - a.stress);
@@ -483,7 +507,7 @@ const LIST = [
   ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위에 날씨, 날짜, 돈, 수질, 온도, 산소가 모여 있어요.'],
   ['menu', '메뉴', '메뉴를 누르면 다섯 개가 부채꼴로 펼쳐져요. 평소에는 숨어 있어요.'],
   ['fish', '물고기 상태', '물고기 위의 i 아이콘을 누르면 떠요. 잘 맞는 어항이 있으면 옮기기 버튼이 진해져요.'],
-  ['water', '수질 관리', '초록이 안전 범위, 검은 선이 지금 값이에요. 원인과 해결 버튼을 하나 보여줘요.'],
+  ['water', '수질 관리', '테두리 친 칸이 안전 범위, 세모가 지금 값이에요. 아래 버튼을 누르면 예상 변화를 먼저 보여주고, 확정해야 실행돼요.'],
   ['fishes', '물고기 관리', '모든 물고기를 한 줄씩 비교해요. 콤보박스로 정렬을 바꿔요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비마다 켜고 끄고 단계를 올려요.'],
   ['deco', '꾸미기', '수초는 품종을 고른 뒤 크기를 눌러 심어요. 같은 품종끼리 모여 심겨요. 어항에서 누르면 키, 위치, 층을 바꾸고 뺄 수 있어요.'],
@@ -508,7 +532,7 @@ function toast(m, undo) {
   if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.dataset.a = 'back'; d.append(b); }
   $('.f').append(d); tt = setTimeout(() => d.remove(), undo ? 5000 : 2000);
 }
-const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0 }, x); show(); };
+const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, plan: '' }, x); show(); };
 const pull = (id) => { for (const l of [S.bag, ...S.tanks.map((t) => t.fish)]) { const i = l.findIndex((f) => f.id === +id); if (i >= 0) return l.splice(i, 1)[0]; } };
 /* 지금 칸(수초 또는 장식품)에 해당하는 것: 어항에 놓인 것과 보관함에 있는 것 */
 const kind = (id) => (ITEM[id].plant ? 'plant' : 'item'), KN = { plant: ['수초', '포기'], item: ['장식품', '개'] };
@@ -539,7 +563,7 @@ function cluster(e, placed) {
 const full = (t) => t.fish.length >= cap(t) && (toast(`자리가 없어요. ${t.name}에는 ${cap(t)}마리까지 살 수 있어요`), true);
 const A = {
   home() { to('home'); }, hide() { to(U.v === 'hide' ? 'home' : 'hide'); }, menu() { U.menu = !U.menu; U.dd = ''; show(); }, open(v) { if (v === 'shop') A.tab('fish'); else to(v, { eq: '' }); },
-  dd(k) { if (U.v === 'deco') U.pick = null; U.dd = U.dd === k ? '' : k; show(); }, tank(i) { S.ti = +i; U.dd = ''; U.bub = 0; show(); }, tankgo(d) { A.tank((S.ti + +d + S.tanks.length) % S.tanks.length); }, sort(v) { U.sort = v; U.dd = ''; show(); },
+  dd(k) { if (U.v === 'deco') U.pick = null; U.dd = U.dd === k ? '' : k; show(); }, tank(i) { S.ti = +i; U.plan = ''; U.dd = ''; U.bub = 0; show(); }, tankgo(d) { A.tank((S.ti + +d + S.tanks.length) % S.tanks.length); }, sort(v) { U.sort = v; U.dd = ''; show(); },
   fish(id) { to('fish', { fish: +id }); }, equip(k) { to('equip', { eq: k }); },
   feed() {
     const t = T(); if (!t.fish.length) return toast('이 어항에는 물고기가 없어요'); if (!S.food) return toast('먹이가 없어요. 상점에서 살 수 있어요');
@@ -553,9 +577,11 @@ const A = {
     const over = f.full > R.over; S.food--; eat(f); if (over) t.waste++;
     show(); toast(over ? '남은 먹이가 가라앉아 물이 더러워져요' : `${F[f.k].name}에게 먹이를 줬어요. 배부름 ${Math.round(f.full)}`);
   },
-  change() { const t = T(); ['nh3', 'no2', 'no3'].forEach((k) => { t[k] *= 0.75; }); t.o2 = Math.min(9.5, t.o2 + 0.4); t.ph += (7 - t.ph) * 0.25; show(); toast('물을 25% 갈았어요'); },
-  bact() { if (!S.bacteria) return toast('박테리아제가 없어요. 상점에서 살 수 있어요'); S.bacteria--; T().nh3 *= 0.5; T().no2 *= 0.5; show(); toast('암모니아와 아질산이 반으로 줄었어요'); },
-  ph(d) { if (!S.phkit) return toast('pH 조절제가 없어요. 상점에서 살 수 있어요'); S.phkit--; T().ph = clamp(T().ph + d * 0.2, 5, 9); show(); toast(`pH 조절제 ${S.phkit}개 남음`); },
+  plan(k) { const P = PLAN[k]; if (P?.item && !S[P.item]) return toast(`${P.none} 없어요. 상점에서 살 수 있어요`); if (U.v !== 'water') to('water'); U.plan = U.plan === k ? '' : k; show(); },
+  apply() {
+    const P = PLAN[U.plan], t = T(); if (!P) return; const a = score(t); if (P.item) S[P.item]--; Object.assign(t, P.f(t)); U.plan = ''; show();
+    const b = score(t); toast(`${P.n} 완료. 수질 ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`}`);
+  },
   clean() { const t = T(); t.eq.filter.dirt = 8; show(); toast('여과기를 청소했어요. 내일부터 수질이 좋아져요'); },
   power(k) { const e = T().eq[k]; e.on = e.on ? 0 : 1; if (k === 'air') T().o2 = clamp(T().o2 + (e.on ? 0.9 : -0.9) * e.lv, 2, 9.5); show(); },
   temp(d) { if (!on(T().eq.heater)) return toast('히터가 꺼져 있어요'); T().temp = clamp(T().temp + +d, 18, 32); show(); }, light(m) { T().eq.light.mode = m; show(); }, up(k) { to('shop', { shop: 'equip', sel: k }); },
