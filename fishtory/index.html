@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.25</title>
+<title>피싱토리 와이어프레임 v0.26</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -136,12 +136,16 @@ h1{font-size:19px;margin:0 4px 10px}
 .tip{position:absolute;left:58px;right:14px;top:12px;max-height:246px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:7px 10px 9px;display:flex;flex-direction:column;gap:5px}.tip p{margin:0 0 6px;line-height:1.400}.tip h5{margin:0 0 4px;font-size:12px}.tc{display:grid;grid-template-columns:1.050fr 1fr;gap:14px;flex:1;min-height:0}.tc>.sc{border-left:1px solid var(--line);padding-left:12px}.tip .nt{color:var(--mut);font-size:11px}
 .tr{display:flex;align-items:center;gap:6px;padding:2px 0;border-bottom:1px solid #e3e9ee;line-height:1.200}.tr>span{flex:1}.tr>b:last-child:not([class]){width:26px;text-align:right}.tr small{color:var(--mut);font-size:10.500px}.tr.sum{border:0;font-weight:700}
 .tip .lb0,.tip .lb1,.tip .lb2{display:inline-block;padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.tip .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
+.bx{position:absolute;left:50px;right:50px;top:20px;bottom:20px;background:var(--pap);border:1px solid var(--ink);border-radius:10px;padding:8px 10px 6px;display:flex;flex-direction:column;gap:7px}.bt{display:flex;gap:3px;flex:1;justify-content:center}
+.slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;align-content:start}.slot,button.slot{height:43px;min-width:0;padding:0;border:1px solid var(--line);border-radius:6px;background:#eef2f5;display:grid;place-items:center;position:relative}button.slot{background:#fff;border-color:#7d8a96}button.slot svg.i{width:20px;height:20px}button.slot>svg{max-width:38px;max-height:32px}.slot i{position:absolute;right:3px;bottom:1px;font-style:normal;font-weight:700;font-size:10.500px;line-height:13px;padding:0 2px;border-radius:3px;background:#ffffffd9}
+.bn{font-size:11px;color:var(--mut);text-align:center}
+.bcard{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:256px;background:var(--pap);border:1px solid var(--ink);border-radius:10px;padding:8px 10px 10px;display:flex;flex-direction:column;gap:3px}.bcard .hd h3{flex:1}.bcard .bi{width:42px;height:32px;display:grid;place-items:center;background:#dfe8ef;border-radius:6px;overflow:hidden}.bcard .bi svg{max-width:38px;max-height:28px}.bcard small{color:var(--mut)}.bcard .acts{margin-top:7px}.bcard .acts button{min-height:31px;padding:0 2px}
 .wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.25 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.26 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -271,6 +275,7 @@ function nextDay(t) {
 
 /* ---------- 그림 ---------- */
 const IC = {
+  bottle: 'M9 3h6M10 3v4l-3 4v9.500h10V11l-3-4V3M7 14h10', tube: 'M8 4h8M9.500 4v13.500a2.500 2.500 0 0 0 5 0V4M9.500 11h5', filt: 'M6 4h12v9H6zM9 7h6M9 10h6M12 13v4M9.500 17h5v3h-5z', lamp: 'M3 6h18v4H3zM7 14l-1 3M12 14v3M17 14l1 3',
   tip: 'M12 3.500a8.500 8.500 0 1 0 .1 0M12 11v5.500M12 7.500v.1',
   tank: 'M4 5v14h16V5M4 9c2.700-2 5.300 2 8 0s5.300-2 8 0M9 14.500c1.500-2 4-2 5.500 0-1.500 2-4 2-5.500 0zM14.500 14.500l2-1.500v3z',
   sun: 'M12 8a4 4 0 1 0 .1 0M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400', cloud: 'M7 18a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 18z', rain: 'M7 14a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 14zM8 17l-1 4M12.500 17l-1 4M17 17l-1 4', snow: 'M7 14a4 4 0 0 1 0-8 5.500 5.500 0 0 1 10.500 1A3.500 3.500 0 0 1 17 14zM8 18v.1M12 20v.1M16 18v.1M10 22v.1M14 22v.1',
@@ -346,7 +351,7 @@ function scene(edit) {
 }
 
 /* ---------- 화면 ---------- */
-const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'plant', sp: '', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: '전체', dexk: 'fish', dexp: 'val', box: 'plant', rep: null, undo: null };
+const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'plant', sp: '', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: '전체', dexk: 'fish', dexp: 'val', box: 'all', bs: '', rep: null, undo: null };
 const B = (l, a, c = '', x = '') => `<button data-a="${a}" class="${c}" ${x}>${l}</button>`;
 const combo = (id, now, list, a, c = '') => `<div class="dd ${c}">${B(now + ' ▾', 'dd:' + id, '', `aria-expanded="${U.dd === id}"`)}${U.dd === id ? `<div>${list.map(([v, l]) => B(l, a + ':' + v, l === now ? 'on' : '')).join('')}</div>` : ''}</div>`;
 const tankCombo = (c) => { const x = S.tanks.length > 1 ? '' : 'disabled'; return `<div class="tk">${B(ic('back'), 'tankgo:-1', '', `aria-label="이전 어항" ${x}`)}${combo('tank', T().name, S.tanks.map((t, i) => [i, t.name]), 'tank', c)}${B(ic('next'), 'tankgo:1', '', `aria-label="다음 어항" ${x}`)}</div>`; };
@@ -379,7 +384,7 @@ const fishPop = () => {
   <div class="kv"><span>성장</span><b class="t${stopped(f) ? 2 : 0}">${growText(f)}</b></div>
   <div class="kv"><span>온도 ${s.temp.join('~')}°C</span>${V('fish.ph', () => `<span>pH ${s.ph}</span>`)}</div>
   <div class="t${m}" style="flex:1;overflow:auto"><b>${[f.full < R.hungry ? '배고파요' : '', ...is, ...hurts(f.k, T())].filter(Boolean).join(', ') || '편안하게 지내요'}</b></div>
-  <div class="acts">${S.tanks.map((t, i) => (i === S.ti ? '' : B(t.name + '로', `move:${f.id}:${i}`, issues(f.k, t).length ? '' : 'go'))).join('')}${B('가방으로', `move:${f.id}:bag`)}</div><div class="acts" style="margin-top:3px">${B(`먹이 주기 (${S.food})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('도감 보기', 'dexof:' + f.k)}</div></div>`;
+  <div class="acts">${S.tanks.map((t, i) => (i === S.ti ? '' : B(t.name + '로', `move:${f.id}:${i}`, issues(f.k, t).length ? '' : 'go'))).join('')}${B('보관함으로', `move:${f.id}:bag`)}</div><div class="acts" style="margin-top:3px">${B(`먹이 주기 (${S.food})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('도감 보기', 'dexof:' + f.k)}</div></div>`;
 };
 const gauge = (p, t, q) => { const g = range(p, t), x = (v) => clamp((v - p.lo) / (p.hi - p.lo) * 100, 0, 100); return `<div class="gz">${g.a > g.b ? '' : `<i style="left:${x(g.a)}%;width:${x(g.b) - x(g.a)}%"></i>`}${q ? `<u class="q" style="left:${x(q[p.k])}%"></u>` : ''}<u style="left:${x(t[p.k])}%"></u></div>`; };
 const safe = (p) => (p.a > p.b ? '범위 없음' : ['temp', 'ph'].includes(p.k) ? (p.a === p.b ? `${p.a}` : `${p.a}~${p.b}`) : p.a <= p.lo ? `${p.b} 이하` : `${p.a} 이상`);
@@ -432,12 +437,12 @@ function shop() {
     const pg = groups('plant').find(([id, n]) => id + '.' + n === U.sel) || (!S.bag.length && groups('plant')[0]), f = !pg && (S.bag.find((x) => x.id == U.sel) || S.bag[0]), pr = f && Math.round(F[f.k].price * 0.5 * f.health / 100);
     d = pg ? `<div class="pic">${dimg(pg[0], 40, pg[1])}</div><h4>${ITEM[pg[0]].n}</h4><small>${GN[pg[1]]} · 클수록 비싸게 팔려요</small><div class="kv"><span>보관함</span><b>${pg[2]}개</b></div>${B(`${Math.round(ITEM[pg[0]].p * [0.3, 0.5, 0.8][pg[1]])} G 팔기`, `sellp:${pg[0]}:${pg[1]}`, 'go')}` : f ? `<div class="pic">${pic(f.k, 60)}</div><h4>${F[f.k].name}</h4><small>건강할수록 비싸게 팔려요</small><div class="acts">${S.tanks.map((t, i) => B(t.name + '에', `put:${f.id}:${i}`, '', 'style="margin:4px 0"')).join('')}</div>${B(V('fish.price', () => pr + ' G ') + '팔기', 'sell:' + f.id, 'go')}` : '<small>팔 물고기가 없어요</small>';
   } else {
-    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic({ filter: 'care', heater: 'gear', air: 'all', light: 'moon', food: 'food', bacteria: 'heart', phkit: 'care' }[id]), n, k === 'equip' ? (T().eq[id] ? `Lv ${T().eq[id].lv}` : have(id) ? '보관 중' : '없음') : `${S[id]}개`)).join('');
+    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic(UI2[id]), n, k === 'equip' ? (T().eq[id] ? `Lv ${T().eq[id].lv}` : have(id) ? '보관 중' : '없음') : `${S[id]}개`)).join('');
     const x = L.find((y) => y[0] === U.sel) || L[0], e = k === 'equip' && T().eq[x[0]], max = e && e.lv >= 3;
     const info = k !== 'equip' ? `<div class="kv"><span>가진 개수</span><b>${S[x[0]]}</b></div>` : `<div class="kv"><span>${T().name}</span><b>${e ? `Lv ${e.lv}${max ? ' 최고' : ' → ' + (e.lv + 1)}` : '설치 안 됨'}</b></div><small>어항마다 1개만 설치할 수 있어요</small>`;
     d = `<h4>${x[1]}</h4><small>${x[2]}</small>${info}${k === 'equip' && !e && have(x[0]) ? B('꾸미기에서 넣기', 'tray:equip', 'go') : B(max ? '최고 단계' : `${x[3]} G ${e ? '올리기' : '사기'}`, 'buy:' + x[0], 'go', max ? 'disabled' : '')}`;
   }
-  return `<div class="pan">${rail(tabs, k)}<div class="con"><div class="hd"><h3>상점</h3>${k === 'equip' ? tankCombo('r') : `<span>가방 ${S.bag.length}마리</span>`}<b>${gold()}</b>${closeBtn()}</div><div class="split"><div class="items sc">${g}</div><div class="det">${d}</div></div></div></div>`;
+  return `<div class="pan">${rail(tabs, k)}<div class="con"><div class="hd"><h3>상점</h3>${k === 'equip' ? tankCombo('r') : `<span>보관함 ${S.bag.length}마리</span>`}<b>${gold()}</b>${closeBtn()}</div><div class="split"><div class="items sc">${g}</div><div class="det">${d}</div></div></div></div>`;
 }
 const dimg = (id, h, g = 1, real) => { const m = ITEM[id].plant ? [0.5, 0.85, 1][g] : 1, H = real ? 114 : Math.max(ITEM[id].h * m, 56 * m) + 8; return `<svg width="${h * 1.3}" height="${h}" viewBox="${-H * 0.65} ${4 - H} ${H * 1.3} ${H}" fill="none" stroke="#22303d" stroke-width="${H / 45}" aria-hidden="true">${ITEM[id].plant ? `<g transform="scale(${m})">${body(id, g)}</g>` : ITEM[id].d}</svg>`; };
 const own = (k, g) => S.own.filter((e) => e[0] === k && (g == null || e[1] === g)).length;
@@ -445,25 +450,35 @@ const own = (k, g) => S.own.filter((e) => e[0] === k && (g == null || e[1] === g
 const groups = (kd) => Object.keys(ITEM).filter((k) => kind(k) === kd).flatMap((k) => [0, 1, 2].map((g) => [k, g, own(k, g)])).filter((x) => x[2]);
 const stages = (k) => `<div class="stg">${GN.map((n, g) => `<div class="${S.pseen[k] && S.pseen[k].g >= g ? '' : 'no'}">${dimg(k, 26, g, 1)}<small>${n}</small></div>`).join('<i>›</i>')}</div>`;
 /* 보관함: 어항에서 뺀 것과 산 것을 모두 모아 본다 */
+/* 보관함: 칸에는 그림과 개수만. 누르면 상세 정보가 위에 뜬다 */
+const BT = [['all', '전체'], ['fish', '물고기'], ['plant', '수초'], ['item', '장식품'], ['equip', '장비'], ['use', '용품']];
+const UI2 = { food: 'food', bacteria: 'bottle', phkit: 'tube', filter: 'filt', heater: 'temp', air: 'o2', light: 'lamp' };
+function boxItems() { // [열쇠, 종류, 그림, 이름, 표시]
+  return [
+    ...S.bag.map((f) => ['fish.' + f.id, 'fish', pic(f.k, 34), F[f.k].name, '']),
+    ...['plant', 'item'].flatMap((k) => groups(k).map(([id, g, n]) => [`own.${id}.${g}`, k, dimg(id, 26, g), ITEM[id].n + (k === 'plant' ? ' ' + GN[g] : ''), n])),
+    ...S.gear.map((e, i) => ['gear.' + i, 'equip', ic(UI2[e.k]), EQ[e.k], 'Lv' + e.lv]),
+    ...GOODS.use.filter((y) => S[y[0]]).map((y) => ['use.' + y[0], 'use', ic(UI2[y[0]]), y[1], S[y[0]]]),
+  ];
+}
+function boxCard(x) {
+  const [t, id, g] = x[0].split('.'), kv = (a, b, c = '') => `<div class="kv"><span>${a}</span><b class="${c}">${b}</b></div>`, into = (a, no, l = '에 넣기') => S.tanks.map((k, i) => B(k.name + (no(k) || l), a + ':' + i, no(k) ? '' : 'go', no(k) ? 'disabled' : '')).join(''); let d = '', b = '';
+  if (t === 'fish') {
+    const f = S.bag.find((y) => y.id === +id);
+    d = V('fish.health', () => kv('건강', Math.round(f.health), 't' + hi(f.health))) + V('fish.full', () => kv('배부름', Math.round(f.full), 't' + fl(f.full))) + kv('성장', growText(f)) + kv('편한 온도', F[f.k].temp.join('~') + '°C') + S.tanks.map((k) => { const o = issues(f.k, k); return kv(k.name, o[0] || '잘 맞음', o.length ? 't1' : 't0'); }).join('');
+    b = into('put:' + f.id, (k) => (full(k) ? ' 가득 참' : '')) + B('팔기', 'tosell:' + f.id);
+  } else if (t === 'own') {
+    const pl = ITEM[id].plant; d = kv('개수', x[4] + (pl ? '포기' : '개')) + (pl ? kv('크기', GN[g]) + kv('필요한 빛', PL[id].light) + '<small>보관 중에는 자라지 않아요.</small>' : '<small>어항을 꾸미는 장식품이에요.</small>');
+    b = into(`usein:${id}:${g}`, () => '') + (pl ? B('팔기', `tosell:${id}.${g}`) : '');
+  } else if (t === 'gear') { d = kv('단계', x[4]) + '<small>어항마다 종류별로 1개만 설치할 수 있어요.</small>'; b = into('gearin', (k) => (k.eq[S.gear[+id].k] ? ' 설치됨' : ''), '에 설치'); }
+  else { d = kv('남은 개수', x[4] + '개') + `<small>${GOODS.use.find((y) => y[0] === id)[2]}</small>`; b = B('쓰러 가기', id === 'food' ? 'home' : 'open:water', 'go') + B('더 사기', 'find2:' + id); }
+  return `<button class="veil" data-a="bsel:" aria-label="상세 정보 닫기"></button><div class="bcard" role="dialog" aria-label="${x[3]}"><div class="hd"><span class="bi">${x[2]}</span><h3>${x[3]}</h3>${B(ic('close'), 'bsel:', 'x', 'aria-label="상세 정보 닫기"')}</div>${d}<div class="acts">${b}</div></div>`;
+}
 function boxView() {
-  const k = U.box, tabs = [['fish', 'fish', '물고기', 'box:fish'], ['plant', 'deco', '수초', 'box:plant'], ['item', 'all', '장식품', 'box:item'], ['equip', 'gear', '장비', 'box:equip'], ['use', 'food', '용품', 'box:use']];
-  const it = (id, p, n, s, sel) => B(`${p}<span>${n}</span><small>${s}</small>`, 'sel:' + id, sel ? 'sel' : ''), em = (t) => `<p style="grid-column:span 3;margin:8px 4px">${t}</p>`;
-  let g = '', d = '<small>고른 것이 없어요</small>', n = 0;
-  if (k === 'fish') {
-    n = S.bag.length; const f = S.bag.find((x) => x.id == U.sel) || S.bag[0]; g = S.bag.map((x) => it(x.id, pic(x.k, 30), F[x.k].name, '건강 ' + Math.round(x.health), x === f)).join('');
-    if (f) d = `<div class="pic">${pic(f.k, 60)}</div><h4>${F[f.k].name}</h4>${best(f.k)}<div class="acts" style="margin-top:auto">${S.tanks.map((t, i) => B(t.name + '에', `put:${f.id}:${i}`)).join('')}</div>${B('팔러 가기', 'tosell:' + f.id, '', 'style="margin-top:4px"')}`;
-  } else if (k === 'plant' || k === 'item') {
-    const L = groups(k), x = L.find(([a, b]) => a + '.' + b === U.sel) || L[0]; n = L.reduce((a, b) => a + b[2], 0);
-    g = L.map((y) => it(y[0] + '.' + y[1], dimg(y[0], 30, y[1]), ITEM[y[0]].n, k === 'plant' ? `${GN[y[1]]} ${y[2]}` : `${y[2]}개`, y === x)).join('');
-    if (x) d = `<div class="pic">${dimg(x[0], 32, x[1])}</div><h4>${ITEM[x[0]].n}</h4>${k === 'plant' ? `<small>${GN[x[1]]} 크기 그대로 보관돼요. 보관 중에는 자라지 않아요.</small>` : ''}<div class="kv"><span>개수</span><b>${x[2]}개</b></div>${B(`${T().name}에 넣기`, `use:${x[0]}:${x[1]}`, 'go')}${k === 'plant' ? B('팔러 가기', `tosell:${x[0]}.${x[1]}`, '', 'style="margin-top:4px"') : ''}`;
-  } else if (k === 'equip') {
-    n = S.gear.length; const e = S.gear[+U.sel] || S.gear[0]; g = S.gear.map((x, i) => it(i, ic({ filter: 'care', heater: 'gear', air: 'all', light: 'moon' }[x.k]), EQ[x.k], 'Lv ' + x.lv, x === e)).join('');
-    if (e) d = `<h4>${EQ[e.k]}</h4><small>어항마다 1개만 설치할 수 있어요</small>${S.tanks.map((t) => `<div class="kv"><span>${t.name}</span><b>${t.eq[e.k] ? '설치됨' : '비어 있음'}</b></div>`).join('')}${B('설치하러 가기', 'tray:equip', 'go')}`;
-  } else {
-    const x = GOODS.use.find((y) => y[0] === U.sel) || GOODS.use[0]; n = GOODS.use.reduce((a, y) => a + S[y[0]], 0);
-    g = GOODS.use.map(([id, nm]) => it(id, ic({ food: 'food', bacteria: 'heart', phkit: 'care' }[id]), nm, S[id] + '개', id === x[0])).join(''); d = `<h4>${x[1]}</h4><small>${x[2]}</small>${B('더 사기', 'find2:' + x[0], 'go')}`;
-  }
-  return `<div class="pan">${rail(tabs, k)}<div class="con"><div class="hd"><h3>보관함</h3><span>${n}개</span>${tankCombo('r')}${closeBtn()}</div><div class="split"><div class="items sc">${g || em('비어 있어요. 꾸미기에서 뺀 것과 상점에서 산 것이 여기에 모여요.')}</div><div class="det">${d}</div></div></div></div>`;
+  const all = boxItems(), L = all.filter((x) => U.box === 'all' || x[1] === U.box), sel = all.find((x) => x[0] === U.bs), blank = Math.max(24, Math.ceil(L.length / 8) * 8) - L.length;
+  return scene() + `<button class="veil" data-a="home" aria-label="보관함 닫기"></button><div class="bx" role="dialog" aria-label="보관함"><div class="hd"><h3>보관함</h3><div class="bt">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `aria-pressed="${U.box === k}"`)).join('')}</div>${closeBtn()}</div>
+  <div class="slots sc">${L.map((x) => B(`${x[2]}${x[4] === '' ? '' : `<i>${x[4]}</i>`}`, 'bsel:' + x[0], 'slot', `aria-label="${x[3]} ${x[4]}"`)).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
+  <div class="bn">${L.length ? '칸을 누르면 자세히 볼 수 있어요' : '비어 있어요. 산 것과 어항에서 뺀 것이 여기에 모여요'}</div></div>${sel ? boxCard(sel) : ''}`;
 }
 /* 수집 단계: 발견, 함께 살기, 7일 건강하게 */
 const stars = (k) => { const own = S.tanks.flatMap((t) => t.fish).filter((f) => f.k === k); return [S.seen[k], own.length, own.some((f) => f.days >= 7 && f.health >= 80)].map((x) => (x ? 1 : 0)); };
@@ -519,7 +534,7 @@ const VIEW = {
   deco: () => {
     const t = T(), k = U.tray, tab = [['plant', '수초'], ['item', '장식품'], ['fish', '물고기'], ['equip', '장비']];
     let L = '';
-    if (k === 'fish') L = S.bag.map((f) => { const n = issues(f.k, t).length; return B(`${pic(f.k, 22)}<span class="t${n ? 1 : 0}">${n ? '주의' : '잘 맞음'}</span>`, 'addf:' + f.id, 'chip', `aria-label="${F[f.k].name} 넣기"`); }).join('') || '<span>가방에 물고기가 없어요</span>';
+    if (k === 'fish') L = S.bag.map((f) => { const n = issues(f.k, t).length; return B(`${pic(f.k, 22)}<span class="t${n ? 1 : 0}">${n ? '주의' : '잘 맞음'}</span>`, 'addf:' + f.id, 'chip', `aria-label="${F[f.k].name} 넣기"`); }).join('') || '<span>보관함에 물고기가 없어요</span>';
     else if (k === 'equip') L = Object.keys(EQ).map((g) => { const n = S.gear.filter((x) => x.k === g).length; return B(`<span>${EQ[g]}</span><small>${t.eq[g] ? '설치됨' : n ? '넣기' : '없음'}</small>`, 'gear:' + g, 'chip' + (t.eq[g] ? ' on' : ''), `style="min-width:52px" ${t.eq[g] || n ? '' : 'disabled'}`); }).join('');
     else if (k === 'plant' && U.sp) L = `${B(ic('back'), 'sp:', '', 'aria-label="품종 목록으로"')}<div><b>${ITEM[U.sp].n}</b><br><small>어항 ${mine(k).length} · 보관 ${own(U.sp)}</small></div>` + groups('plant').filter(([id]) => id === U.sp).map(([id, g, n]) => B(`<span class="ct">${dimg(id, 16, g)}<b>${n}</b></span><span>${GN[g]}</span>`, `place:${id}:${g}`, 'chip', `aria-label="${ITEM[id].n} ${GN[g]} 심기"`)).join('');
     else if (k === 'plant') L = Object.keys(ITEM).filter((id) => ITEM[id].plant && (own(id) || t.deco.some((d) => d[0] === id))).map((id) => B(`<span class="ct">${dimg(id, 16)}<b>${own(id)}</b></span><span>${ITEM[id].n}</span>`, 'sp:' + id, 'chip' + (own(id) ? '' : ' none'), `aria-label="${ITEM[id].n}, 보관 ${own(id)}포기"`)).join('') || '<span>수초가 없어요. 상점에서 새싹을 살 수 있어요</span>';
@@ -548,7 +563,7 @@ const LIST = [
   ['fishes', '물고기 관리', '모든 물고기를 한 줄씩 비교해요. 콤보박스로 정렬을 바꿔요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비마다 켜고 끄고 단계를 올려요.'],
   ['deco', '꾸미기', '수초는 품종을 고른 뒤 크기를 눌러 심어요. 같은 품종끼리 모여 심겨요. 어항에서 누르면 키, 위치, 층을 바꾸고 뺄 수 있어요.'],
-  ['box', '보관함', '어항에서 뺀 것과 산 것이 모여요. 수초는 크기별로 나뉘고, 보관 중에는 자라지 않아요.'],
+  ['box', '보관함', '산 것과 어항에서 뺀 것이 모두 모여요. 칸에는 그림과 개수만 보이고, 누르면 상세 정보와 넣기 버튼이 떠요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여줘요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -569,7 +584,7 @@ function toast(m, undo) {
   if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.dataset.a = 'back'; d.append(b); }
   $('.f').append(d); tt = setTimeout(() => d.remove(), undo ? 5000 : 2000);
 }
-const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, plan: '', tip: '' }, x); show(); };
+const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, plan: '', tip: '', bs: '' }, x); show(); };
 const pull = (id) => { for (const l of [S.bag, ...S.tanks.map((t) => t.fish)]) { const i = l.findIndex((f) => f.id === +id); if (i >= 0) return l.splice(i, 1)[0]; } };
 /* 지금 칸(수초 또는 장식품)에 해당하는 것: 어항에 놓인 것과 보관함에 있는 것 */
 const kind = (id) => (ITEM[id].plant ? 'plant' : 'item'), KN = { plant: ['수초', '포기'], item: ['장식품', '개'] };
@@ -623,12 +638,12 @@ const A = {
   clean() { const t = T(); t.eq.filter.dirt = 8; show(); toast('여과기를 청소했어요. 내일부터 수질이 좋아져요'); },
   power(k) { const e = T().eq[k]; e.on = e.on ? 0 : 1; if (k === 'air') T().o2 = clamp(T().o2 + (e.on ? 0.9 : -0.9) * e.lv, 2, 9.5); show(); },
   temp(d) { if (!on(T().eq.heater)) return toast('히터가 꺼져 있어요'); T().temp = clamp(T().temp + +d, 18, 32); show(); }, light(m) { T().eq.light.mode = m; show(); }, up(k) { to('shop', { shop: 'equip', sel: k }); },
-  move(id, i) { if (i !== 'bag' && full(S.tanks[i])) return; const f = pull(id); if (i === 'bag') { S.bag.push(f); to('home'); toast(`${F[f.k].name}, 가방으로 옮겼어요`); } else A.arrive(f, i); },
+  move(id, i) { if (i !== 'bag' && full(S.tanks[i])) return; const f = pull(id); if (i === 'bag') { S.bag.push(f); to('home'); toast(`${F[f.k].name}, 보관함으로 옮겼어요`); } else A.arrive(f, i); },
   put(id, i) { if (full(S.tanks[i])) return; A.arrive(pull(id), i); }, arrive(f, i) { S.tanks[i].fish.push(f); f.stress = Math.min(f.stress, 25); S.ti = +i; to('home'); toast(`${F[f.k].name}, ${T().name}에 도착했어요`); },
   tab(k) { to('shop', { shop: k, sel: { fish: 'neon', equip: 'filter', deco: 'val', use: 'food', sell: S.bag[0]?.id ?? '' }[k] }); }, sel(k) { U.sel = k; show(); },
   buy(k) {
     let m = '샀어요';
-    if (F[k]) { S.bag.push(mk(k, 1)); m = `${F[k].name}, 가방에 넣었어요${S.seen[k] ? '' : '. 도감에 새로 등록!'}`; S.seen[k] = 1; } else if (ITEM[k]) { S.own.push([k, ITEM[k].plant ? 0 : 1, 0]); if (ITEM[k].plant) meet(k, 0); m = `${ITEM[k].n}을 샀어요`.replace(/([가-힣])을 /, (_, c) => c + ((c.charCodeAt(0) - 44032) % 28 ? '을 ' : '를 ')); }
+    if (F[k]) { S.bag.push(mk(k, 1)); m = `${F[k].name}, 보관함에 넣었어요${S.seen[k] ? '' : '. 도감에 새로 등록!'}`; S.seen[k] = 1; } else if (ITEM[k]) { S.own.push([k, ITEM[k].plant ? 0 : 1, 0]); if (ITEM[k].plant) meet(k, 0); m = `${ITEM[k].n}을 샀어요`.replace(/([가-힣])을 /, (_, c) => c + ((c.charCodeAt(0) - 44032) % 28 ? '을 ' : '를 ')); }
     else if (EQ[k]) { if (T().eq[k]) { T().eq[k].lv++; m = '장비 단계를 올렸어요'; } else { S.gear.push({ k, lv: 1, on: 1, dirt: 0, mode: '밝게' }); m = `${EQ[k]}, 보관함에 넣었어요`; } } else S[k] += k === 'food' ? 5 : 1; show(); toast(m);
   },
   sell(id) { const f = pull(id); U.sel = S.bag[0]?.id; show(); toast(`${F[f.k].name}, 팔았어요`); },
@@ -642,7 +657,7 @@ const A = {
   pick(t, v) { U.pick = t && !(U.pick && U.pick[0] === t && U.pick[1] == v) ? [t, v] : null; show(); },
   sp(k) { U.sp = k; U.pick = null; show(); },
   place(k, g) { const e = fetchOwn(k, g); if (!e) return; if (U.sp === k) { T().deco.push(cluster(e, T().deco)); show(); return toast(`${ITEM[k].n}, 심었어요. 더 누르면 옆에 이어서 심어요`); } T().deco.push([k, 110 + Math.random() * 180, 245, e[1], e[2], e[3]]); U.pick = ['deco', T().deco.length - 1]; show(); toast(`${ITEM[k].n}, 중경에 놓았어요`); },
-  use(k, g) { A.deco(kind(k)); A.place(k, g); }, box(k) { to('box', { box: k, sel: '' }); }, tosell(id) { to('shop', { shop: 'sell', sel: id }); }, find2(k) { to('shop', { shop: ITEM[k] ? 'deco' : 'use', sel: k }); },
+  use(k, g) { A.deco(kind(k)); A.place(k, g); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = k; show(); }, usein(k, g, i) { S.ti = +i; A.use(k, g); }, gearin(i) { S.ti = +i; A.deco('equip'); }, tosell(id) { to('shop', { shop: 'sell', sel: id }); }, find2(k) { to('shop', { shop: ITEM[k] ? 'deco' : 'use', sel: k }); },
   /* 키 고정: 지금보다 짧게 고르면 바로 잘라 맞춘다. 무성한 것을 자르면 새싹 1개를 얻는다 */
   cutTo(d, n) { const big = d[3] === 2; d[5] = n; if (d[3] <= n) return 0; d[3] = n; d[4] = 0; if (!big) return 0; S.own.push([d[0], 0, 0]); S.pseen[d[0]].cut = 1; return 1; },
   limit(n) {
@@ -680,7 +695,7 @@ const A = {
   takeout() {
     if (!U.pick) return; const [t, v] = U.pick; U.pick = null;
     if (t === 'gear') return A.gear(v); let m;
-    if (t === 'fish') { const f = pull(v); S.bag.push(f); m = `${F[f.k].name}, 가방으로 옮겼어요`; } else { const [d] = T().deco.splice(v, 1); store(d); m = `${ITEM[d[0]].n}, 크기 그대로 보관함에 넣었어요`; } show(); toast(m);
+    if (t === 'fish') { const f = pull(v); S.bag.push(f); m = `${F[f.k].name}, 보관함으로 옮겼어요`; } else { const [d] = T().deco.splice(v, 1); store(d); m = `${ITEM[d[0]].n}, 크기 그대로 보관함에 넣었어요`; } show(); toast(m);
   },
   sleep() {
     const b = { ...T() }, h = T().fish.reduce((s, f) => s + f.health, 0); const ups = S.tanks.map(nextDay)[S.ti]; S.day++; const t = T(), n = t.fish.length, dh = n ? (t.fish.reduce((s, f) => s + f.health, 0) - h) / n : 0;
@@ -772,7 +787,7 @@ document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { openV(o.dataset.open); scrollTo(0, 0); return; }
   const b = e.target.closest('#box [data-a]'); if (b && !b.disabled && !e.target.closest('.deco')) { if (U.dd && b.dataset.a === 'wave') { U.dd = ''; show(); } else if (b.dataset.a === 'wave') wave(e); else if (!(e.detail && b.matches('.sw[data-a^="bub:"]'))) run(b); }
 });
-addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && U.v === 'deco' && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
+addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && U.v === 'deco' && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && U.bs) A.bsel(''); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
 function size() {
   const f = $('.f'); if (!big) { box.style.cssText = ''; const k = box.clientWidth / 480; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`; return; }
   const w = innerWidth, h = innerHeight, turn = h > w, k = Math.min((turn ? h : w) / 480, (turn ? w : h) / 270); box.style.width = 480 * k + 'px'; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`;
