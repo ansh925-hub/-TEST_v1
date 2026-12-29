@@ -48,5 +48,6 @@
   {"key": "plants.ph", "name": "수초에 맞는 pH", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "plants.sci", "name": "수초 학명", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "plants.src", "name": "수초 정보 출처", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
-  {"key": "tanks.gh", "name": "어항 경도", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
+  {"key": "tanks.gh", "name": "어항 경도", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "tanks.hist", "name": "최근 7일 기록", "where": "수질 설명", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
 ]
