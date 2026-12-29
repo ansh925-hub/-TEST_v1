@@ -1,82 +1,82 @@
 {
-  "generatedAt": "2026-12-29T04:09:26.353Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:43:41.349Z",
+  "date": "2026-12-30",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "city": "서울",
-        "temperature": 1.4,
+        "temperature": -2,
         "condition": "맑음",
-        "max": 2.7,
-        "min": -6.3,
+        "max": 4.8,
+        "min": -4.9,
         "precipitationChance": 2
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "city": "서울",
-        "pm10": 18.9,
-        "pm10Grade": "좋음",
-        "pm25": 14.3,
-        "pm25Grade": "좋음"
+        "pm10": 55.5,
+        "pm10Grade": "보통",
+        "pm25": 48.9,
+        "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
-        "baseDate": "2026-12-28",
+        "baseDate": "2026-12-29",
         "rates": {
           "USD": {
             "unit": 1,
-            "krw": 1339.4
+            "krw": 1331.27
           },
           "JPY": {
             "unit": 100,
-            "krw": 823.89
+            "krw": 817.78
           },
           "EUR": {
             "unit": 1,
-            "krw": 1430.08
+            "krw": 1419.4
           },
           "CNY": {
             "unit": 1,
-            "krw": 200.42
+            "krw": 199.51
           }
         }
       }
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7418.97,
-            "previousClose": 7430.93,
-            "change": -11.96,
-            "changePct": -0.16,
-            "date": "2026-12-28",
-            "asOf": "2026-12-28T21:36:52.000Z",
-            "closed": true,
+            "price": 7401.84,
+            "previousClose": 7418.97,
+            "change": -17.13,
+            "changePct": -0.23,
+            "date": "2026-12-29",
+            "asOf": "2026-12-29T15:43:39.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27924.63,
-            "previousClose": 28003.51,
-            "change": -78.88,
-            "changePct": -0.28,
-            "date": "2026-12-28",
-            "asOf": "2026-12-28T22:15:59.000Z",
-            "closed": true,
+            "price": 27910.55,
+            "previousClose": 27924.63,
+            "change": -14.08,
+            "changePct": -0.05,
+            "date": "2026-12-29",
+            "asOf": "2026-12-29T15:43:34.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5217.77,
-            "previousClose": 5139.09,
-            "change": 78.68,
-            "changePct": 1.53,
-            "date": "2026-12-29",
-            "asOf": "2026-12-29T03:49:20.000Z",
-            "closed": false,
+            "price": 5139.09,
+            "previousClose": 5246.43,
+            "change": -107.34,
+            "changePct": -2.05,
+            "date": "2026-12-28",
+            "asOf": "2026-12-29T11:05:40.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 753.55,
-            "previousClose": 737.7,
-            "change": 15.85,
-            "changePct": 2.15,
-            "date": "2026-12-29",
-            "asOf": "2026-12-29T03:49:20.000Z",
-            "closed": false,
+            "price": 737.7,
+            "previousClose": 737.23,
+            "change": 0.47,
+            "changePct": 0.06,
+            "date": "2026-12-28",
+            "asOf": "2026-12-29T11:05:40.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "items": [
           {
-            "title": "'사망설' 임옥서, 자택서 숨진 채 발견..향년 33세 [Oh!차이나]",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGhlZV9NSHVvM2Y4akpaR3VJd3FOM1F0NVkwUnlKdThHVDlickxDaDY0eVZzTjM4NG1Bb3d2bk0wdUIxUjhVREhGREpHQ2t6WWhILWtYUXNRVzVyb1M4M3hwYVNvc183RTUySlZRWVFJVlFySnFSYmNQeEpZWkhoRVY0R1dfQzZ2MUFFMGVLeG1PaGfSAacBQVVfeXFMTnJtSFEwa1BuVExDaHhNQUlxOUJDUWFZMEw5WklEZlpMRnR2RmpDUFdmdE0yM3BkMzgtUjFESG85SzlnLXRLMy1kYXV1UmtYUmFTRERjQ0VzRk8zSERGS0dYV3RpaVR6VjZocm1aM05pLWZPbmlrcGw5OGJLWnhpZk1oYlFuWWtWejBzdlRzMlI2MWZXTTh2NG05Umk0cnVuQm1qYmhwU2M?oc=5",
-            "source": "Chosunbiz",
-            "publishedAt": "2026-12-29T03:11:15.000Z"
+            "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-29T14:14:00.000Z"
           },
           {
-            "title": "친청계, 김민석 징계 기각에 \"납득 불가\"‥\"형평성 맞나\"",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzd2lPTnlZZlV2VXU0VkdzYTM4cmtrdlM0dXhxakJ0Y3FkY2pTOFlVczY4WTZxcmF4WXZ2eXdxckZ5X0R3OXVraHM0MURwY1VTS0RHOUhaYzFCNXZPa3ZjcUphV2NyTk5yV1BKMFFNQzYzeHBzYjVjd3J30gF6QVVfeXFMTzBMUFVDUHFhZEp1T0pIb3Fkb3BKUW8zUEhOQjhaeE1BNnN5SUNmMHN4TEtZR20zRGFCSTN6bXMwakh1c0tnNEtnMDFwUTgxcWtISWhLSTdUZ2xpYS1aV1VIejlDUTMwaE8xWE82blJvZXVDS1NpQXdLTXc?oc=5",
-            "source": "MBC 뉴스",
-            "publishedAt": "2026-12-29T02:37:36.000Z"
+            "title": "핀란드, 네덜란드서 대드론 레이더 시스템 도입… \"모든 현대적 공중 위협에 대응\"",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBYl9ncnZJdFA1UjZWSERkLV84cm9HX243Y2dLVzV3UGNuamcyWHZVWUNhV3RKSWhISlp6Qmc5M24wWFpTVnRCLW5McXpuS3ZmbDlQU1VjRzhkWWxT?oc=5",
+            "source": "뉴스핌",
+            "publishedAt": "2026-12-29T14:10:00.000Z"
           },
           {
-            "title": "김연경, ‘MBC 방송연예대상’ 수상할까…‘신인감독2’ 시청률+화제성 싹쓸이",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUI4U0lQTHRUVVFaOGtFcU92dk1jZWNRX3hvcUl6NHlXemNzZnB4UVBxUEprZi15Y19naTU5SUl6ZEU2YnlSNlVaNE1GeWVmZkU0MDV4aVc2dGJKdzloYkUxR0NUMS1EMDBEdW1mMzFyNHd2U1dqZWVlVmRoWnJHVjBVOWhqZDN5U0M2NHVhaw?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2026-12-29T02:24:00.000Z"
+            "title": "‘레임덕 위기’ 트럼프의 도박…쿠바 공습으로 정치적 반전 시도",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTX3pBRnU0Sjh2US16eFNMSFZMbnpxODJyVFE0TnpRb0J1LWw5OEppWnFGOWpXdTRTLTAxSVlZM2wxZVVmc1BzWG1DTHplM2FSTjlGVm5ReDUyc0F0Y0hOTl9manJmYjl3a2VOT0Rhaw?oc=5",
+            "source": "한겨레",
+            "publishedAt": "2026-12-29T13:12:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-29T04:09:26.353Z",
+      "updatedAt": "2026-12-29T15:43:41.349Z",
       "data": {
         "items": [
           {
-            "title": "Why has the US struck Cuba and what do we know so far?",
-            "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "title": "One dead and five injured after California Sikh temple shooting",
+            "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T02:58:07.000Z"
+            "publishedAt": "2026-12-29T14:27:41.000Z"
           },
           {
-            "title": "How Canada is turning its cultural hits into a soft power play",
-            "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+            "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+            "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T00:08:40.000Z"
+            "publishedAt": "2026-12-29T13:52:30.000Z"
           },
           {
-            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-            "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+            "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+            "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T00:02:30.000Z"
+            "publishedAt": "2026-12-29T11:22:35.000Z"
           }
         ]
       }
