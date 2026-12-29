@@ -222,3 +222,9 @@ v0.44에서 수초를 누르면 꾸미기로 넘어가던 것을 바꿨다. 보�
 - Story of Seasons 편집 모드: https://www.storyofseasons.com/sos/farm4.html
 - Animal Crossing New Horizons 꾸미기: Gamer Guides의 "Your Island" 공략 (자동 검사가 막혀 주소는 적지 않음)
 - Game UI design tips: https://gamedeveloper.com/design/game-ui-design
+
+## 물고기를 얻는 곳 (v0.46)
+
+- 결정: 물고기는 낚시로 얻는 것이 중심이고, 상점은 용품을 사는 곳이 중심이다.
+- 결정: 보관함이 비어 있을 때 나오던 안내 글과 '상점 가기' 버튼을 뺐다.
+- 미정: 상점의 물고기 탭과 도감의 '상점에서 보기'를 낚시에 맞춰 어떻게 바꿀지.
