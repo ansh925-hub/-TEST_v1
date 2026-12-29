@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.43</title>
+<title>피싱토리 와이어프레임 v0.44</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -169,7 +169,7 @@ h1{font-size:19px;margin:0 4px 10px}
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.43 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.44 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -704,7 +704,7 @@ const LIST = [
   ['fishes', '물고기 관리', '왼쪽에서 종을 고르면 오른쪽에 상세가 나와요. 전체일 때 막대는 그중 가장 나쁜 값이고, 좌우 화살표로 한 마리씩 볼 수 있어요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비를 켜고 끄고, 해제하면 보관함으로 가요. 보관함에 같은 장비가 있으면 바꿔 끼울 수 있어요.'],
   ['deco', '꾸미기', ''],
-  ['box', '보관함', '누르면 지금 보이는 어항에 바로 들어가고 5초 안에 되돌릴 수 있어요. 물이 괜찮으면 용품은 쓰이지 않아요. 길게 누르면 궁합, 상태, 팔기가 나와요. 느낌표는 이 어항과 안 맞는 물고기, 왼쪽 위 점은 크기예요. 수초와 장식품의 위치는 꾸미기에서 바꿔요.'],
+  ['box', '보관함', '물고기, 장비, 용품은 누르면 지금 보이는 어항에 바로 반영되고 5초 안에 되돌릴 수 있어요. 수초와 장식품은 누르면 놓인 채로 꾸미기가 열려서 바로 옮길 수 있고, 완료를 누르면 보관함으로 돌아와요. 물이 괜찮으면 용품은 쓰이지 않아요. 길게 누르면 궁합, 상태, 팔기가 나와요. 느낌표는 이 어항과 안 맞는 물고기, 왼쪽 위 점은 크기예요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여주고, 산 것은 보관하거나 그 자리에서 바로 넣고 배치할 수 있어요. 수량을 바꾸면 어항 궁합을 다시 계산해요. 보관함 버튼을 누르면 가진 것이 옆에 떠요. 사고팔고 옮긴 것은 5초 안에 되돌릴 수 있어요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -850,25 +850,20 @@ const A = {
     const [ty, id, g] = key.split('.'); if (ty === 'fish') return A.addf(bagOf(id, g)[0].id); if (ty === 'gear') { const k = S.gear[+id].k; if (T().eq[k]) { step(); const m = A.fitGear(k, S.gear[+id]); U.pick = ['gear', k]; show(); return toast(m); } return A.gear(k); }
     A.place(id, g); if (x == null) return; const d = T().deco.at(-1); d[1] = clamp(x, 30, 450); d[2] = clamp(y, YMIN, YMAX); show(); toast(`${ITEM[id].n}, ${LAYER[layer(d[2])][0]}에 놓았어요`);
   },
-  use(k, g) { A.deco(); A.place(k, g); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = k; U.bm = k ? 1 : 0; show(); const b = $('.slot.sel'), g = $('.slots'); if (b) g.scrollTop = clamp(g.scrollTop, b.offsetTop - g.offsetTop + b.offsetHeight - g.clientHeight + 2, b.offsetTop - g.offsetTop); }, bmore() { U.bm = U.bm ? 0 : 1; show(); },
+  use(k, g) { A.deco(); A.place(k, g); const d = T().deco.at(-1); if (d[1] < 96) { d[1] = 96 + Math.random() * 24; show(); } $(`.deco[data-i="${T().deco.length - 1}"]`)?.classList.add('pop'); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = k; U.bm = k ? 1 : 0; show(); const b = $('.slot.sel'), g = $('.slots'); if (b) g.scrollTop = clamp(g.scrollTop, b.offsetTop - g.offsetTop + b.offsetHeight - g.clientHeight + 2, b.offsetTop - g.offsetTop); }, bmore() { U.bm = U.bm ? 0 : 1; show(); },
   /* 보관함에서 용품 바로 쓰기. 5초 안에 되돌릴 수 있다 */
   quick(k) { const P = PLAN[k], t = T(); if (!S[P.item]) return; const s0 = snap(), a = score(t); S[P.item]--; Object.assign(t, P.f(t)); show(); const b = score(t); trade(s0, `${P.n}, 썼어요. ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`} · ${cause(t)[0]}`); },
   /* 보관함에서 하나 꺼내 지금 보이는 어항에 넣는다. 수초와 장식품은 꾸미기 화면으로 이어진다 */
-  /* 보관함 원터치: 누르면 지금 보이는 어항에 바로 반영하고, 5초 안에 되돌릴 수 있다 */
+  /* 보관함 원터치: 물고기, 장비, 용품은 지금 보이는 어항에 바로 반영하고 5초 안에 되돌릴 수 있다 */
   tap(key) {
-    const [ty, id, g] = key.split('.'), t = T(); U.bm = 0;
+    const [ty, id, g] = key.split('.'), t = T(); U.bm = 0; if (ty === 'own') return A.use(id, +g); // 수초와 장식품은 자리가 중요해서, 놓인 채로 꾸미기를 연다
     if (ty === 'use') {
       if (id === 'food') return avg(t) > R.over ? toast('지금은 배가 불러요') : A.feed();
       const k = useFor(id, t); return k ? A.quick(k) : toast(`${GOODS.use.find((y) => y[0] === id)[1]}, 지금은 필요 없어요`);
     }
     const s0 = snap(); let m = '', q = '';
     if (ty === 'fish') { if (full(t, id)) return; const f = bagOf(id, g)[0], w = issues(id, t)[0]; A.enter([f.id], S.ti); pos[f.id] = { x: 60 + Math.random() * 150, y: HB[id][0], d: 1 }; m = `${F[id].name}, 넣었어요${w ? '. ' + w : ''}`; q = `.sw[data-id="${f.id}"]`; }
-    else if (ty === 'own') {
-      /* 보관함에 가리지 않는 왼쪽에서 빈자리를 찾는다 */
-      const e = fetchOwn(id, g), d = cluster(e, t.deco); if (!ITEM[id].plant) d[2] = 245;
-      if (d[1] > 235 || d[1] < 45) { let far = -1; for (let i = 0; i < 24; i++) { const x = 45 + Math.random() * 190, n = Math.min(...t.deco.map((o) => Math.abs(o[1] - x) + (layer(o[2]) === layer(d[2]) ? 0 : 25)), 999); if (n > far) { far = n; d[1] = x; } } }
-      t.deco.push(d); m = `${ITEM[id].n}, ${LAYER[layer(d[2])][0]}에 ${ITEM[id].plant ? '심었어요' : '놓았어요'}`; q = `.deco[data-i="${t.deco.length - 1}"]`;
-    } else { const e = S.gear[+id]; if (t.eq[e.k] && t.eq[e.k].lv >= e.lv) return toast(`${EQ[e.k]}, 이미 설치되어 있어요`); m = A.fitGear(e.k, e); }
+    else { const e = S.gear[+id]; if (t.eq[e.k] && t.eq[e.k].lv >= e.lv) return toast(`${EQ[e.k]}, 이미 설치되어 있어요`); m = A.fitGear(e.k, e); }
     show(); if (q) $(q)?.classList.add('pop'); trade(s0, m);
   },
   bput() {
