@@ -7,6 +7,7 @@
 | 파일 | 하는 일 |
 |---|---|
 | [index.html](index.html) | 하드모드 와이어프레임. 파일 하나만 보내도 열립니다 |
+| [PERSONA.md](PERSONA.md) | 퍼소나와 주요 과업 목록 (가설) |
 | [FISH_ACTIONS.md](FISH_ACTIONS.md) | 물고기 액션 정리 |
 | [flow-v0.6.html](flow-v0.6.html) | 사고팔기와 옮기기까지 눌러 보는 예전 시안 (참고용) |
 | [HIDDEN.md](HIDDEN.md) | 고객 화면에서 숨긴 정보와 숨길 후보 목록 (자동 생성) |
