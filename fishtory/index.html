@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.41</title>
+<title>피싱토리 와이어프레임 v0.42</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -153,14 +153,14 @@ h1{font-size:19px;margin:0 4px 10px}
 .fr.fh{height:16px!important;margin:0;font-size:11px;letter-spacing:-.4px}.fr.sub{height:24px;background:#f1f4f7!important;margin-left:0}.fr.sub b{font-size:11px}
 .wk{border-bottom:1px solid var(--line);padding-bottom:4px}.wk .kv{font-size:11px}.wk .kv span{color:var(--mut)}.wk svg{display:block;width:100%;height:auto}.wk text{font-size:9.500px;text-anchor:middle;stroke:none}.low p{margin-bottom:3px;line-height:1.300;letter-spacing:-.2px}.low .tr{padding:1px 0}.low .tr small{line-height:1.1}.tr{display:flex;align-items:center;gap:6px;padding:2px 0;border-bottom:1px solid #e3e9ee;line-height:1.200}.tr>span{flex:1}.tr>b:last-child:not([class]){width:26px;text-align:right}.tr small{color:var(--mut);font-size:10.500px}.tc.wide{grid-template-columns:.8fr 1fr}.tr .n{font-weight:500;color:var(--mut);font-size:11px}.tr.sm1{gap:4px;padding:2px 0;font-size:11px}.tr.sm1>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.3px}.tr.sm1 small{white-space:nowrap}.tr.tot{border:0;font-weight:700}
 .tip .lb0,.tip .lb1,.tip .lb2{display:inline-block;padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.tip .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
-.stat.bs{left:5px}.bx{position:absolute;right:5px;top:5px;bottom:5px;width:176px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:6px 8px 7px;display:flex;flex-direction:column;gap:5px}.bx .hd{gap:4px}.bx .hd h3{flex:1;white-space:nowrap}
+.stat.bs{left:5px}.bx{position:absolute;right:5px;top:5px;bottom:5px;width:212px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:6px 8px 7px;display:flex;flex-direction:column;gap:5px}.bx .hd{gap:4px}.bx .hd h3{flex:1;white-space:nowrap}
 .bt{display:flex;border-bottom:1px solid var(--line);margin:0 -2px}.bt button{flex:auto;min-width:0;min-height:23px;padding:0 1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mut);font-size:10.500px;letter-spacing:-.3px;margin-bottom:-1px}.bt button.on{background:none;color:var(--ink);border-bottom-color:var(--ink);font-weight:700}.bt button::after{inset:-3px 0!important}
-.slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;align-content:start}.slot,button.slot{height:35px;min-width:0;padding:0;border:1px solid var(--line);border-radius:5px;background:#eef2f5;display:grid;place-items:center;position:relative}button.slot{background:#fff;border-color:#7d8a96}button.slot.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1.500px var(--ink)}button.slot::after{inset:-1px!important}button.slot svg.i{width:17px;height:17px}button.slot>svg{max-width:33px;max-height:26px}
-.slot i{position:absolute;right:2px;bottom:0;font-style:normal;font-weight:700;font-size:10px;line-height:12px;padding:0 1px;border-radius:3px;background:#ffffffd9}.slot em{position:absolute;left:3px;top:3px;display:flex;gap:1.500px}.slot em u{width:3.500px;height:3.500px;border-radius:50%;background:var(--ink)}
-.bcard{position:absolute;right:189px;width:172px;background:var(--pap);border:1px solid var(--ink);border-radius:8px;padding:5px 10px 7px;display:flex;flex-direction:column;gap:1px}.bcard::after{content:"";position:absolute;right:-6px;top:var(--y);width:9px;height:9px;margin-top:-5px;background:var(--pap);border:solid var(--ink);border-width:1px 1px 0 0;transform:rotate(45deg)}.bcard .hd{gap:5px}.bcard .hd h3{flex:1;line-height:1.200}
-.bcard .hd h3{font-size:14px}.bcard .hd .x{border-color:transparent;background:none}.bcard section{border-top:1px solid var(--line);padding:4px 0 5px}.bcard h4{margin:0 0 2px;font-size:10.500px;font-weight:600;color:var(--mut);display:flex;justify-content:space-between;align-items:center;line-height:15px}.bcard p{margin:0;font-size:12px;line-height:1.350;white-space:nowrap;letter-spacing:-.4px}
-.bcard .cr{display:grid;grid-template-columns:52px 1fr;font-size:12px;line-height:1.500;white-space:nowrap;letter-spacing:-.2px}.bcard .cr span{color:var(--mut)}.bcard .cr b{font-weight:600}.bcard h4 b{padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.bcard h4 .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
-.ba{display:flex;justify-content:flex-end;gap:5px;border-top:1px solid var(--line);padding-top:6px}.ba button{min-height:22px;padding:0 11px}.bx~.toast{left:150px;max-width:290px;top:auto;bottom:8px}
+.slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;align-content:start}.slot,button.slot{height:42px;min-width:0;padding:0;border:1px solid var(--line);border-radius:5px;background:#eef2f5;display:grid;place-items:center;position:relative}button.slot{background:#fff;border-color:#7d8a96}button.slot.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1.500px var(--ink)}button.slot::after{inset:-1px!important}button.slot svg.i{width:17px;height:17px;margin-top:4px}button.slot>svg{max-width:33px;max-height:24px}button.slot{grid-template-rows:1fr 12px;padding:3px 0 1px!important;font-weight:400}button.slot>span{font-size:9px;line-height:11px;letter-spacing:-.9px;white-space:nowrap}button.slot.sel{background:#e3eaf0}button.slot.sel i{background:var(--ink);color:#fff}
+.slot i:not(.i){position:absolute;right:2px;top:2px;font-style:normal;font-weight:700;font-size:10px;line-height:12px;padding:0 2.500px;border-radius:3px;background:#e8edf1}.slot em{position:absolute;left:3px;top:3px;display:flex;gap:1.500px}.slot em u{width:3.500px;height:3.500px;border-radius:50%;background:var(--ink)}
+.bd2{border-top:1px solid var(--line);margin:0 -2px;padding:4px 2px 0;display:flex;flex-direction:column;gap:3px}.bn{display:flex;align-items:center;gap:3px;white-space:nowrap}.bn>b{font-size:13px;letter-spacing:-.8px}.bn small{font-size:10.500px;color:var(--mut)}.bn span{margin-left:auto;font-size:10.500px;color:var(--mut);letter-spacing:-.7px}.f .bn button{min-height:20px;padding:0 5px;font-size:10.500px;border-color:transparent;background:#e8edf1;letter-spacing:-.4px}.bl{font-size:11.500px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.4px}
+.bd2.op{position:absolute;left:0;right:0;bottom:0;margin:0;padding:6px 10px 7px;background:var(--pap);border-top:1px solid var(--ink);border-radius:0 0 8px 8px;max-height:200px}.bs2{overflow:auto;min-height:0}.bs2 section{border-top:1px solid var(--line);padding:3px 0 4px}.bs2 h4{margin:0 0 1px;font-size:10.500px;font-weight:600;color:var(--mut);display:flex;justify-content:space-between;align-items:center;line-height:15px}.bs2 p{margin:0;font-size:12px;line-height:1.350;letter-spacing:-.4px}.bs2 .cr{display:grid;grid-template-columns:52px 1fr;font-size:12px;line-height:1.500;white-space:nowrap;letter-spacing:-.2px}.bs2 .cr span{color:var(--mut)}.bs2 .cr b{font-weight:600}.bs2 h4 b{padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.bs2 h4 .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
+.bd2 .ba{border:0;padding:0}.bd2 .ba button{flex:1;min-height:25px;padding:0 4px;letter-spacing:-.4px}.bd2 .ba .go{flex:2}
+.ba{display:flex;justify-content:flex-end;gap:5px;border-top:1px solid var(--line);padding-top:6px}.ba button{min-height:22px;padding:0 11px}.bx~.toast{left:130px;max-width:246px;top:auto;bottom:8px}
 .lbs{padding:0 4px;border-radius:3px;font-size:10px;line-height:14px;align-self:center}.wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
 .sum~.toast{left:140px;max-width:262px}.sum{position:absolute;right:5px;top:42px;width:200px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:5px 8px 6px;display:flex;flex-direction:column;gap:2px}.sum .hd h3{font-size:13px;flex:1}.sum button.sr{display:flex;align-items:center;gap:5px;min-height:20px;padding:0 1px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;font-weight:500;font-size:11.500px}.sum .sr span{flex:1;text-align:left}.sum .sr svg.i{width:12px;height:12px}.sum .sr svg.i:last-child{opacity:.45;width:10px}.sum .sr::after{inset:0!important}
 .sg{display:grid;grid-template-columns:repeat(3,auto);gap:1px 7px;font-size:10px;letter-spacing:-.2px;color:var(--mut);padding-bottom:3px}.sg span{display:flex;justify-content:space-between;gap:3px}.sa{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:5px;font-size:11px;line-height:1.250}.sa span{flex:1}.sum .sa button{min-height:26px}.sum .hd{min-height:20px}.items button>span>svg{height:22px;display:block;margin:auto}
@@ -168,7 +168,7 @@ h1{font-size:19px;margin:0 4px 10px}
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.41 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.42 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -552,6 +552,7 @@ const groups = (kd) => Object.keys(ITEM).filter((k) => kind(k) === kd).flatMap((
 const stages = (k) => `<div class="stg">${GN.map((n, g) => `<div class="${S.pseen[k] && S.pseen[k].g >= g ? '' : 'no'}">${dimg(k, 26, g, 1)}<small>${n}</small></div>`).join('<i>›</i>')}</div>`;
 /* 보관함: 어항에서 뺀 것과 산 것을 모두 모아 본다 */
 /* 보관함: 옆에 붙는 칸이라 어항이 계속 보인다. 그림과 개수만 보이고, 누르면 옆에 미니 팝업이 뜬다 */
+const UN = { phup: '올리기', phdn: '내리기' };
 const BT = [['all', '전체'], ['fish', '물고기'], ['plant', '수초'], ['item', '장식품'], ['equip', '장비'], ['use', '용품']];
 const UI2 = { food: 'food', bacteria: 'bottle', phkit: 'tube', mineral: 'rock', filter: 'filt', heater: 'temp', air: 'o2', light: 'lamp' };
 const bagOf = (k, g) => S.bag.filter((f) => f.k === k && f.g === +g).sort((a, b) => b.health - a.health);
@@ -567,31 +568,33 @@ const sizeOf = (x) => (x[5] < 0 ? '' : (x[1] === 'fish' ? FG : GN)[x[5]]);
 /* 모든 종류가 같은 순서: 이름 → 소제목과 한 줄 내용 → 작은 버튼 */
 function boxCard(x) {
   const t = T(), [ty, id, g] = x[0].split('.'), n = x[4] + ({ fish: '마리', plant: '포기', item: '개', use: '개' }[x[1]] || '');
-  const sec = (h, body, tag = '') => `<section><h4>${h}${tag}</h4>${body}</section>`, line = (v) => `<p>${v}</p>`, row = (a, b, c = '') => `<div class="cr"><span>${a}</span><b class="${c}">${b}</b></div>`, put = (no, l = '넣기') => B(no || l, 'bput', 'go', (no ? 'disabled ' : '') + `aria-label="${no || t.name + '에 ' + l}"`); let d = '', b = '';
+  const sec = (h, body, tag = '') => `<section><h4>${h}${tag}</h4>${body}</section>`, line = (v) => `<p>${v}</p>`, row = (a, b, c = '') => `<div class="cr"><span>${a}</span><b class="${c}">${b}</b></div>`, put = (no, l = '넣기') => B(no || l, 'bput', 'go', (no ? 'disabled ' : '') + `aria-label="${no || (l.startsWith(t.name) ? l : t.name + '에 ' + l)}"`); let d = '', b = '', L2 = '', uses = 0;
   if (ty === 'fish') {
     /* 여기서 정할 것은 '이 어항에 넣을까'뿐이라 특징과 궁합만 보여준다. 이유는 종류마다 한 줄로 묶는다 */
     const o = issues(id, t), has = (w) => o.filter((v) => w.some((y) => v.includes(y))), G = [['친구', has(['먹힐', '다퉈', '혼자', '친구'])], ['온도', has(['더워', '추워'])], ['pH', has(['pH'])], ['경도', has(['경도'])], ['수질', hurts(id, t).sort((a, b) => b.includes('위험') - a.includes('위험'))], ['먹이', has(['이끼'])], ['공간', has(['L 이상'])]].filter((v) => v[1].length);
     d = sec('특징', line(F[id].one.split('.')[0])) + sec(t.name + ' 궁합', G.map(([a, v]) => row(a, v[0] + (v.length > 1 ? ` 외 ${v.length - 1}` : ''))).join('') || line('지금 바로 넣어도 좋아요'), `<b class="lb${G.length ? 1 : 0}">${G.length ? '안 맞음' : '잘 맞음'}</b>`);
-    b = put(!fits(t, id) ? '자리 부족' : '') + B('팔기', 'tosell:' + bagOf(id, g)[0].id);
+    L2 = `<b class="t${G.length ? 1 : 0}">${G.length ? '안 맞음' : '잘 맞음'}</b> ${G.length ? G[0][0] + ', ' + G[0][1][0] + (G.length > 1 ? ` 외 ${G.length - 1}` : '') : F[id].one.split('.')[0]}`;
+    b = put(!fits(t, id) ? '자리 부족' : '', t.name + '에 넣기') + B('팔기', 'tosell:' + bagOf(id, g)[0].id);
   } else if (ty === 'own') {
-    const pl = ITEM[id].plant; d = pl ? sec('특징', line(PL[id].one.split('.')[0])) + sec('상태', row('크기', GN[g]) + row('보관', n) + row('사용 중', inUse(id, g) + '포기') + row('필요한 빛', PL[id].light)) : sec('장식품', row('보관', n) + row('사용 중', inUse(id) + '개')); if (!pl) d += sec('팔기', line('값이 미정이라 아직 못 팔아요')); b = put('', '배치') + (pl ? B('팔기', `tosell:${id}.${g}`) : '');
-  } else if (ty === 'gear') { const k = S.gear[+id].k; d = sec('효과', line(GOODS.equip.find((y) => y[0] === k)[2])) + sec(t.name, row('상태', t.eq[k] ? `Lv ${t.eq[k].lv} 설치됨` : '설치할 수 있음', t.eq[k] ? 't1' : 't0')) + sec('팔기', line('값이 미정이라 아직 못 팔아요')); b = put('', t.eq[k] ? '교체' : '설치'); }
-  else { d = sec('효과', line(GOODS.use.find((y) => y[0] === id)[2])) + sec('보관', row('남은 개수', n)); b = B(id === 'food' ? '먹이 주기' : '쓰러 가기', id === 'food' ? 'feed' : 'open:water', 'go') + B('더 사기', 'find2:' + id); }
-  return `<div class="bcard" role="dialog" aria-label="${x[3]} 상세 정보"><div class="hd"><h3>${x[3]}</h3>${B(ic('close'), 'bsel:', 'x', 'aria-label="상세 정보 닫기"')}</div>${d}<div class="ba">${b}</div></div>`;
-}
-/* 미니 팝업을 고른 칸 옆에 맞춘다 */
-function placeCard() {
-  const c = $('.bcard'), b = $('.slot.sel'), g = $('.slots'); if (!c || !b) return; const y = $('.bx').offsetTop + b.offsetTop - g.scrollTop + b.offsetHeight / 2, h = c.offsetHeight, top = clamp(y - h / 2, 34, 264 - h);
-  c.style.top = top + 'px'; c.style.setProperty('--y', clamp(y - top, 10, h - 10) + 'px'); c.style.visibility = b.offsetTop + b.offsetHeight / 2 < g.scrollTop + g.offsetTop || b.offsetTop + b.offsetHeight / 2 > g.scrollTop + g.offsetTop + g.clientHeight ? 'hidden' : '';
+    const pl = ITEM[id].plant; d = pl ? sec('특징', line(PL[id].one.split('.')[0])) + sec('상태', row('크기', GN[g]) + row('보관', n) + row('사용 중', inUse(id, g) + '포기') + row('필요한 빛', PL[id].light)) : sec('장식품', row('보관', n) + row('사용 중', inUse(id) + '개')); if (!pl) d += sec('팔기', line('값이 미정이라 아직 못 팔아요')); L2 = pl ? PL[id].one.split('.')[0] : '물고기가 숨을 곳이 돼요'; uses = inUse(id, pl ? g : null); b = put('', '배치하기') + (pl ? B('팔기', `tosell:${id}.${g}`) : '');
+  } else if (ty === 'gear') { const k = S.gear[+id].k; d = sec('효과', line(GOODS.equip.find((y) => y[0] === k)[2])) + sec(t.name, row('상태', t.eq[k] ? `Lv ${t.eq[k].lv} 설치됨` : '설치할 수 있음', t.eq[k] ? 't1' : 't0')) + sec('팔기', line('값이 미정이라 아직 못 팔아요')); L2 = `${t.name} · ${t.eq[k] ? `Lv ${t.eq[k].lv} 설치됨` : '설치할 수 있음'}`; uses = inUse(k); b = put('', t.eq[k] ? '교체하기' : '설치하기'); }
+  else {
+    /* 용품은 다른 화면으로 가지 않고 여기서 바로 쓴다. 쓰기 전에 점수가 어떻게 바뀌는지 먼저 보여준다 */
+    d = sec('효과', line(GOODS.use.find((y) => y[0] === id)[2])) + sec('보관', row('남은 개수', n));
+    const ks = Object.keys(PLAN).filter((k) => PLAN[k].item === id), a = score(t), pv = (k) => score({ ...t, ...PLAN[k].f(t) });
+    L2 = id === 'food' ? `${t.name} 평균 배부름 ${Math.round(avg(t))}` : ks.length > 1 ? `지금 pH ${t.ph.toFixed(1)} · ${a}점` : `쓰면 ${a}점 → <b>${pv(ks[0])}점</b>`;
+    b = (id === 'food' ? B('먹이 주기', 'feed', 'go') : ks.map((k) => B(ks.length > 1 ? `${UN[k]} ${pv(k)}점` : '쓰기', 'quick:' + k, 'go', `aria-label="${PLAN[k].n}, 쓰면 ${pv(k)}점"`)).join('')) + B('더 사기', 'find2:' + id);
+  }
+  return `<div class="bd2${U.bm ? ' op' : ''}" role="region" aria-label="${x[3]} 상세 정보"><div class="bn"><b>${x[3]}</b>${sizeOf(x) ? `<small>${sizeOf(x)}</small>` : ''}<span>보관 ${ty === 'gear' ? 1 : x[4]}${uses ? ` · 사용 ${uses}` : ''}</span>${B(U.bm ? '접기 ▾' : '자세히 ▴', 'bmore', '', `aria-expanded="${!!U.bm}"`)}</div>${U.bm ? `<div class="bs2">${d}</div>` : `<div class="bl">${L2}</div>`}<div class="ba">${b}</div></div>`;
 }
 /* 꾸미기 띠에 나오는 것: 보관함과 같은 목록에서 용품만 뺀다. 수초, 장식품, 물고기, 장비 순서 */
 const SK = { all: '전체', plant: '수초', item: '장식품', fish: '물고기', equip: '장비' };
 const bagStrip = (k) => { const O = ['plant', 'item', 'fish', 'equip']; return boxItems().filter((x) => O.includes(x[1]) && (k === 'all' || x[1] === k)).sort((a, b) => O.indexOf(a[1]) - O.indexOf(b[1])); };
 function boxView() {
-  const all = boxItems(), L = all.filter((x) => U.box === 'all' || x[1] === U.box), sel = L.find((x) => x[0] === U.bs), blank = Math.max(20, Math.ceil(L.length / 4) * 4) - L.length;
+  const all = boxItems(), L = all.filter((x) => U.box === 'all' || x[1] === U.box), sel = L.find((x) => x[0] === U.bs) || L[0], blank = Math.max(12, Math.ceil(L.length / 4) * 4) - L.length; if (sel) U.bs = sel[0];
   return scene() + `<div class="stat bs">${tankCombo()}</div><div class="bx" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${closeBtn()}</div><div class="bt" role="tablist" aria-label="보관함 종류">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `role="tab" aria-selected="${U.box === k}"`)).join('')}</div>
-  <div class="slots sc">${L.map((x) => B(`${x[2]}${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[4]}</i>`, 'bsel:' + x[0], 'slot' + (x === sel ? ' sel' : ''), `aria-label="${x[3]} ${sizeOf(x)} ${x[4]}" aria-pressed="${x === sel}"`)).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
-  </div>${sel ? boxCard(sel) : ''}`;
+  <div class="slots sc">${L.map((x) => B(`${x[2]}<span>${x[3]}</span>${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[4]}</i>`, 'bsel:' + x[0], 'slot' + (x === sel ? ' sel' : ''), `aria-label="${x[3]} ${sizeOf(x)} ${x[4]}" aria-pressed="${x === sel}"`)).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
+  ${sel ? boxCard(sel) : '<div class="bd2"><div class="bl">이 종류는 비어 있어요</div><div class="ba">' + B('상점 가기', 'open:shop', 'go') + '</div></div>'}</div>`;
 }
 /* 수집 단계: 발견, 함께 살기, 7일 건강하게 */
 const stars = (k) => { const own = S.tanks.flatMap((t) => t.fish).filter((f) => f.k === k); return [S.seen[k], own.length, own.some((f) => f.days >= 7 && f.health >= 80)].map((x) => (x ? 1 : 0)); };
@@ -695,7 +698,7 @@ const LIST = [
   ['fishes', '물고기 관리', '왼쪽에서 종을 고르면 오른쪽에 상세가 나와요. 전체일 때 막대는 그중 가장 나쁜 값이고, 좌우 화살표로 한 마리씩 볼 수 있어요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비를 켜고 끄고, 해제하면 보관함으로 가요. 보관함에 같은 장비가 있으면 바꿔 끼울 수 있어요.'],
   ['deco', '꾸미기', ''],
-  ['box', '보관함', '옆에 붙어 있어서 어항을 보면서 넣을 수 있어요. 위쪽 탭으로 물고기, 수초 등을 골라 봐요. 종류와 크기가 같은 것끼리 한 칸이에요. 왼쪽 위 점 1~3개가 크기예요. 누르면 옆에 작은 상세 창이 떠요.'],
+  ['box', '보관함', '칸에 이름과 개수가 보이고, 고른 것의 설명과 버튼은 늘 아래에 있어요. 자세히를 누르면 궁합과 상태가 모두 펼쳐져요. 용품은 다른 화면으로 가지 않고 바로 써요. 왼쪽 위 점 1~3개가 크기예요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여주고, 산 것은 보관하거나 그 자리에서 바로 넣고 배치할 수 있어요. 수량을 바꾸면 어항 궁합을 다시 계산해요. 보관함 버튼을 누르면 가진 것이 옆에 떠요. 사고팔고 옮긴 것은 5초 안에 되돌릴 수 있어요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -707,7 +710,7 @@ const DD = '왼쪽 띠가 보관함이에요. 누르면 알맞은 자리에 들�
 const box = $('#box'); let big = false, tt;
 function show() {
   const sc = $('.f .sc')?.scrollTop, was = box.dataset.v;
-  box.innerHTML = `<div class="f${['home', 'hide', 'deco'].includes(U.v) ? ' sm' : ''}">${VIEW[U.v]()}</div>`; box.dataset.v = U.v + U.shop; if (sc && was === box.dataset.v && $('.f .sc')) $('.f .sc').scrollTop = sc; size(); if (U.v === 'box') { placeCard(); $('.slots').onscroll = placeCard; } bubble(); swim(0); undoBar();
+  box.innerHTML = `<div class="f${['home', 'hide', 'deco'].includes(U.v) ? ' sm' : ''}">${VIEW[U.v]()}</div>`; box.dataset.v = U.v + U.shop; if (sc && was === box.dataset.v && $('.f .sc')) $('.f .sc').scrollTop = sc; size(); bubble(); swim(0); undoBar();
   const cur = U.v === 'home' && U.menu ? 'menu' : U.v, l = LIST.find((x) => x[0] === cur);
   $('#name').textContent = l[1]; $('#desc').textContent = U.v === 'deco' ? DD + ' 꾸미기 완료를 누르면 한꺼번에 저장되고, 변경 취소를 누르면 들어올 때로 돌아가요.' : l[2]; $$('#list button').forEach((b) => b.setAttribute('aria-current', b.dataset.open === cur));
   try { history.replaceState(null, '', '#' + cur); } catch { /* 미리보기 */ }
@@ -726,7 +729,7 @@ function trade(s0, m, b = '되돌리기', next = null) { U.und = { s: s0, m, b, 
 const pay = (n) => { if (S.gold < n) { toast(`골드가 부족해요. ${n - S.gold} G가 더 필요해요`); return false; } S.gold -= n; S.spent += n; return true; }, earn = (n) => { S.gold += n; S.spent -= n; };
 /* 꾸미기 기록: 바꾸기 직전 상태를 쌓아 두고 한 단계씩 오간다 */
 const edNow = () => JSON.stringify([snap(), U.pick]), step = () => { U.und = null; $('.toast.ub')?.remove(); U.hist.push(edNow()); if (U.hist.length > 50) U.hist.shift(); U.redo = []; };
-const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, sum: 0, plan: '', tip: '', bs: '', shot: '', bk: null, why: 0, side: 0 }, x); show(); };
+const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, sum: 0, plan: '', tip: '', bs: '', bm: 0, shot: '', bk: null, why: 0, side: 0 }, x); show(); };
 /* 꾸미기에서 돌아갈 자리: 상점의 탭, 상품, 수량, 스크롤까지 기억한다 */
 const here = () => (['shop', 'box', 'equip'].includes(U.v) ? { v: U.v, x: { shop: U.shop, sel: U.sel, qty: U.qty, side: U.side, box: U.box, bk: U.bk }, sc: ($('.items') || $('.slots'))?.scrollTop || 0 } : null);
 const goBack = () => { const r = U.ret; U.ret = null; U.hist = []; U.redo = []; U.pick = null; if (!r) return to('home'); to(r.v, r.x); const e = $('.items') || $('.slots'); if (e) e.scrollTop = r.sc; };
@@ -821,7 +824,7 @@ const A = {
     show(); trade(s0, nm, '구매 취소');
   },
   putown(k) { const s0 = snap(), L = S.bag.filter((f) => f.k === k).sort((a, b) => b.health - a.health).slice(0, U.qty); if (!L.length || full(T(), k)) return; const n = A.enter(L.map((f) => f.id), S.ti); to('home'); trade(s0, `${F[k].name} ${n}마리, ${T().name}에 넣었어요`); },
-  undo() { const u = U.und; if (!u) return; U.und = null; restore(u.s); const inShop = U.v === 'deco' && U.ret; U.hist = []; U.redo = []; if (inShop) goBack(); else if (['fish', 'deco'].includes(U.v)) to('home'); else { U.bs = ''; show(); } if (u.next) trade(u.next.s, u.next.m, u.next.b); else toast('되돌렸어요'); },
+  undo() { const u = U.und; if (!u) return; U.und = null; restore(u.s); const inShop = U.v === 'deco' && U.ret; U.hist = []; U.redo = []; if (inShop) goBack(); else if (['fish', 'deco'].includes(U.v)) to('home'); else show(); if (u.next) trade(u.next.s, u.next.m, u.next.b); else toast('되돌렸어요'); },
   sell(id) { const s0 = snap(), f = pull(id), p = fishPay(f); earn(p); U.sel = S.bag[0]?.id; show(); trade(s0, `${F[f.k].name}, ${p} G에 팔았어요`); },
   dex(k) { U.dex = k; show(); }, dexof(k) { to('dex', { dex: k, dexk: 'fish', dexf: '전체', bk: from('fish', 'fishes') }); }, dexk(k) { U.dexk = k; U.dexf = '전체'; U.dd = ''; show(); }, dexp(k) { U.dexp = k; show(); },
   dexf(k) { U.dexf = k; U.dd = ''; const pf = U.dexk === 'plant', l = pf ? db.plants.find((x) => (k === '미발견' ? !S.pseen[x.id] : k === '함께' ? S.tanks.some((t) => t.deco.some((d) => d[0] === x.id)) : 1)) : db.fish.find((f) => (k === '미발견' ? !S.seen[f.id] : k === '함께' ? stars(f.id)[1] : 1)); if (l) U[pf ? 'dexp' : 'dex'] = l.id; show(); }, find(k) { to('shop', { shop: 'fish', sel: k, bk: from('dex') }); },
@@ -841,7 +844,9 @@ const A = {
     const [ty, id, g] = key.split('.'); if (ty === 'fish') return A.addf(bagOf(id, g)[0].id); if (ty === 'gear') { const k = S.gear[+id].k; if (T().eq[k]) { step(); const m = A.fitGear(k, S.gear[+id]); U.pick = ['gear', k]; show(); return toast(m); } return A.gear(k); }
     A.place(id, g); if (x == null) return; const d = T().deco.at(-1); d[1] = clamp(x, 30, 450); d[2] = clamp(y, YMIN, YMAX); show(); toast(`${ITEM[id].n}, ${LAYER[layer(d[2])][0]}에 놓았어요`);
   },
-  use(k, g) { A.deco(); A.place(k, g); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = U.bs === k ? '' : k; show(); const b = $('.slot.sel'), g = $('.slots'); if (b) g.scrollTop = clamp(g.scrollTop, b.offsetTop - g.offsetTop + b.offsetHeight - g.clientHeight + 2, b.offsetTop - g.offsetTop); placeCard(); },
+  use(k, g) { A.deco(); A.place(k, g); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = k; U.bm = 0; show(); const b = $('.slot.sel'), g = $('.slots'); if (b) g.scrollTop = clamp(g.scrollTop, b.offsetTop - g.offsetTop + b.offsetHeight - g.clientHeight + 2, b.offsetTop - g.offsetTop); }, bmore() { U.bm = U.bm ? 0 : 1; show(); },
+  /* 보관함에서 용품 바로 쓰기. 5초 안에 되돌릴 수 있다 */
+  quick(k) { const P = PLAN[k], t = T(); if (!S[P.item]) return; const s0 = snap(), a = score(t); S[P.item]--; Object.assign(t, P.f(t)); show(); const b = score(t); trade(s0, `${P.n}, 썼어요. ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`} · ${cause(t)[0]}`); },
   /* 보관함에서 하나 꺼내 지금 보이는 어항에 넣는다. 수초와 장식품은 꾸미기 화면으로 이어진다 */
   bput() {
     const [ty, id, g] = U.bs.split('.'), t = T(); if (ty === 'own') return A.use(id, +g); const s0 = snap(); let m = '';
@@ -931,7 +936,7 @@ async function photo() {
 }
 const toScene = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform($('#scene').getScreenCTM().inverse());
 function wave(e) {
-  if (U.sum) return A.sum(); if (U.v === 'fish') return to('home'); if (U.v === 'box' && U.bs) return A.bsel(''); if (U.bub) { U.bub = 0; bubble(); return; }
+  if (U.sum) return A.sum(); if (U.v === 'fish') return to('home'); if (U.v === 'box' && U.bm) return A.bmore(); if (U.bub) { U.bub = 0; bubble(); return; }
   const p = toScene(e), g = $('#fx'); tap = { x: p.x, y: p.y, t: performance.now() };
   [0, 1, 2].forEach((i) => {
     const c = document.createElementNS('http://www.w3.org/2000/svg', 'ellipse'); Object.entries({ cx: p.x, cy: p.y, rx: 6, ry: 4, stroke: i % 2 ? '#6f8ba0' : '#fff', 'stroke-width': 2 }).forEach(([k, v]) => c.setAttribute(k, v)); c.style.transformOrigin = `${p.x}px ${p.y}px`; c.style.opacity = 0; g.append(c);
