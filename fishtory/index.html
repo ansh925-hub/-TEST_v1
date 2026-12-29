@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.44</title>
+<title>피싱토리 와이어프레임 v0.45</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -157,11 +157,12 @@ h1{font-size:19px;margin:0 4px 10px}
 .bt{display:flex;border-bottom:1px solid var(--line);margin:0 -2px}.bt button{flex:auto;min-width:0;min-height:23px;padding:0 1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mut);font-size:10.500px;letter-spacing:-.3px;margin-bottom:-1px}.bt button.on{background:none;color:var(--ink);border-bottom-color:var(--ink);font-weight:700}.bt button::after{inset:-3px 0!important}
 .slots{flex:1;min-height:0;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;align-content:start}.slot,button.slot{height:42px;min-width:0;padding:0;border:1px solid var(--line);border-radius:5px;background:#eef2f5;display:grid;place-items:center;position:relative}button.slot{background:#fff;border-color:#7d8a96}button.slot.sel{border-color:var(--ink);box-shadow:inset 0 0 0 1.500px var(--ink)}button.slot::after{inset:-1px!important}button.slot svg.i{width:17px;height:17px;margin-top:4px}button.slot>svg{max-width:33px;max-height:24px}button.slot{grid-template-rows:1fr 12px;padding:3px 0 1px!important;font-weight:400}button.slot>span{font-size:9px;line-height:11px;letter-spacing:-.9px;white-space:nowrap}button.slot.sel{background:#e3eaf0}button.slot.sel i{background:var(--ink);color:#fff}
 .slot i:not(.i){position:absolute;right:2px;top:2px;font-style:normal;font-weight:700;font-size:10px;line-height:12px;padding:0 2.500px;border-radius:3px;background:#e8edf1}.slot em{position:absolute;left:3px;top:3px;display:flex;gap:1.500px}.slot em u{width:3.500px;height:3.500px;border-radius:50%;background:var(--ink)}
+.ofb{display:none}.f.drag .ofb{display:inline}.f.drag .bx{transform:translateX(112%);opacity:0;pointer-events:none}.bx{transition:transform .16s,opacity .16s}.f .ud{width:26px;height:23px;padding:0;display:grid;place-content:center}.pk{position:absolute;left:5px;top:33px;display:flex;align-items:center;gap:5px;background:#fbfcfdf2;border:1px solid var(--ink);border-radius:8px;padding:3px 3px 3px 8px;font-size:12px;white-space:nowrap}.pk>b{letter-spacing:-.4px}.f .pk button{min-height:22px}.drag .pk{opacity:0}@media(prefers-reduced-motion:reduce){.bx{transition:none}}
 .bh{border-top:1px solid var(--line);margin:0 -2px;padding-top:6px;min-height:24px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:11.500px;color:var(--mut);letter-spacing:-.3px}.slot .wn{position:absolute;left:3px;bottom:13px;width:11px;height:11px;border-radius:50%;background:var(--warn);color:#fff;font-size:9px;line-height:11px;text-align:center}button.slot{touch-action:pan-y;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}.turn button.slot{touch-action:pan-x}button.slot:active{background:#ffe9bd}.pop{animation:pop .3s 4 alternate}@keyframes pop{to{opacity:.25}}@media(prefers-reduced-motion:reduce){.pop{animation:none}}
 .bd2{border-top:1px solid var(--line);margin:0 -2px;padding:4px 2px 0;display:flex;flex-direction:column;gap:3px}.bn{display:flex;align-items:center;gap:3px;white-space:nowrap}.bn>b{font-size:13px;letter-spacing:-.8px}.bn small{font-size:10.500px;color:var(--mut)}.bn span{margin-left:auto;font-size:10.500px;color:var(--mut);letter-spacing:-.7px}.f .bn button{min-height:20px;padding:0 5px;font-size:10.500px;border-color:transparent;background:#e8edf1;letter-spacing:-.4px}.bl{font-size:11.500px;line-height:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.4px}
 .bd2.op{position:absolute;left:0;right:0;bottom:0;margin:0;padding:6px 10px 7px;background:var(--pap);border-top:1px solid var(--ink);border-radius:0 0 8px 8px;max-height:200px}.bs2{overflow:auto;min-height:0}.bs2 section{border-top:1px solid var(--line);padding:3px 0 4px}.bs2 h4{margin:0 0 1px;font-size:10.500px;font-weight:600;color:var(--mut);display:flex;justify-content:space-between;align-items:center;line-height:15px}.bs2 p{margin:0;font-size:12px;line-height:1.350;letter-spacing:-.4px}.bs2 .cr{display:grid;grid-template-columns:52px 1fr;font-size:12px;line-height:1.500;white-space:nowrap;letter-spacing:-.2px}.bs2 .cr span{color:var(--mut)}.bs2 .cr b{font-weight:600}.bs2 h4 b{padding:0 5px;border-radius:3px;font-size:10.500px;line-height:14px}.bs2 h4 .lb0{box-shadow:inset 0 0 0 1px var(--ok)}
 .bd2 .ba{border:0;padding:0}.bd2 .ba button{flex:1;min-height:25px;padding:0 4px;letter-spacing:-.4px}.bd2 .ba .go{flex:2}
-.ba{display:flex;justify-content:flex-end;gap:5px;border-top:1px solid var(--line);padding-top:6px}.ba button{min-height:22px;padding:0 11px}.bx~.toast{left:130px;max-width:246px;top:auto;bottom:8px}
+.ba{display:flex;justify-content:flex-end;gap:5px;border-top:1px solid var(--line);padding-top:6px}.ba button{min-height:22px;padding:0 11px}.bx~.toast{left:130px;top:64px!important;bottom:auto!important;max-width:246px;top:auto;bottom:8px}
 .lbs{padding:0 4px;border-radius:3px;font-size:10px;line-height:14px;align-self:center}.wa{margin-top:auto}.wa button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.wa small{font-size:10px;font-weight:500;opacity:.85}
 .sum~.toast{left:140px;max-width:262px}.sum{position:absolute;right:5px;top:42px;width:200px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:5px 8px 6px;display:flex;flex-direction:column;gap:2px}.sum .hd h3{font-size:13px;flex:1}.sum button.sr{display:flex;align-items:center;gap:5px;min-height:20px;padding:0 1px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;font-weight:500;font-size:11.500px}.sum .sr span{flex:1;text-align:left}.sum .sr svg.i{width:12px;height:12px}.sum .sr svg.i:last-child{opacity:.45;width:10px}.sum .sr::after{inset:0!important}
 .sg{display:grid;grid-template-columns:repeat(3,auto);gap:1px 7px;font-size:10px;letter-spacing:-.2px;color:var(--mut);padding-bottom:3px}.sg span{display:flex;justify-content:space-between;gap:3px}.sa{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line);padding-top:5px;font-size:11px;line-height:1.250}.sa span{flex:1}.sum .sa button{min-height:26px}.sum .hd{min-height:20px}.items button>span>svg{height:22px;display:block;margin:auto}
@@ -169,7 +170,7 @@ h1{font-size:19px;margin:0 4px 10px}
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <h1>피싱토리 와이어프레임 v0.44 · 하드모드</h1>
+  <h1>피싱토리 와이어프레임 v0.45 · 하드모드</h1>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -360,7 +361,9 @@ const ITEM = {
   pot: { n: '항아리 집', p: 45, h: 34, d: '<path d="M-24 0c-6-20 2-32 24-32s30 12 24 32z" fill="#dcd9d5"/><path d="M-12 0c-2-14 4-19 12-19s14 5 12 19z" fill="#8c98a3"/>' },
 };
 const ring = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" stroke="#d9482b" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/>`;
-const picked = (t, v) => U.v === 'deco' && U.pick && U.pick[0] === t && U.pick[1] == v;
+/* 어항을 만질 수 있는 화면: 꾸미기와 보관함 */
+const ed = () => U.v === 'deco' || U.v === 'box';
+const picked = (t, v) => ed() && U.pick && U.pick[0] === t && U.pick[1] == v;
 /* 깊이: 바닥에서 위로 갈수록 멀다. y 하나로 층, 크기, 앞뒤 순서가 모두 정해진다 */
 const LAYER = [['후경', 222, 237], ['중경', 237, 252], ['전경', 252, 267]], YMIN = 222, YMAX = 267;
 const layer = (y) => (y < 237 ? 0 : y < 252 ? 1 : 2);
@@ -374,11 +377,13 @@ const decos = (t, front, a) => t.deco.map((d, i) => [d, i]).filter(([d]) => (lay
 const bands = (y) => `<g id="bands">${LAYER.map(([n, a, b], z) => `<g class="bd${y != null && layer(y) === z ? ' now' : ''}" data-a="layer:${z}" role="button" ><rect class="bg" x="0" y="${a}" width="480" height="${b - a}"/><rect class="hit" x="0" y="${z ? a : a - 14}" width="480" height="${z === 1 ? b - a : b - a + 14}"/></g>`).join('')}</g>`;
 /* 층 이름표: 장식보다 위에 그려서 무엇이 겹쳐도 눌린다 */
 const labels = (y) => LAYER.map(([n], z) => `<g class="lb${y != null && layer(y) === z ? ' now' : ''}" data-a="layer:${z}" role="button" tabindex="0" aria-label="${n}으로 옮기기"><rect class="hit" x="0" y="${207 + z * 20}" width="58" height="20"/><rect x="5" y="${209 + z * 20}" width="31" height="16" rx="4"/><text x="20.500" y="${221 + z * 20}" text-anchor="middle">${n}</text></g>`).join('');
+/* 고른 것이 보관함 뒤에 있으면 어항을 왼쪽으로 밀어 보여준다 */
+const pan = () => { const p = U.pick, x = !p ? 0 : p[0] === 'deco' ? T().deco[p[1]]?.[1] : p[0] === 'gear' ? { filter: 453, air: 357, light: 252 }[p[1]] : 0; return x > 240 ? Math.round(clamp(x - 140, 0, 215)) : 0; };
 function scene(edit) {
-  const t = T(), e = t.eq, dirty = clamp((100 - score(t)) / 260, 0, 0.3), night = on(e.light) ? { 밝게: 0, 은은하게: 0.1, 끄기: 0.26 }[e.light.mode] || 0 : 0.26, ft = edit && U.tray === 'fish', et = edit && U.tray === 'equip';
+  const t = T(), e = t.eq, dirty = clamp((100 - score(t)) / 260, 0, 0.3), night = on(e.light) ? { 밝게: 0, 은은하게: 0.1, 끄기: 0.26 }[e.light.mode] || 0 : 0.26, bx = U.v === 'box', ft = edit && !bx && U.tray === 'fish', et = edit && !bx && U.tray === 'equip';
   const da = edit && !ft && !et ? 'style="cursor:grab;touch-action:none"' : 'pointer-events="none"', pd = edit && U.pick && U.pick[0] === 'deco' ? t.deco[U.pick[1]][2] : null; // 물고기, 장비만 볼 때는 장식이 눌리지 않게
   const ga = (k) => (edit ? (ft ? 'pointer-events="none"' : `data-a="pick:gear:${k}"`) : `data-a="equip:${k}" role="button" tabindex="0" aria-label="${EQ[k]}"`);
-  return `<svg id="scene" viewBox="0 0 480 270" ${edit ? 'style="top:0"' : ''} aria-label="${t.name}">
+  return `<svg id="scene" viewBox="0 0 480 270" ${edit ? `style="top:0;${bx && pan() ? `transform:translateX(-${pan()}px)` : ''}"` : ''} aria-label="${t.name}">
   <rect class="hit" width="480" height="270" style="fill:#e6eef4" data-a="${edit ? 'pick' : 'wave'}"/>
   <g stroke="#a9b8c5" pointer-events="none"><circle cx="318" cy="62" r="13" fill="#f3f7fa"/><path d="M0 128l54-46 34 26 50-52 58 60 40-28 52 40 60-50 48 40 40-26 44 36v24H0z" fill="#dae4ec"/><path d="M0 128h480M30 140h70M150 146h90M290 139h60M390 148h60"/>
   ${[16, 34, 250, 268, 432, 452].map((x) => `<path d="M${x} 128v-20l-8 12h4l-7 8zM${x} 108l8 12h-4l7 8z" fill="#cfdbe4"/>`).join('')}</g>
@@ -387,14 +392,14 @@ function scene(edit) {
   <g stroke="#a39e95" pointer-events="none">${[...Array(46)].map((_, i) => `<circle cx="${(i * 73) % 478}" cy="${233 + (i * 29) % 35}" r="${1.5 + (i % 3)}"/>`).join('')}</g>
   ${e.heater ? `<g ${ga('heater')}><path d="M22 60v28" stroke-width="2"/><rect x="16" y="88" width="12" height="72" rx="5" fill="#fff"/><path d="M19 100h6M19 108h6M19 116h6M19 124h6M19 132h6"/><circle cx="22" cy="150" r="3" fill="${e.heater.on ? '#b8261b' : '#fff'}"/><rect class="hit" x="4" y="80" width="38" height="88"/>${picked('gear', 'heater') ? ring(8, 80, 28, 88) : ''}</g>` : ''}
   ${e.light ? `<g ${ga('light')}><path d="M214 0v20M290 0v20"/><rect x="196" y="20" width="112" height="10" rx="3" fill="#fff"/>${e.light.mode === '끄기' ? '' : '<path d="M212 34l-4 8M236 34l-2 8M268 34l2 8M292 34l4 8" stroke="#a9b8c5"/>'}<rect class="hit" x="190" y="4" width="124" height="38"/>${picked('gear', 'light') ? ring(190, 14, 124, 22) : ''}</g>` : ''}
-  ${e.filter ? `<g ${ga('filter')}><rect x="436" y="58" width="34" height="50" rx="4" fill="#fff"/><path d="M442 68h22M442 75h22M442 82h22M453 108v64M447 172h12v14h-12zM447 177h12M447 181h12"/>${e.filter.dirt > 60 && !edit ? '<g class="mk"><circle cx="436" cy="58" r="9" fill="#a85a00" stroke="#fff"/><path d="M436 53v5M436 62v.1" stroke="#fff" stroke-width="2.200"/></g>' : ''}<rect class="hit" x="426" y="50" width="50" height="138"/>${picked('gear', 'filter') ? ring(430, 52, 46, 138) : ''}</g>` : ''}
+  ${e.filter ? `<g ${ga('filter')}><rect x="436" y="58" width="34" height="50" rx="4" fill="#fff"/><path d="M442 68h22M442 75h22M442 82h22M453 108v64M447 172h12v14h-12zM447 177h12M447 181h12"/>${e.filter.dirt > 60 && (!edit || bx) ? '<g class="mk"><circle cx="436" cy="58" r="9" fill="#a85a00" stroke="#fff"/><path d="M436 53v5M436 62v.1" stroke="#fff" stroke-width="2.200"/></g>' : ''}<rect class="hit" x="426" y="50" width="50" height="138"/>${picked('gear', 'filter') ? ring(430, 52, 46, 138) : ''}</g>` : ''}
   ${e.air ? `<g ${ga('air')}><rect x="346" y="240" width="22" height="8" rx="3" fill="#fff"/><rect class="hit" x="337" y="210" width="40" height="42"/>${picked('gear', 'air') ? ring(340, 232, 34, 22) : ''}</g>` : ''}
   ${on(e.air) ? [0, 1, 2, 3, 4].map((i) => `<circle class="bub" data-i="${i}" cx="${353 + (i % 3) * 4}" cy="0" r="${2 + (i % 3)}" pointer-events="none"/>`).join('') : ''}
-  ${edit && !ft && !et ? bands(pd) : ''}<g>${decos(t, false, da)}</g>
+  ${edit && !ft && !et ? `<g ${bx && pd == null ? 'class="ofb"' : ''}>${bands(pd)}</g>` : ''}<g>${decos(t, false, da)}</g>
   ${V('tanks.algae', () => `<g pointer-events="none" stroke="none" fill="#5f8a4a" fill-opacity="${(t.algae / 330).toFixed(2)}">${[...Array(Math.round(t.algae / 5))].map((_, i) => { const x = i % 2 ? 480 - (i * 31) % 70 : (i * 37) % 70; return `<ellipse cx="${x}" cy="${70 + (i * 47) % 150}" rx="${9 + (i * 5) % 12}" ry="${5 + (i * 3) % 7}"/>`; }).join('')}</g>`)}
   <g id="pel" pointer-events="none"></g>
-  <g>${t.fish.map((f) => { const m = mood(f, t); let z = SZ[f.k] || 1; z *= FS[f.g]; return `<g class="sw" data-id="${f.id}" ${et ? 'opacity=".45" pointer-events="none"' : `${edit && !ft && !picked('fish', f.id) ? 'opacity=".6" ' : ''}data-a="${edit ? 'pick:fish' : U.v === 'fish' ? 'fish' : 'bub'}:${f.id}" ${edit ? '' : 'style="touch-action:none"'} role="button" tabindex="0" aria-label="${F[f.k].name}"`}><g class="fl"><g transform="scale(${z}) translate(-20 -14)">${SH[f.k]}</g></g>${m && !edit ? `<circle cx="0" cy="${-15 * z}" r="6.500" fill="${m > 1 ? '#b8261b' : '#a85a00'}" stroke="#fff"/><path d="M0 ${-15 * z - 3}v3.500M0 ${-15 * z + 3}v.1" stroke="#fff" stroke-width="1.800"/>` : ''}<rect class="hit" x="-24" y="-18" width="48" height="36"/>${picked('fish', f.id) ? ring(-26, -19, 52, 38) : ''}</g>`; }).join('')}</g>
-  <g>${decos(t, true, da)}</g>${edit && !ft && !et ? labels(pd) : ''}
+  <g>${t.fish.map((f) => { const m = mood(f, t); let z = SZ[f.k] || 1; z *= FS[f.g]; return `<g class="sw" data-id="${f.id}" ${et ? 'opacity=".45" pointer-events="none"' : `${edit && !bx && !ft && !picked('fish', f.id) ? 'opacity=".6" ' : ''}data-a="${edit ? 'pick:fish' : U.v === 'fish' ? 'fish' : 'bub'}:${f.id}" ${edit ? '' : 'style="touch-action:none"'} role="button" tabindex="0" aria-label="${F[f.k].name}"`}><g class="fl"><g transform="scale(${z}) translate(-20 -14)">${SH[f.k]}</g></g>${m && (!edit || bx) ? `<circle cx="0" cy="${-15 * z}" r="6.500" fill="${m > 1 ? '#b8261b' : '#a85a00'}" stroke="#fff"/><path d="M0 ${-15 * z - 3}v3.500M0 ${-15 * z + 3}v.1" stroke="#fff" stroke-width="1.800"/>` : ''}<rect class="hit" x="-24" y="-18" width="48" height="36"/>${picked('fish', f.id) ? ring(-26, -19, 52, 38) : ''}</g>`; }).join('')}</g>
+  <g>${decos(t, true, da)}</g>${edit && !ft && !et ? `<g ${bx && pd == null ? 'class="ofb"' : ''} ${bx && pan() ? `transform="translate(${pan()} 0)"` : ''}>${labels(pd)}</g>` : ''}
   <rect width="480" height="270" fill="#8a7a3a" fill-opacity="${dirty}" stroke="none" pointer-events="none"/><rect width="480" height="270" fill="#1b2a44" fill-opacity="${night}" stroke="none" pointer-events="none"/><g id="bub"></g><g id="fx" pointer-events="none"></g></svg>`;
 }
 
@@ -595,10 +600,12 @@ const bagStrip = (k) => { const O = ['plant', 'item', 'fish', 'equip']; return b
 let gid = 0; const oid = (x) => (x[1] === 'equip' ? 'g' + (S.gear[+x[0].split('.')[1]].u ||= ++gid) : x[0]);
 function boxView() {
   const all = boxItems(), M = new Map(all.map((x) => [oid(x), x])); M.forEach((x, k) => { if (!U.ord.some((o) => o[0] === k)) U.ord.push([k, x[1]]); });
-  const L = U.ord.filter((o) => U.box === 'all' || o[1] === U.box).map((o) => M.get(o[0])), sel = U.bm && L.find((x) => x && x[0] === U.bs), blank = Math.max(16, Math.ceil(L.length / 4) * 4) - L.length, any = L.some(Boolean); if (!sel) U.bm = 0;
-  return scene() + `<div class="stat bs">${tankCombo()}</div><div class="bx" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${closeBtn()}</div><div class="bt" role="tablist" aria-label="보관함 종류">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `role="tab" aria-selected="${U.box === k}"`)).join('')}</div>
+  const L = U.ord.filter((o) => U.box === 'all' || o[1] === U.box).map((o) => M.get(o[0])), sel = U.bm && L.find((x) => x && x[0] === U.bs), blank = Math.max(20, Math.ceil(L.length / 4) * 4) - L.length, any = L.some(Boolean); if (!sel) U.bm = 0;
+  const t = T(), p = U.pick, o = p && (p[0] === 'deco' ? t.deco[p[1]] : p[0] === 'fish' ? t.fish.find((f) => f.id === +p[1]) : t.eq[p[1]]); if (p && !o) U.pick = null;
+  const pk = !o ? '' : `<div class="pk"><b>${p[0] === 'deco' ? ITEM[o[0]].n : p[0] === 'fish' ? F[o.k].name : EQ[p[1]]}</b>${p[0] === 'deco' && ITEM[o[0]].plant ? `<div class="seg" role="group" aria-label="키 고정">${TN.map((n, i) => B(n, 'limit:' + i, i === tg(o) ? 'on' : '', `aria-pressed="${i === tg(o)}"`)).join('')}</div>` : ''}${B('빼기', 'takeout')}</div>`;
+  return scene(1) + `<div class="stat bs">${tankCombo()}${U.hist.length ? B(ic('undo'), 'edo:-1', 'ud', 'aria-label="한 단계 되돌리기"') : ''}${U.redo.length ? B(ic('redo'), 'edo:1', 'ud', 'aria-label="다시 실행"') : ''}</div>${pk}<div class="bx" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${closeBtn()}</div><div class="bt" role="tablist" aria-label="보관함 종류">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `role="tab" aria-selected="${U.box === k}"`)).join('')}</div>
   <div class="slots sc">${L.map((x) => { if (!x) return '<span class="slot"></span>'; const no = x[1] === 'fish' && issues(x[0].split('.')[1], T()).length; return B(`${x[2]}<span>${x[3]}</span>${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[4]}</i>${no ? '<b class="wn">!</b>' : ''}`, 'tap:' + x[0], 'slot' + (x === sel ? ' sel' : ''), `data-l="${x[0]}" aria-label="${x[3]} ${sizeOf(x)} ${x[4]}${no ? ', 이 어항과 안 맞음' : ''}. 누르면 바로 쓰기"`); }).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
-  ${sel ? boxCard(sel) : any ? '<div class="bh">누르면 바로 넣기 · 길게 누르면 자세히</div>' : '<div class="bh">이 종류는 비어 있어요' + B('상점 가기', 'open:shop', 'go') + '</div>'}</div>`;
+  ${sel ? boxCard(sel) : any ? '' : '<div class="bh">이 종류는 비어 있어요' + B('상점 가기', 'open:shop', 'go') + '</div>'}</div>`;
 }
 /* 원터치에서 용품이 지금 필요한지. 필요 없으면 쓰지 않는다 */
 const useFor = (id, t) => { const l = (k) => lv(W.find((p) => p.k === k), t[k], t), rg = (k) => range(W.find((p) => p.k === k), t); if (id === 'bacteria') return l('nh3') || l('no2') ? 'bact' : ''; const k = id === 'phkit' ? 'ph' : 'gh', q = rg(k); if (!l(k) || q.a > q.b) return ''; return t[k] < q.a ? k + 'up' : k === 'ph' ? 'phdn' : ''; };
@@ -704,7 +711,7 @@ const LIST = [
   ['fishes', '물고기 관리', '왼쪽에서 종을 고르면 오른쪽에 상세가 나와요. 전체일 때 막대는 그중 가장 나쁜 값이고, 좌우 화살표로 한 마리씩 볼 수 있어요.'],
   ['equip', '장비 관리', '여과기가 막히면 암모니아가 쌓여요. 장비를 켜고 끄고, 해제하면 보관함으로 가요. 보관함에 같은 장비가 있으면 바꿔 끼울 수 있어요.'],
   ['deco', '꾸미기', ''],
-  ['box', '보관함', '물고기, 장비, 용품은 누르면 지금 보이는 어항에 바로 반영되고 5초 안에 되돌릴 수 있어요. 수초와 장식품은 누르면 놓인 채로 꾸미기가 열려서 바로 옮길 수 있고, 완료를 누르면 보관함으로 돌아와요. 물이 괜찮으면 용품은 쓰이지 않아요. 길게 누르면 궁합, 상태, 팔기가 나와요. 느낌표는 이 어항과 안 맞는 물고기, 왼쪽 위 점은 크기예요.'],
+  ['box', '보관함', '보관함을 닫지 않고 계속 꺼내 쓰는 화면이에요. 넣은 수초와 장식품은 그 자리에서 끌어 옮기고, 끄는 동안에는 보관함이 비켜나요. 어항에 있는 것을 고르고 빼기를 누르면 보관함으로 돌아와요. 되돌리기는 여러 단계까지 돼요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여주고, 산 것은 보관하거나 그 자리에서 바로 넣고 배치할 수 있어요. 수량을 바꾸면 어항 궁합을 다시 계산해요. 보관함 버튼을 누르면 가진 것이 옆에 떠요. 사고팔고 옮긴 것은 5초 안에 되돌릴 수 있어요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
   ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
@@ -732,10 +739,11 @@ function bar(m, ms, b) {
 const snap = () => JSON.stringify({ ...S, gold: String(S.gold) }), restore = (j) => { const o = JSON.parse(j); Object.assign(S, o, { gold: Number(o.gold) }); };
 function undoBar() { const u = U.und; if (!u) return; const ms = u.t - Date.now(); if (ms <= 0) { U.und = null; return; } bar(u.m, ms, u.b); }
 function trade(s0, m, b = '되돌리기', next = null) { U.und = { s: s0, m, b, next, t: Date.now() + 5000 }; undoBar(); }
+const quiet = () => { clearTimeout(tt); $('.toast')?.remove(); }; // 눈에 바로 보이는 일은 글로 알리지 않는다
 const pay = (n) => { if (S.gold < n) { toast(`골드가 부족해요. ${n - S.gold} G가 더 필요해요`); return false; } S.gold -= n; S.spent += n; return true; }, earn = (n) => { S.gold += n; S.spent -= n; };
 /* 꾸미기 기록: 바꾸기 직전 상태를 쌓아 두고 한 단계씩 오간다 */
 const edNow = () => JSON.stringify([snap(), U.pick]), step = () => { U.und = null; $('.toast.ub')?.remove(); U.hist.push(edNow()); if (U.hist.length > 50) U.hist.shift(); U.redo = []; };
-const to = (v, x = {}) => { Object.assign(U, { v, menu: 0, dd: '', bub: 0, sum: 0, plan: '', tip: '', bs: '', bm: 0, ord: [], shot: '', bk: null, why: 0, side: 0 }, x); show(); };
+const to = (v, x = {}) => { if (v !== 'box' && v !== 'deco') { U.hist = []; U.redo = []; U.pick = null; } Object.assign(U, { v, menu: 0, dd: '', bub: 0, sum: 0, plan: '', tip: '', bs: '', bm: 0, ord: [], shot: '', bk: null, why: 0, side: 0 }, x); show(); };
 /* 꾸미기에서 돌아갈 자리: 상점의 탭, 상품, 수량, 스크롤까지 기억한다 */
 const here = () => (['shop', 'box', 'equip'].includes(U.v) ? { v: U.v, x: { shop: U.shop, sel: U.sel, qty: U.qty, side: U.side, box: U.box, bk: U.bk }, sc: ($('.items') || $('.slots'))?.scrollTop || 0 } : null);
 const goBack = () => { const r = U.ret; U.ret = null; U.hist = []; U.redo = []; U.pick = null; if (!r) return to('home'); to(r.v, r.x); const e = $('.items') || $('.slots'); if (e) e.scrollTop = r.sc; };
@@ -852,25 +860,24 @@ const A = {
   },
   use(k, g) { A.deco(); A.place(k, g); const d = T().deco.at(-1); if (d[1] < 96) { d[1] = 96 + Math.random() * 24; show(); } $(`.deco[data-i="${T().deco.length - 1}"]`)?.classList.add('pop'); }, box(k) { to('box', { box: k }); }, bsel(k) { U.bs = k; U.bm = k ? 1 : 0; show(); const b = $('.slot.sel'), g = $('.slots'); if (b) g.scrollTop = clamp(g.scrollTop, b.offsetTop - g.offsetTop + b.offsetHeight - g.clientHeight + 2, b.offsetTop - g.offsetTop); }, bmore() { U.bm = U.bm ? 0 : 1; show(); },
   /* 보관함에서 용품 바로 쓰기. 5초 안에 되돌릴 수 있다 */
-  quick(k) { const P = PLAN[k], t = T(); if (!S[P.item]) return; const s0 = snap(), a = score(t); S[P.item]--; Object.assign(t, P.f(t)); show(); const b = score(t); trade(s0, `${P.n}, 썼어요. ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`} · ${cause(t)[0]}`); },
+  quick(k) { const P = PLAN[k], t = T(); if (!S[P.item]) return; step(); const a = score(t); S[P.item]--; Object.assign(t, P.f(t)); show(); const b = score(t); toast(`${P.n.replace(' 1개 쓰기', '')} · ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`} · ${cause(t)[0]}`); },
   /* 보관함에서 하나 꺼내 지금 보이는 어항에 넣는다. 수초와 장식품은 꾸미기 화면으로 이어진다 */
-  /* 보관함 원터치: 물고기, 장비, 용품은 지금 보이는 어항에 바로 반영하고 5초 안에 되돌릴 수 있다 */
+  /* 보관함: 누를 때마다 바로 반영하고 보관함은 그대로 열려 있다. 하나씩 계속 꺼내고, 되돌리기는 한 단계씩 여러 번 된다 */
   tap(key) {
-    const [ty, id, g] = key.split('.'), t = T(); U.bm = 0; if (ty === 'own') return A.use(id, +g); // 수초와 장식품은 자리가 중요해서, 놓인 채로 꾸미기를 연다
+    const [ty, id, g] = key.split('.'), t = T(); U.bm = 0;
+    if (ty === 'own') {
+      A.place(id, +g); const n = t.deco.length - 1, d = t.deco[n];
+      if (d[1] > 235 || d[1] < 75) { let far = -1; for (let i = 0; i < 24; i++) { const x = 75 + Math.random() * 160, m = Math.min(...t.deco.slice(0, n).map((o) => Math.abs(o[1] - x) + (layer(o[2]) === layer(d[2]) ? 0 : 25)), 999); if (m > far) { far = m; d[1] = x; } } show(); }
+      quiet(); $(`.deco[data-i="${n}"]`)?.classList.add('pop'); return;
+    }
     if (ty === 'use') {
-      if (id === 'food') return avg(t) > R.over ? toast('지금은 배가 불러요') : A.feed();
+      if (id === 'food') { if (avg(t) > R.over) return toast('지금은 배가 불러요'); step(); return A.feed(); }
       const k = useFor(id, t); return k ? A.quick(k) : toast(`${GOODS.use.find((y) => y[0] === id)[1]}, 지금은 필요 없어요`);
     }
-    const s0 = snap(); let m = '', q = '';
-    if (ty === 'fish') { if (full(t, id)) return; const f = bagOf(id, g)[0], w = issues(id, t)[0]; A.enter([f.id], S.ti); pos[f.id] = { x: 60 + Math.random() * 150, y: HB[id][0], d: 1 }; m = `${F[id].name}, 넣었어요${w ? '. ' + w : ''}`; q = `.sw[data-id="${f.id}"]`; }
-    else { const e = S.gear[+id]; if (t.eq[e.k] && t.eq[e.k].lv >= e.lv) return toast(`${EQ[e.k]}, 이미 설치되어 있어요`); m = A.fitGear(e.k, e); }
-    show(); if (q) $(q)?.classList.add('pop'); trade(s0, m);
+    if (ty === 'fish') { if (full(t, id)) return; step(); const f = bagOf(id, g)[0], w = issues(id, t)[0]; U.pick = null; A.enter([f.id], S.ti); pos[f.id] = { x: 60 + Math.random() * 150, y: HB[id][0], d: 1 }; show(); $(`.sw[data-id="${f.id}"]`)?.classList.add('pop'); if (w) toast(`${F[id].name}, ${w}`); return; }
+    const e = S.gear[+id]; if (t.eq[e.k] && t.eq[e.k].lv >= e.lv) return toast(`${EQ[e.k]}, 이미 설치되어 있어요`); step(); A.fitGear(e.k, e); U.pick = null; show();
   },
-  bput() {
-    const [ty, id, g] = U.bs.split('.'), t = T(); if (ty === 'own') return A.use(id, +g); const s0 = snap(); let m = '';
-    if (ty === 'fish') { if (full(t, id)) return; const f = bagOf(id, g)[0], w = issues(id, t)[0]; A.enter([f.id], S.ti); pos[f.id] = { x: 90 + Math.random() * 150, y: HB[id][0], d: 1 }; m = `${F[id].name}, 넣었어요${w ? '. ' + w : ''}`; } else m = A.fitGear(S.gear[+id].k, S.gear[+id]);
-    if (ty === 'gear' || !boxItems().some((x) => x[0] === U.bs)) U.bs = ''; show(); trade(s0, m);
-  },
+  bput() { A.tap(U.bs); },
   /* 장비를 끼우고 빼는 곳은 여기 하나다. 이미 있으면 빼서 보관함으로 돌려준 뒤 끼운다 */
   fitGear(k, g) {
     const t = T(), old = t.eq[k], o2 = (e, d) => { if (k === 'air' && on(e)) t.o2 = clamp(t.o2 + d * 0.9 * e.lv, 2, 9.5); };
@@ -924,6 +931,8 @@ const A = {
 /* 거래가 아닌 일을 하면 되돌리기를 닫는다 */
 for (const k of ['feed', 'feedone', 'fav', 'apply', 'clean', 'power', 'temp', 'light', 'wipe', 'sleep']) { const f = A[k]; A[k] = (...a) => { U.und = null; return f.apply(A, a); }; }
 let holding = 0;
+for (const k of ['tank', 'tankgo']) { const f = A[k]; A[k] = (...a) => { if (U.v === 'box') U.pick = null; return f.apply(A, a); }; }
+{ const f = A.takeout; A.takeout = () => { f.apply(A); if (U.v === 'box') quiet(); }; }
 function pellets() { const g = $('#pel'); if (!g || calm) return; g.innerHTML = [...Array(12)].map((_, i) => `<circle cx="${110 + i * 22}" cy="48" r="2" fill="#22303d"/>`).join(''); [...g.children].forEach((c, i) => { c.animate([{ transform: 'none' }, { transform: `translateY(${60 + (i * 37) % 70}px)`, opacity: 0 }], { duration: 1900 + i * 70 }).onfinish = () => c.remove(); }); feedT = performance.now() + 2200; }
 
 /* 물고기 위 아이콘: 상세정보와 관심. 누르거나, 누른 채 끌어다 놓아도 된다 */
@@ -992,16 +1001,16 @@ function swim(dt) {
 /* skip: 끌기로 처리한 누름은 뒤따라오는 클릭을 무시한다 */
 let skip = 0;
 box.addEventListener('pointerdown', (e) => {
-  skip = 0; const inS = U.v === 'deco' && e.target.closest('#scene') && !e.target.closest('.lb'), g0 = inS && document.elementsFromPoint(e.clientX, e.clientY).map((x) => x.closest('.deco')).find(Boolean); if (!g0) return; e.preventDefault(); skip = 1;
+  skip = 0; const inS = ed() && e.target.closest('#scene') && !e.target.closest('.lb'), g0 = inS && document.elementsFromPoint(e.clientX, e.clientY).map((x) => x.closest('.deco')).find(Boolean); if (!g0) return; e.preventDefault(); skip = 1;
   // 겹쳐 있으면 끌 때는 고른 것이 우선이다. 끌지 않고 누르기만 하면 앞에 있는 것으로 선택이 바뀐다
   const hit = +g0.dataset.i, cur = U.pick?.[0] === 'deco' ? U.pick[1] : hit, q = $(`.deco[data-i="${cur}"]`)?.getBoundingClientRect(), keep = q && e.clientX > q.left && e.clientX < q.right && e.clientY > q.top && e.clientY < q.bottom;
   const i = keep ? cur : hit, d = T().deco[i]; U.pick = ['deco', i]; U.dd = ''; show();
-  let moved = 0; const g = $(`.deco[data-i="${i}"]`), at = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform($('#scene').getScreenCTM().inverse()), p0 = at(e), ox = p0.x - d[1], oy = p0.y - d[2];
+  let moved = 0; const g = $(`.deco[data-i="${i}"]`), at = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform($('#scene').getScreenCTM().inverse()), p0 = at(e), oy = p0.y - d[2]; let ox = p0.x - d[1];
   const mv = (v) => {
-    const p = at(v); if (!moved) { if (Math.hypot(p.x - p0.x, p.y - p0.y) < 2) return; moved = 1; step(); } d[1] = clamp(p.x - ox, 30, 450); d[2] = clamp(p.y - oy, YMIN, YMAX); g.setAttribute('transform', place(d[1], d[2], gs(d))); g.setAttribute('opacity', layer(d[2]) ? 1 : 0.7);
+    const p = at(v); if (!moved) { if (Math.hypot(p.x - p0.x, p.y - p0.y) < 2) return; moved = 1; step(); if (U.v === 'box') { $('#scene').style.transform = ''; $('.f').classList.add('drag'); ox = 0; return; } } d[1] = clamp(p.x - ox, 30, 450); d[2] = clamp(p.y - oy, YMIN, YMAX); g.setAttribute('transform', place(d[1], d[2], gs(d))); g.setAttribute('opacity', layer(d[2]) ? 1 : 0.7);
     ['.bd', '.lb'].forEach((q) => $$(q).forEach((b, z) => b.classList.toggle('now', z === layer(d[2]))));
   };
-  const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); if (!moved) U.pick = ['deco', hit]; show(); };
+  const up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); $('.f').classList.remove('drag'); if (!moved) U.pick = ['deco', hit]; show(); };
   addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
 });
 /* 보관함 칸을 길게 누르거나 오른쪽 버튼으로 누르면 자세히. 목록을 넘기는 중이면 취소한다 */
@@ -1011,16 +1020,16 @@ box.addEventListener('pointerdown', (e) => {
   const tm = setTimeout(() => { end(); skip = 1; A.bsel(b.dataset.l); }, 420); addEventListener('pointermove', mv); addEventListener('pointerup', end); addEventListener('pointercancel', end);
 });
 box.addEventListener('contextmenu', (e) => { const b = e.target.closest('.slot[data-l]'); if (!b) return; e.preventDefault(); if (!U.bm || U.bs !== b.dataset.l) A.bsel(b.dataset.l); });
-/* 띠에서 어항으로 끌어다 놓기. 띠 안에서 움직이면 목록 넘기기, 띠 밖으로 나가면 끌기다 */
+/* 꾸미기 띠나 보관함에서 어항으로 끌어다 놓기. 끄는 동안 보관함은 비켜난다. 띠 안에서 움직이면 목록 넘기기, 띠 밖으로 나가면 끌기다 */
 box.addEventListener('pointerdown', (e) => {
-  const b = e.target.closest('.st[data-k]'); if (!b || !b.dataset.k.startsWith('own.')) return; let gh = null, out = false;
+  const b = e.target.closest('.st[data-k],.slot[data-l]'), key = b && (b.dataset.k || b.dataset.l); if (!b || e.button || !key.startsWith('own.')) return; let gh = null, out = false; const s = b.closest('.strip,.bx').getBoundingClientRect(), px = U.v === 'box' ? pan() : 0;
   const at = (v) => new DOMPoint(v.clientX, v.clientY).matrixTransform($('#scene').getScreenCTM().inverse()), lit = (z) => ['.bd', '.lb'].forEach((q) => $$(q).forEach((x, i) => x.classList.toggle('now', i === z)));
   const mv = (v) => {
-    const p = at(v), s = $('.strip').getBoundingClientRect(); out = !(v.clientX > s.left && v.clientX < s.right && v.clientY > s.top && v.clientY < s.bottom);
-    if (!gh) { if (!out) return; gh = b.querySelector('svg').cloneNode(true); gh.id = 'ghost'; $('.f').append(gh); }
-    gh.style.left = p.x + 'px'; gh.style.top = p.y + 'px'; lit(out ? layer(clamp(p.y, YMIN, YMAX)) : -1);
+    const p = at(v); out = (gh && U.v === 'box') || !(v.clientX > s.left && v.clientX < s.right && v.clientY > s.top && v.clientY < s.bottom);
+    if (!gh) { if (!out) return; gh = b.querySelector('svg').cloneNode(true); gh.id = 'ghost'; $('.f').append(gh); $('.f').classList.add('drag'); }
+    gh.style.left = p.x - px + 'px'; gh.style.top = p.y + 'px'; lit(out ? layer(clamp(p.y, YMIN, YMAX)) : -1);
   };
-  const end = (v) => { removeEventListener('pointermove', mv); removeEventListener('pointerup', end); removeEventListener('pointercancel', end); if (!gh) return; gh.remove(); skip = 1; const p = at(v); if (v.type === 'pointerup' && out) A.take(b.dataset.k, p.x, p.y); else show(); };
+  const end = (v) => { removeEventListener('pointermove', mv); removeEventListener('pointerup', end); removeEventListener('pointercancel', end); $('.f').classList.remove('drag'); if (!gh) return; gh.remove(); skip = 1; const p = at(v); if (v.type === 'pointerup' && out) { A.take(key, p.x, p.y); if (U.v === 'box') quiet(); } else show(); };
   addEventListener('pointermove', mv); addEventListener('pointerup', end); addEventListener('pointercancel', end);
 });
 /* 물고기를 누르면 바로 아이콘이 뜬다. 그대로 끌어서 아이콘 위에서 떼면 선택된다 */
@@ -1044,7 +1053,7 @@ document.addEventListener('click', (e) => {
   const o = e.target.closest('[data-open]'); if (o) { openV(o.dataset.open); scrollTo(0, 0); return; }
   const b = e.target.closest('#box [data-a]'); if (b && !b.disabled && !e.target.closest('.deco')) { if (U.dd && b.dataset.a === 'wave') { U.dd = ''; show(); } else if (b.dataset.a === 'wave') wave(e); else if (!(e.detail && b.matches('.sw[data-a^="bub:"]'))) run(b); }
 });
-addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && U.v === 'deco' && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.shot) A.shotx(); else if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && U.bs) A.bsel(''); else if (e.key === 'Escape' && U.sum) A.sum(); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
+addEventListener('keydown', (e) => { const dir = { ArrowUp: 'u', ArrowDown: 'd', ArrowLeft: 'l', ArrowRight: 'r' }[e.key]; if (dir && ed() && U.pick) { e.preventDefault(); A.nudge(dir); } if (e.key === 'Escape' && U.shot) A.shotx(); else if (e.key === 'Escape' && U.tip) A.tip(''); else if (e.key === 'Escape' && U.bs) A.bsel(''); else if (e.key === 'Escape' && U.sum) A.sum(); else if (e.key === 'Escape' && big) setBig(false); if ((e.key === 'Enter' || e.key === ' ') && e.target.closest?.('#scene [data-a]')) { e.preventDefault(); run(e.target.closest('[data-a]')); } });
 function size() {
   const f = $('.f'); if (!big) { box.style.cssText = ''; const k = box.clientWidth / 480; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`; return; }
   const w = innerWidth, h = innerHeight, turn = h > w, k = Math.min((turn ? h : w) / 480, (turn ? w : h) / 270); box.classList.toggle('turn', turn); box.style.width = 480 * k + 'px'; box.style.height = 270 * k + 'px'; f.style.transform = `scale(${k})`;

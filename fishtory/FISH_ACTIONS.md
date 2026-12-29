@@ -205,3 +205,20 @@ v0.39를 직접 눌러 본 사용성 테스트를 반영했다. 게임 규칙과
 - 제안: 다 쓴 칸은 비워 두고 뒤의 것을 당기지 않는다. 연달아 누를 때 옆의 것이 눌리지 않게 하려는 것이다.
 - 결정(v0.44): 수초는 누르면 심긴 채로 꾸미기 화면이 열린다. 완료를 누르면 보관함으로 돌아온다.
 - 제안(v0.44): 장식품도 자리가 중요해서 수초와 같게 한다.
+
+## 보관함 연속 사용 (v0.45)
+
+v0.44에서 수초를 누르면 꾸미기로 넘어가던 것을 바꿨다. 보통 여러 개를 이어서 꺼내기 때문이다.
+
+- 결정: 하나를 꺼내도 보관함은 닫히지 않는다.
+- 결정: 조작 방법(누르기, 길게 누르기)을 글로 적지 않는다.
+- 제안: 수초와 장식품은 보관함을 연 채로 어항에서 바로 끌어 옮긴다. 끄는 동안에는 보관함이 비켜난다.
+- 제안: 보관함 뒤에 가려지는 것을 고르면 어항이 왼쪽으로 밀려 보인다.
+- 제안: 되돌리기는 5초 제한 없이 여러 단계다. 보관함을 닫으면 저장되고 기록은 비운다.
+- 제안: 눈에 바로 보이는 일은 알림을 띄우지 않는다. 안 맞는 물고기, 바뀐 점수, 쓸 수 없는 이유만 알린다.
+
+참고한 자료
+- Township 편집 모드: https://playrix.helpshift.com/hc/en/3-township/faq/15052-removing-or-rearranging-buildings-in-my-town
+- Story of Seasons 편집 모드: https://www.storyofseasons.com/sos/farm4.html
+- Animal Crossing New Horizons 꾸미기: https://www.gamerguides.com/animal-crossing-new-horizons/guide/your-island
+- Game UI design tips: https://gamedeveloper.com/design/game-ui-design
