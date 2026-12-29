@@ -22,3 +22,8 @@
 - Neko Atsume: https://m-s-y.com/en/app/review/neko-atsume/
 - Tap Tap Fish AbyssRium Classic: https://m-s-y.com/en/app/review/tap-tap-fish/
 - Megaquarium: https://en.wikipedia.org/wiki/Megaquarium
+
+## 초안에서 화면마다 정한 것 (제안)
+- 보관함: 어항 아래 서랍 한 줄. 고르면 제목 줄이 문장과 버튼으로 바뀐다. 팔기와 궁합 전체는 자세히.
+- 꾸미기: 왼쪽 띠와 전경, 중경, 후경은 그대로. 위 막대는 취소, 빼기, 완료만 두고 키 고정과 한꺼번에 하는 기능은 더보기로 모았다.
+- 도감: 만나지 못한 것은 그림자. 누르면 다음 목표 하나만 보이고 수치는 자세히.
