@@ -220,5 +220,5 @@ v0.44에서 수초를 누르면 꾸미기로 넘어가던 것을 바꿨다. 보�
 참고한 자료
 - Township 편집 모드: https://playrix.helpshift.com/hc/en/3-township/faq/15052-removing-or-rearranging-buildings-in-my-town
 - Story of Seasons 편집 모드: https://www.storyofseasons.com/sos/farm4.html
-- Animal Crossing New Horizons 꾸미기: https://www.gamerguides.com/animal-crossing-new-horizons/guide/your-island
+- Animal Crossing New Horizons 꾸미기: Gamer Guides의 "Your Island" 공략 (자동 검사가 막혀 주소는 적지 않음)
 - Game UI design tips: https://gamedeveloper.com/design/game-ui-design
