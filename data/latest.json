@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-28T17:39:48.743Z",
+  "generatedAt": "2026-12-29T04:09:26.353Z",
   "date": "2026-12-29",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "city": "서울",
-        "temperature": -4,
+        "temperature": 1.4,
         "condition": "맑음",
-        "max": 3,
-        "min": -5.5,
-        "precipitationChance": 0
+        "max": 2.7,
+        "min": -6.3,
+        "precipitationChance": 2
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "city": "서울",
-        "pm10": 44.7,
-        "pm10Grade": "보통",
-        "pm25": 30.3,
-        "pm25Grade": "보통"
+        "pm10": 18.9,
+        "pm10Grade": "좋음",
+        "pm25": 14.3,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "baseDate": "2026-12-28",
         "rates": {
@@ -52,31 +52,31 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7404.1,
+            "price": 7418.97,
             "previousClose": 7430.93,
-            "change": -26.83,
-            "changePct": -0.36,
+            "change": -11.96,
+            "changePct": -0.16,
             "date": "2026-12-28",
-            "asOf": "2026-12-28T17:39:40.000Z",
-            "closed": false,
+            "asOf": "2026-12-28T21:36:52.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27798.22,
+            "price": 27924.63,
             "previousClose": 28003.51,
-            "change": -205.29,
-            "changePct": -0.73,
+            "change": -78.88,
+            "changePct": -0.28,
             "date": "2026-12-28",
-            "asOf": "2026-12-28T17:39:48.000Z",
-            "closed": false,
+            "asOf": "2026-12-28T22:15:59.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           }
         ]
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5246.43,
-            "previousClose": 5223.44,
-            "change": 22.99,
-            "changePct": 0.44,
-            "date": "2026-12-24",
-            "asOf": "2026-12-28T11:05:40.000Z",
-            "closed": true,
+            "price": 5217.77,
+            "previousClose": 5139.09,
+            "change": 78.68,
+            "changePct": 1.53,
+            "date": "2026-12-29",
+            "asOf": "2026-12-29T03:49:20.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 737.23,
-            "previousClose": 740.53,
-            "change": -3.3,
-            "changePct": -0.45,
-            "date": "2026-12-24",
-            "asOf": "2026-12-28T11:05:40.000Z",
-            "closed": true,
+            "price": 753.55,
+            "previousClose": 737.7,
+            "change": 15.85,
+            "changePct": 2.15,
+            "date": "2026-12-29",
+            "asOf": "2026-12-29T03:49:20.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "items": [
           {
-            "title": "'두산→LG' 박동원 보상선수, 애틋한 작별 인사…동료들도 뭉클했다 \"전력으로 승부하자, 지훈아\"",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9acXp1YkdjVFJuS2NHSEZzd2ZoWmhnazBZZ0wzaUNCRWV4Tno2dW1UVnhoYkdEbDdsTXpXcWFoMThUa3NyN3UtYW1hdW5HYjd0M1kzdmNMdWlyNjI1d1o4b3hZa0NSMnlrRUHSAW9BVV95cUxOMFc4SXhZN1dxZjFXY1RDNEV0dzg4ZlJReElJZC1DVXBDNG1faGhadTM1cGp1YXQwc2dfbTJneUh5Y3ZzSjlfaktsSDJPMkMyQWpWWHUtTi1hcDg0Q3p1RzFBWWZGaTAtQmxLOVpIV1E?oc=5",
-            "source": "머니투데이",
-            "publishedAt": "2026-12-28T16:10:00.000Z"
+            "title": "'사망설' 임옥서, 자택서 숨진 채 발견..향년 33세 [Oh!차이나]",
+            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGhlZV9NSHVvM2Y4akpaR3VJd3FOM1F0NVkwUnlKdThHVDlickxDaDY0eVZzTjM4NG1Bb3d2bk0wdUIxUjhVREhGREpHQ2t6WWhILWtYUXNRVzVyb1M4M3hwYVNvc183RTUySlZRWVFJVlFySnFSYmNQeEpZWkhoRVY0R1dfQzZ2MUFFMGVLeG1PaGfSAacBQVVfeXFMTnJtSFEwa1BuVExDaHhNQUlxOUJDUWFZMEw5WklEZlpMRnR2RmpDUFdmdE0yM3BkMzgtUjFESG85SzlnLXRLMy1kYXV1UmtYUmFTRERjQ0VzRk8zSERGS0dYV3RpaVR6VjZocm1aM05pLWZPbmlrcGw5OGJLWnhpZk1oYlFuWWtWejBzdlRzMlI2MWZXTTh2NG05Umk0cnVuQm1qYmhwU2M?oc=5",
+            "source": "Chosunbiz",
+            "publishedAt": "2026-12-29T03:11:15.000Z"
           },
           {
-            "title": "여자농구 ‘꼴찌’ 하나은행, KB 이어 삼성생명도 제압…2연승",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NWE9Dc0Q4SjRuU1lrWF9uLVVSZVZFU2ExeU1GbWNlNTFKWnI0ZUNDdHN4T1g3M09lZ1k2SS1DV0l3ODhKUlEyd2ZVMDk4emppWk1jZVJQY3dHT1VFd080eWVfVzNMdHRTTFZkVVV1RDUwNnBi0gFmQVVfeXFMTjlmTUZsTFFYc1lWamM2MkFiOTc0UUdDRVVVVW9ad0xaalJwRXpfNklFM1pKLUpCME94TUtCaFI3YzlsWW9odGEycHU0QkVFNVhyempYeWVTWTl2UU11TU1jbHRmWUh3?oc=5",
-            "source": "동아일보",
-            "publishedAt": "2026-12-28T16:01:50.000Z"
+            "title": "친청계, 김민석 징계 기각에 \"납득 불가\"‥\"형평성 맞나\"",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzd2lPTnlZZlV2VXU0VkdzYTM4cmtrdlM0dXhxakJ0Y3FkY2pTOFlVczY4WTZxcmF4WXZ2eXdxckZ5X0R3OXVraHM0MURwY1VTS0RHOUhaYzFCNXZPa3ZjcUphV2NyTk5yV1BKMFFNQzYzeHBzYjVjd3J30gF6QVVfeXFMTzBMUFVDUHFhZEp1T0pIb3Fkb3BKUW8zUEhOQjhaeE1BNnN5SUNmMHN4TEtZR20zRGFCSTN6bXMwakh1c0tnNEtnMDFwUTgxcWtISWhLSTdUZ2xpYS1aV1VIejlDUTMwaE8xWE82blJvZXVDS1NpQXdLTXc?oc=5",
+            "source": "MBC 뉴스",
+            "publishedAt": "2026-12-29T02:37:36.000Z"
           },
           {
-            "title": "우크라, 자국산 미사일로 러 타격… 美·이란 협상시계는 멈춰",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcERaTC1tQlFmakZ0c0RHSEpQa3VTYzlUdDZTUUhENHVHRnVwbzNMejBLemd1U01GcUNPQmlrWjJLOEZ1WUFCRWh6dVdIZkVjSVNvS29faHE5bXVtZEhyTlpjdXZuSVE4cWJkX3U3em9NSk43Nzg5c1BKc1IyM3pubUt5dzV1V1BQZGVWbmJhdnllbXJlX1FkQ2xEUlZmdw?oc=5",
+            "title": "김연경, ‘MBC 방송연예대상’ 수상할까…‘신인감독2’ 시청률+화제성 싹쓸이",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUI4U0lQTHRUVVFaOGtFcU92dk1jZWNRX3hvcUl6NHlXemNzZnB4UVBxUEprZi15Y19naTU5SUl6ZEU2YnlSNlVaNE1GeWVmZkU0MDV4aVc2dGJKdzloYkUxR0NUMS1EMDBEdW1mMzFyNHd2U1dqZWVlVmRoWnJHVjBVOWhqZDN5U0M2NHVhaw?oc=5",
             "source": "조선일보",
-            "publishedAt": "2026-12-28T15:45:00.000Z"
+            "publishedAt": "2026-12-29T02:24:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-28T17:39:48.743Z",
+      "updatedAt": "2026-12-29T04:09:26.353Z",
       "data": {
         "items": [
           {
             "title": "Why has the US struck Cuba and what do we know so far?",
             "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-28T16:36:02.000Z"
+            "publishedAt": "2026-12-29T02:58:07.000Z"
           },
           {
-            "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-            "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+            "title": "How Canada is turning its cultural hits into a soft power play",
+            "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-28T14:47:15.000Z"
+            "publishedAt": "2026-12-29T00:08:40.000Z"
           },
           {
-            "title": "Why has the US launched an attack on Cuba?",
-            "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+            "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-28T14:19:07.000Z"
+            "publishedAt": "2026-12-29T00:02:30.000Z"
           }
         ]
       }
