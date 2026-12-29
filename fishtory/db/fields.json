@@ -36,7 +36,7 @@
   {"key": "plants.days", "name": "한 단계 자라는 기간", "where": "도감 > 수초, 상점", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "plants.light", "name": "필요한 빛", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "tanks.algae", "name": "이끼", "where": "어항 화면, 어항 요약", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
-  {"key": "fish.gh", "name": "맞는 물의 경도", "where": "도감 상세", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "fish.gh", "name": "맞는 물의 경도", "where": "도감 상세, 상점, 수질 설명", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.no3", "name": "질산염 한도", "where": "수질 설명", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.clean", "name": "이끼 먹는 힘", "where": "도감 상세, 어항 요약", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "fish.src", "name": "사육 정보 출처", "where": "도감 상세", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
@@ -47,5 +47,6 @@
   {"key": "plants.temp", "name": "수초에 맞는 온도", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "plants.ph", "name": "수초에 맞는 pH", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
   {"key": "plants.sci", "name": "수초 학명", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
-  {"key": "plants.src", "name": "수초 정보 출처", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
+  {"key": "plants.src", "name": "수초 정보 출처", "where": "도감 > 수초", "show": true, "hiddenOn": "", "reason": "", "suggest": ""},
+  {"key": "tanks.gh", "name": "어항 경도", "where": "전체 관리 > 수질", "show": true, "hiddenOn": "", "reason": "", "suggest": ""}
 ]

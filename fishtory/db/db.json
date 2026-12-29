@@ -1,10 +1,10 @@
 {
   "_설명": "피싱토리 시안용 정보 원본. 숨기기로 한 정보도 여기서는 지우지 않는다. 온도, pH, 경도(gh), 크기, 무리, 어항 크기, 수초 특성은 src의 자료에서 옮겼다. 가격, 배부름, 건강, 견디는 힘, 산소, 자라는 날수는 게임용 값이다. 어종 하나를 통째로 숨길 때는 hide를 적는다.",
-  "player": {"day": 12, "weather": ["맑음", "맑음", "흐림", "비", "흐림", "맑음", "눈"], "energy": 35, "energyMax": 50, "gold": 320, "goldInfinite": true, "food": 8, "plant": 2, "bacteria": 2, "phkit": 3},
+  "player": {"day": 12, "weather": ["맑음", "맑음", "흐림", "비", "흐림", "맑음", "눈"], "energy": 35, "energyMax": 50, "gold": 320, "goldInfinite": true, "food": 8, "plant": 2, "bacteria": 2, "phkit": 3, "mineral": 2, "tapGh": 3},
   "rules": {"feed": 25, "drop": 25, "hungry": 40, "over": 80, "stopDays": 2, "growDays": 5},
   "tanks": [
-    {"id": "t1", "name": "어항 1", "vol": 120, "temp": 24, "flow": "약", "light": "밝게", "no3": 24, "ph": 6.8, "fish": ["neon", "neon", "neon", "neon", "neon", "neon", "neon", "neon", "cory", "cory", "cory", "cory", "cory", "cory", "oto", "oto", "oto", "oto", "oto", "oto"], "nh3": 0.05, "no2": 0.04, "o2": 6.6, "algae": 45},
-    {"id": "t2", "name": "어항 2", "vol": 41, "temp": 24, "flow": "약", "light": "은은하게", "no3": 12, "ph": 7.6, "fish": ["guppy", "guppy", "guppy", "shrimp", "shrimp", "shrimp", "shrimp", "shrimp", "shrimp", "nerite"], "nh3": 0.01, "no2": 0.01, "o2": 7.0, "algae": 30}
+    {"id": "t1", "name": "어항 1", "vol": 120, "temp": 24, "flow": "약", "light": "밝게", "no3": 24, "ph": 6.8, "gh": 6, "fish": ["neon", "neon", "neon", "neon", "neon", "neon", "neon", "neon", "cory", "cory", "cory", "cory", "cory", "cory", "oto", "oto", "oto", "oto", "oto", "oto"], "nh3": 0.05, "no2": 0.04, "o2": 6.6, "algae": 45},
+    {"id": "t2", "name": "어항 2", "vol": 41, "temp": 24, "flow": "약", "light": "은은하게", "no3": 12, "ph": 7.6, "gh": 14, "fish": ["guppy", "guppy", "guppy", "shrimp", "shrimp", "shrimp", "shrimp", "shrimp", "shrimp", "nerite"], "nh3": 0.01, "no2": 0.01, "o2": 7.0, "algae": 30}
   ],
   "plants": [
     {"id": "val", "name": "발리스네리아", "one": "리본처럼 길게 뻗는 키다리", "days": 4, "light": "은은해도 됨", "speed": "빠름", "co2": "낮음", "height": "20~30cm 이상", "layer": "후경", "temp": "20~28", "ph": "6.0~8.0", "sci": "Vallisneria spiralis", "src": [["Tropica", "https://tropica.com/en/plants/plantdetails/4503/4503"], ["Flowgrow", "https://flowgrow.de/db/aquaticplants/vallisneria-spiralis"]]},
