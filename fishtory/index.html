@@ -230,6 +230,11 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 .toast{max-width:330px;overflow:hidden;text-overflow:ellipsis}.f .toast>span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal;word-break:keep-all}
 .f button .el{color:inherit}.f .bx button.slot.sel i:not(.i){color:var(--ink);background:#ffffffb0}.f .wl .wa .dd>div{left:auto;right:0;min-width:146px}.f .wl .wa .dd>div button{min-height:31px}.mvr{margin-bottom:5px}.rep{left:84px;right:84px}
 .kv>*{min-width:0}.acts button{min-width:0}
+/* v0.61 도감 상세 */
+.wd .dh{min-height:34px}.dts{display:flex;border-bottom:1px solid var(--line);flex:none}.f .det .dts button{flex:1;width:auto;margin:0 0 -1px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mut);min-height:22px}.f .det .dts button.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:700}
+.det .hv{min-height:19px;margin-top:4px;border-bottom:1px solid var(--line)}.stp{padding-top:3px}.stp>div{display:grid;grid-template-columns:13px minmax(0,1fr) auto;gap:5px;align-items:center;line-height:19px;font-size:12px;color:var(--mut)}.stp i{width:12px;height:12px;border:1px solid var(--mut);border-radius:50%;font-style:normal;font-size:9px;line-height:10px;text-align:center}.stp .ok1{color:var(--ink)}.stp .ok1 i{background:var(--ok);border-color:var(--ok);color:#fff}
+.cg.ev{gap:7px 14px;margin-top:6px}.inf span,.wh{color:var(--mut)}.wh{padding:1px 0 6px}.wh .pr{font-size:11.500px;min-height:17px}.wh b{font-weight:600}
+.inf>div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid #e3e9ee;font-size:12px;line-height:1.3}.inf b{font-weight:500;overflow-wrap:anywhere;word-break:keep-all}
 /* v0.59 꾸미기: 고르는 동안은 아래 서랍, 놓는 동안은 서랍이 사라진다. 완료와 닫기는 늘 오른쪽 위, 되돌리기는 늘 왼쪽 위 */
 .f:has(.dw0){background:#c9d5df}.f:has(.dk) #scene{border-radius:14px}
 .cor{position:absolute;top:5px;display:flex;gap:4px}.cor.l{left:5px}.cor.r{right:5px;flex-direction:column;align-items:flex-end}.f .cor button{width:27px;height:26px;padding:0;display:grid;place-content:center;justify-items:center;background:#fbfcfdee}.f .cor .ok{width:42px;height:38px;border-radius:9px;background:var(--ok);border-color:var(--ink);color:#fff;font-size:11px;line-height:1.1}.f .cor .ok svg.i{width:17px;height:17px;stroke-width:3}
@@ -247,7 +252,7 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.60</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.61</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -494,7 +499,7 @@ function scene(edit) {
 }
 
 /* ---------- 화면 ---------- */
-const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'all', dw: 1, hold: null, drg: null, sp: '', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: '전체', dexk: 'fish', dexp: 'val', box: 'all', ord: [], bs: '', rep: null, undo: null, qty: 1, why: 0, side: 0, sz: null, und: null, hist: [], redo: [], ret: null, use: '', known: {}, ask: 0, ep: '', set: 'save', bub: 0, fp: [240, 120] };
+const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'all', dt: 'mine', dw: 1, hold: null, drg: null, sp: '', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: '전체', dexk: 'fish', dexp: 'val', box: 'all', ord: [], bs: '', rep: null, undo: null, qty: 1, why: 0, side: 0, sz: null, und: null, hist: [], redo: [], ret: null, use: '', known: {}, ask: 0, ep: '', set: 'save', bub: 0, fp: [240, 120] };
 /* ---------- 팝업과 정보 목록의 공통 규칙 ----------
    1단계 이름과 급한 상태: 머리줄. 이름은 한 줄, 넘치면 말줄임. 닫기 같은 버튼의 자리는 고정
    2단계 지금 정할 때 필요한 상태: 태그. 문제가 있는 것만 색으로, 안전한 것은 묶어서 하나로
@@ -762,13 +767,22 @@ const stars = (k) => { const own = S.tanks.flatMap((t) => t.fish).filter((f) => 
 const cell = (key, a, b) => (b ? V(key, () => `<div><span>${a}</span><b>${b}</b></div>`) : ''), srcs = (x) => x.src.map((y) => y[0]).join(', ');
 const dexHead = () => `<div class="pan">${rail([['fish', 'fish', '물고기', 'dexk:fish'], ['plant', 'deco', '수초', 'dexk:plant']], U.dexk)}<div class="con">`;
 const dexLine = (n, m) => `<h5 class="ln"><b>발견 ${n}/${m}</b>${combo('dexf', U.dexf, ['전체', '함께', '미발견'].map((x) => [x, x]), 'dexf', 'r')}</h5>`;
-const marks = (st, L) => `<div class="acts" style="gap:3px;font-size:12px;text-align:center">${L.map((x, i) => `<span class="${st[i] ? 'b0' : ''}" style="flex:auto;border-radius:4px;padding:1px 2px;${st[i] ? 'color:#fff' : 'border:1px dashed var(--line)'}">${x}</span>`).join('')}</div>`;
+/* 도감 상세: 내 기록(어디에 몇 마리, 수집 단계), 환경, 자료(먹이, 고향, 학명, 출처)로 나눈다 */
+const dexDet = (img, name, one, where, u, st, steps, env, info) => {
+  const W2 = where.filter((x, i) => x[1] || i === where.length - 1), n = W2.reduce((q, x) => q + x[1], 0), k = U.dt;
+  return `<div class="dh">${img}<div><h4 class="c2">${name}</h4>${one ? `<small>${one.split('.')[0]}</small>` : ''}</div></div><div class="dts" role="tablist">${[['mine', '내 기록'], ['env', '환경'], ['info', '자료']].map(([v, l]) => B(l, 'dt:' + v, v === k ? 'on' : '', `role="tab" aria-selected="${v === k}"`)).join('')}</div>` + (k === 'info' ? `<div class="inf">${info}</div>` : k === 'env' ? `<div class="cg ev">${env}</div>`
+    : `<div class="pr hv"><b>가진 수</b><b>${num(n)}${u}</b></div><div class="wh">${W2.map(([w, c]) => `<div class="pr">${el(w)}<b>${num(c)}${u}</b></div>`).join('')}</div>
+    <div class="pr hv"><b>수집 단계</b><b>${st.filter(Boolean).length}/3</b></div><div class="stp">${steps.map(([l, v], i) => `<div class="${st[i] ? 'ok1' : ''}"><i>${st[i] ? '✓' : ''}</i><span class="el">${l}</span><b>${st[i] ? '' : v || ''}</b></div>`).join('')}</div>`);
+};
+const inf = (key, a, b) => (b ? V(key, () => `<div><span>${a}</span><b>${b}</b></div>`) : '');
 /* 수초 수집 단계: 발견, 무성하게 키우기, 다듬어서 새싹 나누기 */
 const pstars = (k) => { const p = S.pseen[k]; return [p, p && p.g === 2, p && p.cut].map((x) => (x ? 1 : 0)); };
 function dexPlant() {
   const has = (k) => S.tanks.some((t) => t.deco.some((d) => d[0] === k)), n = db.plants.filter((x) => S.pseen[x.id]).length;
   const L = db.plants.filter((x) => (U.dexf === '함께' ? has(x.id) : U.dexf === '미발견' ? !S.pseen[x.id] : 1)), x = PL[U.dexp], st = pstars(x.id);
-  const d = st[0] ? `<div class="dh">${dimg(x.id, 34, S.pseen[x.id].g)}<div><h4>${x.name}</h4>${V('plants.one', () => `<small>${x.one.split('.')[0]}</small>`)}</div></div>${marks(st, ['발견', '무성하게', '나누기'])}<div class="cg">${cell('plants.light', '빛', x.light)}${cell('plants.speed', '자라는 속도', x.speed)}${cell('plants.days', '한 단계', `약 ${x.days}일`)}${cell('plants.speed', '질산염 줄임', `하루 최대 ${clear(x.id, T())}`)}${cell('plants.co2', '이산화탄소', x.co2)}${cell('plants.layer', '어울리는 층', x.layer)}${cell('plants.temp', '온도', x.temp && x.temp + '°C')}${cell('plants.ph', 'pH', x.ph)}${cell('plants.height', '키', x.height)}</div>${V('plants.sci', () => `<small>학명: ${x.sci}</small>`)}${V('plants.src', () => `<small>출처: ${srcs(x)}</small>`)}`
+  const d = st[0] ? dexDet(dimg(x.id, 34, S.pseen[x.id].g), x.name, shown('plants.one') ? x.one : '', [...S.tanks.map((t) => [t.name, t.deco.filter((q) => q[0] === x.id).length]), ['보관함', own(x.id)]], '포기', st, [['처음 만나기'], ['무성하게 키우기'], ['다듬어서 새싹 나누기']],
+    cell('plants.light', '빛', x.light) + cell('plants.speed', '자라는 속도', x.speed) + cell('plants.temp', '온도', x.temp && x.temp + '°C') + cell('plants.ph', 'pH', x.ph) + cell('plants.co2', '이산화탄소', x.co2) + cell('plants.layer', '어울리는 층', x.layer) + cell('plants.days', '한 단계', `약 ${x.days}일`) + cell('plants.speed', '질산염 줄임', `하루 최대 ${clear(x.id, T())}`),
+    inf('plants.height', '키', x.height) + inf('plants.sci', '학명', x.sci) + inf('plants.src', '출처', srcs(x)))
     : `<div class="pic"><span style="filter:brightness(0);opacity:.28">${dimg(x.id, 30)}</span></div><h4>???</h4><small>상점에서 새싹을 데려오면 정보가 열려요.</small>${B('상점에서 보기', 'find2:' + x.id, 'go')}`;
   return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.plants.length)}<div class="items sc">${L.map((y) => { const q = pstars(y.id); return B(`<span${q[0] ? '' : ' style="filter:brightness(0);opacity:.28"'}>${dimg(y.id, 30, q[0] ? S.pseen[y.id].g : 1)}</span>${el(q[0] ? y.name : '???')}<small>${q.map((z) => (z ? '●' : '○')).join(' ')}</small>`, 'dexp:' + y.id, y.id === U.dexp ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
 }
@@ -776,7 +790,10 @@ function dex() {
   if (U.dexk === 'plant') return dexPlant();
   const n = db.fish.filter((f) => S.seen[f.id]).length, has = (k) => S.tanks.some((t) => t.fish.some((f) => f.k === k));
   const L = db.fish.filter((f) => (U.dexf === '함께' ? has(f.id) : U.dexf === '미발견' ? !S.seen[f.id] : 1)), f = F[U.dex], ok = S.seen[f.id], st = stars(f.id);
-  const d = ok ? `<div class="dh">${pic(f.id, 46)}<div><h4>${f.name}</h4>${V('fish.one', () => `<small>${f.one.split('.')[0]}</small>`)}</div></div>${marks(st, ['발견', '함께', '7일 건강'])}<div class="cg">${cell('fish.temp', '온도', f.temp.join('~') + '°C')}${cell('fish.ph', 'pH', f.ph)}${cell('fish.gh', '경도', f.gh && f.gh + ' dGH')}${cell('fish.o2', '산소', f.o2 + ' mg/L 이상')}${cell('fish.count', '무리', f.count)}${cell('fish.vol', '공간', f.vol + 'L 이상')}${cell('fish.tough', '나쁜 물 견딤', f.tough)}${f.clean ? cell('fish.clean', '이끼 청소', f.clean >= 2 ? '많이 먹음' : f.clean >= 1 ? '잘 먹음' : '조금 먹음') : cell('fish.size', '크기', f.size)}</div>${V('fish.eat', () => `<small>먹이: ${f.eat}</small>`)}${V('fish.home', () => `<small>고향: ${f.home}${f.clean ? V('fish.size', () => ` · 크기: ${f.size}`) : ''}</small>`)}${V('fish.sci', () => `<small>학명: ${f.sci}</small>`)}${V('fish.src', () => `<small>출처: ${srcs(f)}</small>`)}`
+  const best = Math.min(7, Math.max(0, ...S.tanks.flatMap((t) => t.fish).filter((x) => x.k === f.id && x.health >= 80).map((x) => x.days)));
+  const d = ok ? dexDet(pic(f.id, 46), f.name, shown('fish.one') ? f.one : '', [...S.tanks.map((t) => [t.name, t.fish.filter((x) => x.k === f.id).length]), ['보관함', S.bag.filter((x) => x.k === f.id).length]], '마리', st, [['처음 만나기'], ['어항에서 키우기'], ['건강 80 이상으로 7일', `${best}/7일`]],
+    cell('fish.temp', '온도', f.temp.join('~') + '°C') + cell('fish.ph', 'pH', f.ph) + cell('fish.gh', '경도', f.gh && f.gh + ' dGH') + cell('fish.o2', '산소', f.o2 + ' mg/L 이상') + cell('fish.count', '무리', f.count) + cell('fish.vol', '공간', f.vol + 'L 이상') + cell('fish.tough', '나쁜 물 견딤', f.tough) + (f.clean ? cell('fish.clean', '이끼 청소', f.clean >= 2 ? '많이 먹음' : f.clean >= 1 ? '잘 먹음' : '조금 먹음') : ''),
+    inf('fish.eat', '먹이', f.eat) + inf('fish.size', '크기', f.size) + inf('fish.home', '고향', f.home) + inf('fish.sci', '학명', f.sci) + inf('fish.src', '출처', srcs(f)))
     : `<div class="pic">${pic(f.id, 60, 1)}</div><h4>???</h4><small>상점에서 데려오면 정보가 열려요.</small>${B('상점에서 보기', 'find:' + f.id, 'go')}`;
   return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.fish.length)}<div class="items sc">${L.map((x) => { const s = stars(x.id); return B(`${pic(x.id, 30, !s[0])}${el(s[0] ? x.name : '???')}<small>${s.map((y) => (y ? '●' : '○')).join(' ')}</small>`, 'dex:' + x.id, x.id === U.dex ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
 }
@@ -867,7 +884,7 @@ const LIST = [
   ['deco', '꾸미기', ''],
   ['box', '보관함', '한 줄에 3칸이에요. 닫지 않고 계속 꺼내 쓰고, 어항 배경을 누르면 닫혀요. 용품은 하드모드에서 처음 한 번만 설명하고 그다음부터 바로 쓰며, 쓴 뒤 바뀐 수치를 알려줘요. 기본모드에서는 쓸 때마다 물어봐요.'],
   ['shop', '상점', '사기 전에 어느 어항에 맞는지 보여주고, 산 것은 보관하거나 그 자리에서 바로 넣고 배치할 수 있어요. 수량을 바꾸면 어항 궁합을 다시 계산해요. 보관함 버튼을 누르면 가진 것이 옆에 떠요. 사고팔고 옮긴 것은 5초 안에 되돌릴 수 있어요. 물고기, 장비, 꾸미기, 용품을 팔아요.'],
-  ['dex', '도감', '물고기와 수초를 따로 모아요. 수초는 발견, 무성하게, 나누기의 3단계예요.'],
+  ['dex', '도감', '물고기와 수초를 따로 모아요. 목록의 동그라미 3개는 수집 단계예요. 물고기는 처음 만나기, 어항에서 키우기, 건강 80 이상으로 7일 키우기이고, 수초는 발견, 무성하게, 나누기의 3단계예요.'],
   ['report', '하루 결과', '밤사이 수질과 물고기가 어떻게 바뀌었는지 알려줘요.'],
   ['hide', '감상', '왼쪽 위 눈 아이콘을 누르면 게임 버튼이 사라지고 캡쳐와 공유 버튼만 남아요. 캡쳐한 사진은 저장하거나 공유할 수 있어요. 눈을 다시 누르면 돌아와요.'],
 ];
@@ -1002,7 +1019,7 @@ const A = {
   putown(k) { const s0 = snap(), L = S.bag.filter((f) => f.k === k).sort((a, b) => b.health - a.health).slice(0, U.qty); if (!L.length || full(T(), k)) return; const n = A.enter(L.map((f) => f.id), S.ti); to('home'); trade(s0, `${F[k].name} ${n}마리, ${T().name}에 넣었어요`); },
   undo() { const u = U.und; if (!u) return; U.und = null; restore(u.s); const inShop = U.v === 'deco' && U.ret; U.hist = []; U.redo = []; if (inShop) goBack(); else if (['fish', 'deco'].includes(U.v)) to('home'); else show(); if (u.next) trade(u.next.s, u.next.m, u.next.b); else toast('되돌렸어요'); },
   sell(id) { const s0 = snap(), f = pull(id), p = fishPay(f); earn(p); if (!String(U.sel).startsWith('tk.')) U.sel = S.bag[0]?.id; else if (!T().fish.some((x) => 'tk.' + x.k === U.sel)) U.sel = S.bag[0]?.id ?? ''; show(); trade(s0, `+${num(p)} G · ${F[f.k].name} 팔았어요`); },
-  dex(k) { U.dex = k; show(); }, dexof(k) { to('dex', { dex: k, dexk: 'fish', dexf: '전체', bk: U.bub ? [U.v, U.bk, U.bub] : from('fishes') }); }, dexk(k) { U.dexk = k; U.dexf = '전체'; U.dd = ''; show(); }, dexp(k) { U.dexp = k; show(); },
+  dt(k) { U.dt = k; show(); }, dex(k) { U.dex = k; show(); }, dexof(k) { to('dex', { dex: k, dexk: 'fish', dexf: '전체', bk: U.bub ? [U.v, U.bk, U.bub] : from('fishes') }); }, dexk(k) { U.dexk = k; U.dexf = '전체'; U.dd = ''; show(); }, dexp(k) { U.dexp = k; show(); },
   dexf(k) { U.dexf = k; U.dd = ''; const pf = U.dexk === 'plant', l = pf ? db.plants.find((x) => (k === '미발견' ? !S.pseen[x.id] : k === '함께' ? S.tanks.some((t) => t.deco.some((d) => d[0] === x.id)) : 1)) : db.fish.find((f) => (k === '미발견' ? !S.seen[f.id] : k === '함께' ? stars(f.id)[1] : 1)); if (l) U[pf ? 'dexp' : 'dex'] = l.id; show(); }, find(k) { to('shop', { shop: 'fish', sel: k, bk: from('dex') }); },
   /* 꾸미기: 완료하면 한꺼번에 저장하고, 취소하면 들어올 때 상태로 모두 되돌린다 */
   deco(k = 'all') { U.ret = here(); U.undo = snap(); U.hist = []; U.redo = []; U.und = null; to('deco', { pick: null, sp: '', tray: k }); },
