@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-29T15:43:41.349Z",
+  "generatedAt": "2026-12-30T02:31:29.654Z",
   "date": "2026-12-30",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "city": "서울",
-        "temperature": -2,
-        "condition": "맑음",
-        "max": 4.8,
-        "min": -4.9,
-        "precipitationChance": 2
+        "temperature": -0.2,
+        "condition": "대체로 맑음",
+        "max": 4.3,
+        "min": -5.6,
+        "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "city": "서울",
-        "pm10": 55.5,
+        "pm10": 51,
         "pm10Grade": "보통",
-        "pm25": 48.9,
+        "pm25": 43.9,
         "pm25Grade": "나쁨"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "baseDate": "2026-12-29",
         "rates": {
@@ -52,31 +52,31 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "items": [
           {
             "code": "SPX",
             "name": "S&P 500",
-            "price": 7401.84,
+            "price": 7393.4,
             "previousClose": 7418.97,
-            "change": -17.13,
-            "changePct": -0.23,
+            "change": -25.57,
+            "changePct": -0.34,
             "date": "2026-12-29",
-            "asOf": "2026-12-29T15:43:39.000Z",
-            "closed": false,
+            "asOf": "2026-12-29T21:36:57.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           },
           {
             "code": "NDX",
             "name": "나스닥 100",
-            "price": 27910.55,
+            "price": 27755.77,
             "previousClose": 27924.63,
-            "change": -14.08,
-            "changePct": -0.05,
+            "change": -168.86,
+            "changePct": -0.6,
             "date": "2026-12-29",
-            "asOf": "2026-12-29T15:43:34.000Z",
-            "closed": false,
+            "asOf": "2026-12-29T22:15:59.000Z",
+            "closed": true,
             "via": "Yahoo Finance"
           }
         ]
@@ -84,31 +84,31 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "items": [
           {
             "code": "KOSPI",
             "name": "코스피",
-            "price": 5139.09,
-            "previousClose": 5246.43,
-            "change": -107.34,
-            "changePct": -2.05,
-            "date": "2026-12-28",
-            "asOf": "2026-12-29T11:05:40.000Z",
-            "closed": true,
+            "price": 5157.43,
+            "previousClose": 5139.09,
+            "change": 18.34,
+            "changePct": 0.36,
+            "date": "2026-12-30",
+            "asOf": "2026-12-30T02:11:20.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           },
           {
             "code": "KOSDAQ",
             "name": "코스닥",
-            "price": 737.7,
-            "previousClose": 737.23,
-            "change": 0.47,
-            "changePct": 0.06,
-            "date": "2026-12-28",
-            "asOf": "2026-12-29T11:05:40.000Z",
-            "closed": true,
+            "price": 769.25,
+            "previousClose": 737.7,
+            "change": 31.55,
+            "changePct": 4.28,
+            "date": "2026-12-30",
+            "asOf": "2026-12-30T02:11:20.000Z",
+            "closed": false,
             "via": "Yahoo Finance"
           }
         ]
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "items": [
           {
-            "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5",
-            "source": "한겨레",
-            "publishedAt": "2026-12-29T14:14:00.000Z"
+            "title": "“65세 이상 성병 2.2배 급증…고령화 속도 앞질러”",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lZGV5U0tFZTdGWnh6YmxTa0Z2bUs2bmpGMGU5UFdkTVFMYnpSY2JuZjBUU0tMOUpoaElBcG05TWRHTzNuQlU2cW9wT1BaS0RvZG9pSnQwbjR3ckdxN0ZPQnJqUjlYSng4NVE?oc=5",
+            "source": "병원신문",
+            "publishedAt": "2026-12-30T01:27:07.000Z"
           },
           {
-            "title": "핀란드, 네덜란드서 대드론 레이더 시스템 도입… \"모든 현대적 공중 위협에 대응\"",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBYl9ncnZJdFA1UjZWSERkLV84cm9HX243Y2dLVzV3UGNuamcyWHZVWUNhV3RKSWhISlp6Qmc5M24wWFpTVnRCLW5McXpuS3ZmbDlQU1VjRzhkWWxT?oc=5",
-            "source": "뉴스핌",
-            "publishedAt": "2026-12-29T14:10:00.000Z"
+            "title": "김민석 '공천 가산점' 언급에 당내 비판‥\"줄 세우기 오해 소지\"",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5cmN6RzVQNXhlMEpQejhkYlQ2TklIT29PMGRRSU92VndZVG1pejBXNGx1Sl9WbTV2bVRPTFBBUERxVGhLdnpvNHBhbWMyTm4yMktaTHBWY0pqLWNyMzlMdnVTZmhfNnFnLUxDbmJWOGJqX1g1MGM1QUR30gF6QVVfeXFMT3d6WDBSSkVfTkJIS2Rabk5QS2tERlI0djR6OXFEQVRPWjV4NzM3Qmk2NlhHSEhXVzZCRFFMUGR1RzBTRmhXMWFkRk5YV1hNLXhRV2ZjU0hMY0VUY1F6WURNRzNLdGpoSnlhSS1GbW5zVWpQYl9qOEd4OVE?oc=5",
+            "source": "MBC 뉴스",
+            "publishedAt": "2026-12-30T01:26:03.000Z"
           },
           {
-            "title": "‘레임덕 위기’ 트럼프의 도박…쿠바 공습으로 정치적 반전 시도",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTX3pBRnU0Sjh2US16eFNMSFZMbnpxODJyVFE0TnpRb0J1LWw5OEppWnFGOWpXdTRTLTAxSVlZM2wxZVVmc1BzWG1DTHplM2FSTjlGVm5ReDUyc0F0Y0hOTl9manJmYjl3a2VOT0Rhaw?oc=5",
+            "title": "[속보] 김정은 “트럼프에 여전히 좋은 감정…한국은 무조건 배척 대상”",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NUdyM2xzX1VXRHJUR1FHdDdZdzFaY01lTnREdmpDTVR1TVBUUzFvZDlSUGd3UXVGMDJLQW05LWx3bDBmaEp1M2sxNDBISEd3T1NXeXNhY1ZmdUxwZXcyNzN4LXh5dVdJ?oc=5",
             "source": "한겨레",
-            "publishedAt": "2026-12-29T13:12:00.000Z"
+            "publishedAt": "2026-12-30T01:07:00.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2026-12-29T15:43:41.349Z",
+      "updatedAt": "2026-12-30T02:31:29.654Z",
       "data": {
         "items": [
           {
-            "title": "One dead and five injured after California Sikh temple shooting",
-            "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+            "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+            "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T14:27:41.000Z"
+            "publishedAt": "2026-12-30T02:28:36.000Z"
           },
           {
-            "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-            "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T13:52:30.000Z"
+            "publishedAt": "2026-12-30T02:07:18.000Z"
           },
           {
-            "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-            "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+            "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+            "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2026-12-29T11:22:35.000Z"
+            "publishedAt": "2026-12-30T02:07:07.000Z"
           }
         ]
       }
