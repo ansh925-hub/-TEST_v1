@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.56</title>
+<title>피싱토리 와이어프레임 v0.57</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -206,11 +206,12 @@ button.slot.k-fish,.f .strip .st.k-fish{background:#cfe4f6}button.slot.k-plant,.
 .fd{margin:0;font-size:11.500px;line-height:1.3;color:var(--mut)}.tgs{display:flex;flex-wrap:wrap;gap:3px;align-items:center}.tg{font-size:11px;font-weight:600;line-height:16px;padding:0 5px;border-radius:8px;white-space:nowrap;letter-spacing:-.4px}.tg.g0{background:#dcefe5;color:#14614a}.tg.g1{background:#fbe7c8;color:#874800}.tg.g2{background:#f8d5d1;color:#9c1e14}
 .gw{display:flex;align-items:center;gap:3px;font-size:11px;font-weight:600;color:var(--mut);padding:0 2px}.gw i{width:9px;height:9px;border-radius:50%;border:1px solid var(--ink);background:linear-gradient(90deg,var(--ink) var(--p),#fff 0)}.gw i:first-of-type{margin-left:2px}
 .fm .er{gap:4px}.fm .er>*{flex:1}.f .fm .er button{padding:0 4px!important;width:100%}.fm .dd.up>div{left:0;right:auto;min-width:76px}.f .fm .dd>div button{min-height:28px}
+.ask .tgs{gap:5px;margin:2px 0 3px}.ask .tg{font-size:12px;line-height:20px;padding:0 8px;border-radius:10px}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.56</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.57</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -297,6 +298,9 @@ const rate = (t, k) => (!on(t.eq.light) || t.eq.light.mode === '끄기' ? 0 : (t
 const grow = (t) => (rate(t) ? t.deco.reduce((n, d) => n + (ITEM[d[0]].plant ? [0.5, 1, 1.6][d[3]] * PW[PL[d[0]].speed] : 0), 0) * 60 / t.vol : 0); // 클수록 일을 많이 한다
 const left = (t, d) => (d[3] >= tg(d) && tg(d) < 2 ? `${TN[tg(d)]} 고정` : d[3] === 2 ? '다 자랐어요' : !rate(t, d[0]) ? '빛이 없어 멈췄어요' : `${Math.ceil((PL[d[0]].days - d[4]) / rate(t, d[0]))}일 뒤 ${GN[d[3] + 1]}`);
 const meet = (k, g) => { const p = S.pseen[k] || (S.pseen[k] = { g }); p.g = Math.max(p.g, g); };
+/* 태그에 쓰는 짧은 말. 말풍선과 어항 옮기기 알림이 같이 쓴다 */
+const SHORT = { '물이 더워요': '수온 높음', '물이 추워요': '수온 낮음', 'pH가 안 맞아요': 'pH 안 맞음', '경도가 낮아요': '경도 낮음', '경도가 높아요': '경도 높음', '혼자 있고 싶어요': '혼자 살아야 함', '베타와 다퉈요': '베타와 다툼', '엔젤에게 먹힐 수 있어요': '엔젤에게 먹힘', '뜯을 이끼가 부족해요': '이끼 부족' };
+const tagOf = (l, w) => `<span class="tg g${l}">${SHORT[w] || w}</span>`;
 function issues(k, t, has) {
   const f = F[k], o = [], ph = shown('fish.ph') ? f.ph.split('~').map(Number) : null, ks = t.fish.map((x) => x.k);
   const same = ks.filter((x) => x === k).length + (has ? 0 : 1), others = ks.length - (has ? 1 : 0);
@@ -484,7 +488,7 @@ const sumBox = (t) => {
 const askBox = () => {
   const k = U.ask, x = k === 'save' ? SV.man : SV[k], at = x ? `${x.day}일차 ${x.at || '아침'}` : '';
   const [h, d, no, yes, a] = k === 'sleep' ? [`${S.day}일차를 끝낼까요?`, `밤사이 물과 물고기 상태가 바뀌어요. ${SV.man?.day === S.day ? '직접 저장한 때로 돌아올 수 있어요.' : '직접 저장해 두지 않으면 오늘로 돌아올 수 없어요.'}`, '취소', '끝내기', 'sleep']
-    : k === 'move' ? (() => { const f = T().fish.find((q) => q.id === U.mv[0]), t = S.tanks[U.mv[1]], w = fitN(t, f.k, 1); return [`${t.name}: ${F[f.k].name}에게 안 맞아요`, w.slice(0, 3).join(', ') + (w.length > 3 ? ` 외 ${w.length - 3}개` : ''), '취소', '그래도 옮기기', `move:${U.mv.join(':')}`]; })()
+    : k === 'move' ? (() => { const f = T().fish.find((q) => q.id === U.mv[0]), t = S.tanks[U.mv[1]], w = fitN(t, f.k, 1); return [`${t.name}: ${F[f.k].name}에게 안 맞아요`, `<span class="tgs">${w.map((x) => tagOf(1, x)).join('')}</span>`, '취소', '그래도 옮기기', `move:${U.mv.join(':')}`]; })()
     : k === 'undo' ? ['바꾼 것을 모두 버릴까요?', `${U.hist.length}번 바꾼 것이 사라지고 꾸미기 전으로 돌아가요.`, '계속 꾸미기', '버리기', 'undeco']
       : k === 'save' ? [`${at} 저장을 지금으로 바꿀까요?`, '전에 저장한 것은 사라져요.', '취소', '바꾸기', 'keep'] : [`${at}으로 돌아갈까요?`, '저장하지 않은 일은 모두 사라져요.', '취소', '돌아가기', 'load:' + k];
   return `<div class="veil"></div><div class="rep ask" role="dialog" aria-label="${h}"><p><b>${h}</b></p><p>${d}</p><div class="acts">${B(no, 'ask')}${B(yes, a, 'go')}</div></div>`;
@@ -503,7 +507,7 @@ const FMW = 190;
 const growDots = (f) => `<span class="gw" role="img" aria-label="성장 ${growText(f)}">성장${[0, 1, 2].map((i) => `<i style="--p:${i <= f.g ? 100 : i === f.g + 1 ? Math.round(f.gd / R.growDays * 100) : 0}%"></i>`).join('')}</span>`;
 const fishMini = () => {
   const t = T(), f = t.fish.find((x) => x.id === U.bub); if (!f) return ''; const [x, y] = U.fp, rt = x < (U.v === 'box' ? 110 : 240), n = F[f.k].name;
-  const tag = (l, v) => `<span class="tg g${l}">${v}</span>`, bad = [...issues(f.k, t, 1), ...hurts(f.k, t)];
+  const tag = tagOf, bad = [...issues(f.k, t, 1), ...hurts(f.k, t)];
   return `<div class="ep fm ${rt ? 'rt' : 'lt'}" role="dialog" aria-label="${n} 상태" style="left:${rt ? x + 30 : Math.max(x - 30 - FMW, 6)}px"><div class="hd"><b>${n}</b>${B(ic('tip'), 'dexof:' + f.k, 'x', `aria-label="${n} 도감 보기"`)}<span class="sp"></span>${B(`<svg class="i" viewBox="-9 -9 18 18" aria-hidden="true"><path d="${HT}" ${f.fav ? 'fill="#d8344a" stroke="#d8344a"' : ''}/></svg>`, 'fav:' + f.id, 'x', `aria-pressed="${!!f.fav}" aria-label="${n} 관심"`)}${B(ic('close'), 'bub:' + f.id, 'x', `aria-label="닫기"`)}</div>
   <p class="fd">${F[f.k].one.split('.')[0]}</p>
   <div class="tgs">${tag(hi(f.health), `건강 ${Math.round(f.health)}`)}${tag(fl(f.full), `배부름 ${Math.round(f.full)}`)}${tag(lo(f.stress), `스트레스 ${Math.round(f.stress)}`)}${growDots(f)}${stopped(f) ? tag(2, '성장 멈춤') : ''}${bad.slice(0, 2).map((w) => tag(1, w)).join('')}</div>
