@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.52</title>
+<title>피싱토리 와이어프레임 v0.53</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -193,7 +193,7 @@ h1{font-size:19px;margin:0 4px 10px}
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.52</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.53</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -386,6 +386,8 @@ const ITEM = {
 const ring = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" stroke="#d9482b" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/>`;
 /* 어항을 만질 수 있는 화면: 꾸미기와 보관함 */
 const ed = () => U.v === 'deco' || U.v === 'box';
+/* 히터에 붙은 온도계: 막대 높이와 숫자가 지금 물 온도, 색은 안전, 주의, 위험 */
+const thermo = (t) => { const p = W[0], c = FC[lv(p, t.temp, t)], y = 146 - clamp((t.temp - p.lo) / (p.hi - p.lo), 0, 1) * 48; return `<path d="M21.500 150V${y.toFixed(1)}" stroke="${c}" stroke-width="3.500"/><circle cx="21.500" cy="151" r="4.200" fill="${c}" stroke="none"/><g class="th"><rect x="4" y="164" width="36" height="17" rx="5" fill="#fbfcfd"/><text x="22" y="176.500" text-anchor="middle" fill="${c}" stroke="none" font-size="12" font-weight="700">${Math.round(t.temp)}°C</text></g>`; };
 const picked = (t, v) => ed() && U.pick && U.pick[0] === t && U.pick[1] == v;
 /* 깊이: 바닥에서 위로 갈수록 멀다. y 하나로 층, 크기, 앞뒤 순서가 모두 정해진다 */
 const LAYER = [['후경', 222, 237], ['중경', 237, 252], ['전경', 252, 267]], YMIN = 222, YMAX = 267;
@@ -413,7 +415,7 @@ function scene(edit) {
   <path d="M0 46q15-5 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0V270H0z" fill="#bcd3e2" fill-opacity=".42" stroke="#6f8ba0" pointer-events="none"/>
   <path d="M0 224q60-8 130-3t140-2 120 2 90-3v60H0z" fill="#d8d5cf" pointer-events="none"/>
   <g stroke="#a39e95" pointer-events="none">${[...Array(46)].map((_, i) => `<circle cx="${(i * 73) % 478}" cy="${233 + (i * 29) % 35}" r="${1.5 + (i % 3)}"/>`).join('')}</g>
-  ${e.heater ? `<g ${ga('heater')}><path d="M22 60v28" stroke-width="2"/><rect x="16" y="88" width="12" height="72" rx="5" fill="#fff"/><path d="M19 100h6M19 108h6M19 116h6M19 124h6M19 132h6"/><circle cx="22" cy="150" r="3" fill="${e.heater.on ? '#b8261b' : '#fff'}"/><rect class="hit" x="4" y="80" width="38" height="88"/>${picked('gear', 'heater') ? ring(8, 80, 28, 88) : ''}</g>` : ''}
+  ${e.heater ? `<g ${ga('heater')}><path d="M22 60v28" stroke-width="2"/><rect x="16" y="88" width="12" height="72" rx="5" fill="#fff"/><path d="M25 102h3M25 112h3M25 122h3M25 132h3"/>${thermo(t)}<rect class="hit" x="4" y="80" width="38" height="102"/>${picked('gear', 'heater') ? ring(2, 80, 40, 104) : ''}</g>` : ''}
   ${e.light ? `<g ${ga('light')}><path d="M214 0v20M290 0v20"/><rect x="196" y="20" width="112" height="10" rx="3" fill="#fff"/>${e.light.mode === '끄기' ? '' : '<path d="M212 34l-4 8M236 34l-2 8M268 34l2 8M292 34l4 8" stroke="#a9b8c5"/>'}<rect class="hit" x="190" y="4" width="124" height="38"/>${picked('gear', 'light') ? ring(190, 14, 124, 22) : ''}</g>` : ''}
   ${e.filter ? `<g ${ga('filter')}><rect x="436" y="58" width="34" height="50" rx="4" fill="#fff"/><path d="M442 68h22M442 75h22M442 82h22M453 108v64M447 172h12v14h-12zM447 177h12M447 181h12"/>${e.filter.dirt > 60 && (!edit || bx) ? '<g class="mk"><circle cx="436" cy="58" r="9" fill="#a85a00" stroke="#fff"/><path d="M436 53v5M436 62v.1" stroke="#fff" stroke-width="2.200"/></g>' : ''}<rect class="hit" x="426" y="50" width="50" height="138"/>${picked('gear', 'filter') ? ring(430, 52, 46, 138) : ''}</g>` : ''}
   ${e.air ? `<g ${ga('air')}><rect x="346" y="240" width="22" height="8" rx="3" fill="#fff"/><rect class="hit" x="337" y="210" width="40" height="42"/>${picked('gear', 'air') ? ring(340, 232, 34, 22) : ''}</g>` : ''}
@@ -749,7 +751,7 @@ const VIEW = {
   },
 };
 const LIST = [
-  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위 칸을 누르면 어항 요약이 뜨고, 요약의 줄을 누르면 자세한 화면으로 가요. 어항의 장비를 누르면 지금 상태가 작게 뜨고, 관리를 눌러야 장비 화면으로 가요.'],
+  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위 칸을 누르면 어항 요약이 뜨고, 요약의 줄을 누르면 자세한 화면으로 가요. 히터의 온도계는 지금 물 온도를 막대와 숫자로 보여줘요. 어항의 장비를 누르면 지금 상태가 작게 뜨고, 관리를 눌러야 장비 화면으로 가요.'],
   ['menu', '메뉴', '메뉴를 누르면 부채꼴로 펼쳐져요. 왼쪽 아래에 저장이 나와요. 하루가 시작될 때 자동으로 저장되고, 원할 때 직접 저장할 수도 있어요. 두 저장은 서로 덮어쓰지 않아요.'],
   ['fish', '물고기 상태', '물고기 위의 i 아이콘을 누르면 떠요. 잘 맞는 어항이 있으면 옮기기 버튼이 진해져요.'],
   ['water', '수질 관리', '왼쪽에 지금 할 일과 문제가 크게, 오른쪽에 괜찮은 항목이 작게 나와요. 항목을 누르면 주의와 위험의 뜻, 최근 7일 변화, 물고기마다 다른 안전 범위가 떠요. 테두리 친 곳이 안전 범위, 세모가 지금 값이에요. 하드모드에서는 버튼을 누르면 바로 실행돼요. 기본모드에서는 할 일과 예상 변화를 먼저 보여주고, 확정해야 실행돼요.'],
