@@ -209,6 +209,27 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 .con.set{gap:7px;padding:10px 12px}.sr2{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--pap);border:1px solid var(--line);border-radius:9px;padding:8px 10px 8px 13px;min-height:50px}.sr2>div:first-child{min-width:0}.sr2 b{font-size:13px}.sr2 small{display:block;font-size:11.500px;color:var(--mut)}.f .sr2 button{min-height:30px;min-width:34px;font-size:12px}.sr2 .acts{margin:0;flex:none;gap:6px}.f .sr2 .acts button{flex:none;padding:0 14px}
 .vol{display:flex;align-items:center;gap:8px;flex:none}.vol .br{width:130px;height:8px}.vol b{width:38px;text-align:right}.f .sr2 .swi{display:flex;align-items:center;gap:7px;border:0;background:none;color:var(--mut);padding:0 2px;flex:none}.f .sr2 .swi.on{color:var(--ink)}
 .pan:has(.set)~.toast{top:auto;bottom:10px;left:12px;right:auto;transform:none}
+/* v0.60 긴 글자와 큰 숫자를 견디는 공통 틀 */
+.f .el{display:block;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.f .c2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;min-height:18px}.pr>:last-child{white-space:nowrap}.f .hd>.el{flex:0 1 auto}.f .hd>h3.el{flex:1}
+.nn{display:flex;align-items:baseline;gap:4px;min-width:0}.nn>:not(.el){flex:none}.gl>span,.tr>span{min-width:0}.gl small,.tr small{display:block}.tr.sm1>small{display:inline}
+.tg.g3{background:#e3e9ee;color:var(--ink)}.tg.el{display:inline-block;max-width:150px}
+.f .tn1{display:flex;align-items:center;justify-content:center;gap:3px;max-width:104px}.dd>div .el{text-align:center}.dd>div{max-width:200px}
+.sum .tgs{padding:0 0 4px 17px}.sum .hd .el{flex:1}.sum .sr b{white-space:nowrap}
+.f .fm .er{display:grid;grid-template-columns:minmax(0,1fr) 50px 40px}.f .fm .tn1{max-width:none}.f .fm .hd .el{flex:0 1 auto}.fd{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mvr{display:flex;align-items:center;gap:6px}.mvr i{font-style:normal;color:var(--mut);flex:none}.mvr .el{flex:0 1 auto}.ask p{word-break:keep-all}
+.rep .g{gap:3px 16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rep .tgs>b{font-size:12px;margin-right:2px}
+.why>div{min-width:0}.why .el{color:inherit}.wl .wa .dd>div{max-width:none}.f .wl .wa .dd>div button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+.slots{grid-template-columns:repeat(3,minmax(0,1fr))}button.slot{grid-template-columns:minmax(0,1fr)}button.slot>.el{letter-spacing:-1px}button.slot>svg{max-width:28px}.f .bx button.slot.sel i{color:#fff}.f .bx button.slot.sel{color:var(--ink)}
+.bd2.op .hd{min-height:22px}.bd2.op .hd .el{flex:1;font-size:13px}.f .bd2.op .hd .x{flex:none;width:24px;min-height:22px;padding:0;border-color:transparent;background:none}
+.pk{max-width:300px}.pk>*{flex:none}.pk>.el{flex:0 1 auto}
+.items{grid-template-columns:repeat(3,minmax(0,1fr))}.f .items>button{grid-template-columns:minmax(0,1fr);place-content:initial;place-items:center;grid-template-rows:minmax(0,1fr) 15px 13px;padding:3px 1px 4px;gap:0;align-items:center}.f .items>button>svg,.f .items>button>span>svg{max-height:100%;margin:0 auto}.f .items>button>span:not(.el){height:100%;min-height:0}.items>button>.el{font-size:11px;line-height:15px;letter-spacing:-.8px}.items>button>small.el{line-height:14px}
+.sp .dh{min-width:0}.dh>div{min-width:0}.dh h4{line-height:1.15}.sp .dh small{display:block;overflow:hidden;text-overflow:ellipsis}.f .ft>.el{flex:1;text-align:left}.ft>b{flex:none;white-space:nowrap}
+.st.ts>span{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0}.st.ts>span>b:not(.el){flex:none;white-space:nowrap}
+.f .rail .re .bg2{line-height:1.05;padding:3px 0;min-height:28px}.rail .re .bg2 small{display:block;font-size:10px;font-weight:500}.re .gd b,.re .gd small{display:block;white-space:nowrap}
+.toast{max-width:330px;overflow:hidden;text-overflow:ellipsis}.f .toast>span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal;word-break:keep-all}
+.f button .el{color:inherit}.f .bx button.slot.sel i:not(.i){color:var(--ink);background:#ffffffb0}.f .wl .wa .dd>div{left:auto;right:0;min-width:146px}.f .wl .wa .dd>div button{min-height:31px}.mvr{margin-bottom:5px}.rep{left:84px;right:84px}
+.kv>*{min-width:0}.acts button{min-width:0}
 /* v0.59 꾸미기: 고르는 동안은 아래 서랍, 놓는 동안은 서랍이 사라진다. 완료와 닫기는 늘 오른쪽 위, 되돌리기는 늘 왼쪽 위 */
 .f:has(.dw0){background:#c9d5df}.f:has(.dk) #scene{border-radius:14px}
 .cor{position:absolute;top:5px;display:flex;gap:4px}.cor.l{left:5px}.cor.r{right:5px;flex-direction:column;align-items:flex-end}.f .cor button{width:27px;height:26px;padding:0;display:grid;place-content:center;justify-items:center;background:#fbfcfdee}.f .cor .ok{width:42px;height:38px;border-radius:9px;background:var(--ok);border-color:var(--ink);color:#fff;font-size:11px;line-height:1.1}.f .cor .ok svg.i{width:17px;height:17px;stroke-width:3}
@@ -226,7 +247,7 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.59</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.60</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -474,13 +495,23 @@ function scene(edit) {
 
 /* ---------- 화면 ---------- */
 const U = { v: 'home', menu: 0, dd: '', fish: 0, eq: '', sort: '상태 나쁜 순', tray: 'all', dw: 1, hold: null, drg: null, sp: '', pick: null, shop: 'fish', sel: 'neon', dex: 'betta', dexf: '전체', dexk: 'fish', dexp: 'val', box: 'all', ord: [], bs: '', rep: null, undo: null, qty: 1, why: 0, side: 0, sz: null, und: null, hist: [], redo: [], ret: null, use: '', known: {}, ask: 0, ep: '', set: 'save', bub: 0, fp: [240, 120] };
+/* ---------- 팝업과 정보 목록의 공통 규칙 ----------
+   1단계 이름과 급한 상태: 머리줄. 이름은 한 줄, 넘치면 말줄임. 닫기 같은 버튼의 자리는 고정
+   2단계 지금 정할 때 필요한 상태: 태그. 문제가 있는 것만 색으로, 안전한 것은 묶어서 하나로
+   3단계 수치: 왼쪽 항목(말줄임), 오른쪽 값(줄바꿈 없음, 자리 먼저 확보)
+   4단계 설명: 작은 회색 글자, 최대 2줄
+   버튼에는 어항이나 물고기 이름처럼 길이가 변하는 글자를 넣지 않는다. 꼭 필요하면 el()로 감싼다
+   숫자: 좁은 칸의 개수는 999+까지, 돈은 10만부터 만·억으로 줄이고, 낼 돈은 쉼표를 넣어 끝까지 적는다 */
+const el = (x, tag = 'span', c = '') => `<${tag} class="el ${c}">${x}</${tag}>`;
+const num = (n) => n.toLocaleString('ko-KR'), cnt = (n) => (n > 999 ? '999+' : n), cut1 = (x) => (Math.floor(x * 10) / 10).toLocaleString('ko-KR');
+const won = (n) => (n === Infinity ? '∞' : Math.abs(n) >= 1e8 ? cut1(n / 1e8) + '억' : Math.abs(n) >= 1e5 ? cut1(n / 1e4) + '만' : num(n));
 const B = (l, a, c = '', x = '') => `<button data-a="${a}" class="${c}" ${x}>${l}</button>`;
 const combo = (id, now, list, a, c = '') => `<div class="dd ${c}">${B(now + ' ▾', 'dd:' + id, '', `aria-expanded="${U.dd === id}"`)}${U.dd === id ? `<div>${list.map(([v, l]) => B(l, a + ':' + v, l === now ? 'on' : '')).join('')}</div>` : ''}</div>`;
-const tankCombo = (c) => { const x = S.tanks.length > 1 ? '' : 'disabled'; return `<div class="tk">${B(ic('back'), 'tankgo:-1', '', `aria-label="이전 어항" ${x}`)}${combo('tank', T().name, S.tanks.map((t, i) => [i, t.name]), 'tank', c)}${B(ic('next'), 'tankgo:1', '', `aria-label="다음 어항" ${x}`)}</div>`; };
+const tankCombo = (c) => { const x = S.tanks.length > 1 ? '' : 'disabled'; return `<div class="tk">${B(ic('back'), 'tankgo:-1', '', `aria-label="이전 어항" ${x}`)}<div class="dd ${c || ''}">${B(el(T().name) + '▾', 'dd:tank', 'tn1', `aria-expanded="${U.dd === 'tank'}" aria-label="${T().name}, 어항 바꾸기"`)}${U.dd === 'tank' ? `<div>${S.tanks.map((t, i) => B(el(t.name), 'tank:' + i, i === S.ti ? 'on' : '')).join('')}</div>` : ''}</div>${B(ic('next'), 'tankgo:1', '', `aria-label="다음 어항" ${x}`)}</div>`; };
 const tankStep = (l) => `<div class="st ts">${B(ic('back'), 'tankgo:-1', '', 'aria-label="이전 어항"')}<span>${l}</span>${B(ic('next'), 'tankgo:1', '', 'aria-label="다음 어항"')}</div>`;
 /* U.bk = [돌아갈 화면, 그 화면이 돌아갈 곳]. 없으면 어항으로 간다 */
 const closeBtn = () => (U.bk ? B(ic('close'), 'prev', 'x', 'aria-label="닫고 이전 화면으로"') : B(ic('close'), 'home', 'x', 'aria-label="닫고 어항으로"'));
-const gold = () => V('player.gold', () => (S.gold === Infinity ? '∞' : S.gold) + ' G');
+const gold = () => V('player.gold', () => won(S.gold) + ' G');
 const price = (k) => (F[k] || {}).price ?? ITEM[k]?.p ?? [...GOODS.equip, ...GOODS.use].find((x) => x[0] === k)[3];
 /* 점수 옆 글자: 남은 문제가 있으면 '좋음' 대신 가장 심한 항목을 적는다. [글자, 색] */
 const cause = (t) => { const L = W.map((p) => [p.n, lv(p, t[p.k], t)]).filter((x) => x[1]).sort((a, b) => b[1] - a[1]), g = grade(score(t)); return L.length ? [`${L[0][0]} ${LN[L[0][1]]}${L.length > 1 ? ` 외 ${L.length - 1}` : ''}`, Math.max(g[1], L[0][1])] : [g[0], g[1]]; };
@@ -497,11 +528,12 @@ const WI = { 맑음: 'sun', 흐림: 'cloud', 비: 'rain', 눈: 'snow' }, sky = (
 const offList = (t) => Object.keys(EQ).filter((k) => !on(t.eq[k])), offWord = (t) => { const o = offList(t); return o.length ? `${EQ[o[0]]}${o.length > 1 ? ` 외 ${o.length - 1}개` : ''} ${t.eq[o[0]] ? '꺼짐' : '없음'}` : '모두 켜짐'; }, offText = (t) => `<b class="t${offList(t).length ? 1 : 0}">${offWord(t)}</b>`;
 /* 요약 팝업: 상세 화면으로 가기 전에 어항 전체를 한눈에 */
 const sumBox = (t) => {
-  const s = score(t), g = grade(s), a = advice(t), n = t.fish.filter((f) => mood(f, t)).length, off = offList(t), row = (i, l, v, c, to) => B(`${ic(i)}<span>${l}</span><b class="t${c}">${v}</b>${ic('next')}`, to, 'sr');
-  return `<div class="sum" role="dialog" aria-label="${t.name} 요약"><div class="hd"><h3>${t.name} 요약</h3>${B(ic('close'), 'sum', 'x', 'aria-label="요약 닫기"')}</div>
-  ${row('drop', '수질', `${s}점 · ${cause(t)[0]}`, cause(t)[1], 'open:water')}<div class="sg">${W.map((p) => { const l = lv(p, t[p.k], t); return `<span>${p.n}<b class="t${l}">${LN[l]}</b></span>`; }).join('')}${V('tanks.algae', () => `<span>이끼<b class="t${mossL(t)}">${Math.round(t.algae)}%</b></span>`)}</div>
-  ${row('fish', `물고기 ${t.fish.length}마리`, t.fish.length ? (n ? `${n}마리 힘들어요` : '모두 편안해요') : '비어 있어요', n ? 1 : 0, 'open:fishes')}
-  ${row('gear', '장비', offWord(t), off.length ? 1 : 0, 'open:equip')}
+  const s = score(t), a = advice(t), n = t.fish.filter((f) => mood(f, t)).length, off = offList(t), row = (i, l, v, to) => B(`${ic(i)}<span>${l}</span>${v}${ic('next')}`, to, 'sr'), tg1 = (l, x) => `<span class="tg g${l}">${x}</span>`;
+  const L = W.map((p) => [p.n, lv(p, t[p.k], t)]).filter((x) => x[1]).sort((x, y) => y[1] - x[1]); V('tanks.algae', () => { if (mossL(t)) L.push(['이끼', 1]); return ''; });
+  return `<div class="sum" role="dialog" aria-label="${t.name} 요약"><div class="hd">${el(t.name, 'h3')}${B(ic('close'), 'sum', 'x', 'aria-label="요약 닫기"')}</div>
+  ${row('drop', '수질', `<b class="t${cause(t)[1]}">${s}점</b>`, 'open:water')}<div class="tgs">${L.map(([m, l]) => tg1(l, `${m} ${LN[l]}`)).join('')}${tg1(0, L.length ? `나머지 ${W.length + 1 - L.length}개 안전` : '모두 안전')}</div>
+  ${row('fish', '물고기', `<b>${num(t.fish.length)}마리</b>`, 'open:fishes')}<div class="tgs">${t.fish.length ? tg1(n ? 1 : 0, n ? `${num(n)}마리 힘들어요` : '모두 편안해요') : tg1(3, '비어 있어요')}</div>
+  ${row('gear', '장비', '', 'open:equip')}<div class="tgs">${off.length ? off.map((k) => tg1(1, `${EQ[k]} ${t.eq[k] ? '꺼짐' : '없음'}`)).join('') : tg1(0, '모두 켜짐')}</div>
   ${a && !hard() ? `<div class="sa"><span>${a[0]}</span>${B(a[1], a[2], 'go')}</div>` : ''}</div>`;
 };
 /* 설정: 스타듀밸리처럼 게임 메뉴 안에 두고 갈래를 나눈다. 저장도 여기 있다. 바꾼 값은 이 브라우저에 남는다 */
@@ -521,7 +553,7 @@ const setView = () => {
 const askBox = () => {
   const k = U.ask, x = k === 'save' ? SV.man : SV[k], at = x ? `${x.day}일차 ${x.at || '아침'}` : '';
   const [h, d, no, yes, a] = k === 'sleep' ? [`${S.day}일차를 끝낼까요?`, `밤사이 물과 물고기 상태가 바뀌어요. ${SV.man?.day === S.day ? '직접 저장한 때로 돌아올 수 있어요.' : '직접 저장해 두지 않으면 오늘로 돌아올 수 없어요.'}`, '취소', '끝내기', 'sleep']
-    : k === 'move' ? (() => { const f = T().fish.find((q) => q.id === U.mv[0]), t = S.tanks[U.mv[1]], w = fitN(t, f.k, 1); return [`${t.name}: ${F[f.k].name}에게 안 맞아요`, `<span class="tgs">${w.map((x) => tagOf(1, x)).join('')}</span>`, '취소', '그래도 옮기기', `move:${U.mv.join(':')}`]; })()
+    : k === 'move' ? (() => { const f = T().fish.find((q) => q.id === U.mv[0]), t = S.tanks[U.mv[1]], w = fitN(t, f.k, 1); return ['이 물고기에게 안 맞는 어항이에요', `<span class="mvr">${el(F[f.k].name, 'b')}<i>→</i>${el(t.name, 'b')}</span><span class="tgs">${w.map((x) => tagOf(1, x)).join('')}</span>`, '취소', '그래도 옮기기', `move:${U.mv.join(':')}`]; })()
     : k === 'undo' ? ['바꾼 것을 모두 버릴까요?', `${U.hist.length}번 바꾼 것이 사라지고 꾸미기 전으로 돌아가요.`, '계속 꾸미기', '버리기', 'undeco']
       : k === 'save' ? [`${at} 저장을 지금으로 바꿀까요?`, '전에 저장한 것은 사라져요.', '취소', '바꾸기', 'keep'] : [`${at}으로 돌아갈까요?`, '저장하지 않은 일은 모두 사라져요.', '취소', '돌아가기', 'load:' + k];
   return `<div class="veil"></div><div class="rep ask" role="dialog" aria-label="${h}"><p><b>${h}</b></p><p>${d}</p><div class="acts">${B(no, 'ask')}${B(yes, a, 'go')}</div></div>`;
@@ -529,10 +561,10 @@ const askBox = () => {
 /* 어항에서 장비를 누르면 그 옆에 지금 상태와 전원만 작게 보여준다. 나머지 설정은 톱니바퀴를 눌러야 넘어간다 */
 const eqPop = (t) => {
   const k = U.ep, e = t.eq[k]; if (!e) return ''; const w = (x) => { const q = W.find((y) => y.k === x), l = lv(q, t[x], t); return [q.n, val(q), l, LN[l]]; }, g = rate(t);
-  const [n, v, l, m] = { filter: () => { return ['막힘', `${Math.round(e.dirt)}%`, lo(e.dirt), LN[lo(e.dirt)]]; }, heater: () => w('temp'), air: () => w('o2'), light: () => ['수초', '', g >= 1 ? 0 : 1, g >= 1 ? '잘 자라요' : g ? '느리게 자라요' : '안 자라요'] }[k]();
+  const [n, v, l, m] = { filter: () => { return ['막힘', `${Math.round(e.dirt)}%`, lo(e.dirt), LN[lo(e.dirt)]]; }, heater: () => w('temp'), air: () => w('o2'), light: () => ['수초 성장', '', g >= 1 ? 0 : 1, g >= 1 ? '좋음' : g ? '느림' : '멈춤'] }[k]();
   const o = k === 'light' ? e.mode !== '끄기' : !!e.on;
   return `<div class="ep ep-${k}" role="dialog" aria-label="${EQ[k]} 상태"><div class="hd"><b>${EQ[k]}</b><small>Lv ${e.lv}</small>${B(ic('cog'), 'eqgo:' + k, 'x', `aria-label="${EQ[k]} 설정"`)}${B(ic('close'), 'epx', 'x', 'aria-label="닫기"')}</div>
-  <div class="kv"><span>${n} ${v ? `<b>${v}</b>` : ''}</span><b class="t${l}">${m}</b></div><div class="er">${B(`<i></i>${o ? '켜짐' : '꺼짐'}`, 'pwr:' + k, 'swi' + (o ? ' on' : ''), `role="switch" aria-checked="${o}" aria-label="${EQ[k]} 전원"`)}${k === 'filter' ? B('청소', 'clean') : ''}</div></div>`;
+  <div class="pr"><span class="el">${n}${v ? ` <b>${v}</b>` : ''}</span><span class="tg g${l}">${m}</span></div><div class="er">${B(`<i></i>${o ? '켜짐' : '꺼짐'}`, 'pwr:' + k, 'swi' + (o ? ' on' : ''), `role="switch" aria-checked="${o}" aria-label="${EQ[k]} 전원"`)}${k === 'filter' ? B('청소', 'clean') : ''}</div></div>`;
 };
 /* 물고기 말풍선: 누른 물고기는 멈추고 바로 옆에 뜬다. 머리줄(이름, 정보, 관심, 닫기) → 설명 한 줄 → 상태 태그 → 버튼.
    온도, pH, 경도처럼 변하지 않는 정보는 이름 옆 i(도감)에서 본다 */
@@ -541,10 +573,10 @@ const growDots = (f) => `<span class="gw" role="img" aria-label="성장 ${growTe
 const fishMini = () => {
   const t = T(), f = t.fish.find((x) => x.id === U.bub); if (!f) return ''; const [x, y] = U.fp, rt = x < (U.v === 'box' ? 110 : 240), n = F[f.k].name;
   const tag = tagOf, bad = [...issues(f.k, t, 1), ...hurts(f.k, t)];
-  return `<div class="ep fm ${rt ? 'rt' : 'lt'}" role="dialog" aria-label="${n} 상태" style="left:${rt ? x + 30 : Math.max(x - 30 - FMW, 6)}px"><div class="hd"><b>${n}</b>${B(ic('tip'), 'dexof:' + f.k, 'x', `aria-label="${n} 도감 보기"`)}<span class="sp"></span>${B(`<svg class="i" viewBox="-9 -9 18 18" aria-hidden="true"><path d="${HT}" ${f.fav ? 'fill="#d8344a" stroke="#d8344a"' : ''}/></svg>`, 'fav:' + f.id, 'x', `aria-pressed="${!!f.fav}" aria-label="${n} 관심"`)}${B(ic('close'), 'bub:' + f.id, 'x', `aria-label="닫기"`)}</div>
+  return `<div class="ep fm ${rt ? 'rt' : 'lt'}" role="dialog" aria-label="${n} 상태" style="left:${rt ? x + 30 : Math.max(x - 30 - FMW, 6)}px"><div class="hd">${el(n, 'b')}${B(ic('tip'), 'dexof:' + f.k, 'x', `aria-label="${n} 도감 보기"`)}<span class="sp"></span>${B(`<svg class="i" viewBox="-9 -9 18 18" aria-hidden="true"><path d="${HT}" ${f.fav ? 'fill="#d8344a" stroke="#d8344a"' : ''}/></svg>`, 'fav:' + f.id, 'x', `aria-pressed="${!!f.fav}" aria-label="${n} 관심"`)}${B(ic('close'), 'bub:' + f.id, 'x', `aria-label="닫기"`)}</div>
   <p class="fd">${F[f.k].one.split('.')[0]}</p>
-  <div class="tgs">${tag(hi(f.health), `건강 ${Math.round(f.health)}`)}${tag(fl(f.full), `배부름 ${Math.round(f.full)}`)}${tag(lo(f.stress), `스트레스 ${Math.round(f.stress)}`)}${growDots(f)}${stopped(f) ? tag(2, '성장 멈춤') : ''}${bad.slice(0, 2).map((w) => tag(1, w)).join('')}</div>
-  <div class="er"><div class="dd up">${B(t.name + ' ▾', 'dd:mv', '', `aria-label="사는 어항 ${t.name}, 바꾸기" aria-expanded="${U.dd === 'mv'}"`)}${U.dd === 'mv' ? `<div>${S.tanks.map((q, i) => B(q.name, `mvask:${f.id}:${i}`, i === S.ti ? 'on' : '')).join('')}</div>` : ''}</div>${B('보관함', `move:${f.id}:bag`)}${B('먹이', 'feedone:' + f.id, '', `aria-label="${n}에게 먹이 주기, ${S.food}개 남음"`)}</div></div>`;
+  <div class="tgs">${tag(hi(f.health), `건강 ${Math.round(f.health)}`)}${tag(fl(f.full), `배부름 ${Math.round(f.full)}`)}${tag(lo(f.stress), `스트레스 ${Math.round(f.stress)}`)}${growDots(f)}${stopped(f) ? tag(2, '성장 멈춤') : ''}${bad.slice(0, 2).map((w) => tag(1, w)).join('')}${bad.length > 2 ? tag(1, `+${bad.length - 2}`) : ''}</div>
+  <div class="er"><div class="dd up">${B(el(t.name) + '▾', 'dd:mv', 'tn1', `aria-label="사는 어항 ${t.name}, 바꾸기" aria-expanded="${U.dd === 'mv'}"`)}${U.dd === 'mv' ? `<div>${S.tanks.map((q, i) => B(el(q.name), `mvask:${f.id}:${i}`, i === S.ti ? 'on' : '')).join('')}</div>` : ''}</div>${B('보관함', `move:${f.id}:bag`)}${B('먹이', 'feedone:' + f.id, '', `aria-label="${n}에게 먹이 주기, ${S.food}개 남음"`)}</div></div>`;
 };
 const hud = () => {
   const t = T(), s = score(t), g = grade(s), al = alertOf(t);
@@ -553,7 +585,7 @@ const hud = () => {
   ${B(`<span class="r1">${V('player.weather', () => `<span>${ic(WI[sky()])}${sky()}</span>`)}${V('player.day', () => `<span>${S.day}일차</span>`)}<b>${gold()}</b></span><span class="r2">${[['drop', g[1], s + '점'], ...(t.eq.heater ? [] : [['temp', lv(W[0], t.temp, t), val(W[0])]]), ['o2', lv(W.find((p) => p.k === 'o2'), t.o2, t), t.o2.toFixed(1)]].map(([i, l, v]) => `<span class="t${l}">${ic(i)}<b>${v}</b></span>`).join('')}</span>`, 'sum', 'info', `aria-expanded="${!!U.sum}" aria-label="${V('player.weather', () => sky() + ', ')}${S.day}일차, ${gold()}, 수질 100점 만점에 ${s}점 ${g[0]}, 온도 ${val(W[0])}, 산소 ${t.o2.toFixed(1)}. 요약 보기"`)}
   ${U.sum && !U.menu ? sumBox(t) : ''}${U.ep && !U.sum && !U.menu ? eqPop(t) : ''}
   ${al && OPT.alert && !U.menu && !U.sum && !U.ep && !U.bub ? B(`<b class="t${al[2]}">!</b>${al[0]}`, al[1], 'alert') : ''}
-  ${B(`${ic('food')}<span>${S.food}</span>`, 'feed', 'fab', `style="left:6px;${V('fish.full', () => (t.fish.length ? ringBg(avg(t)) : ''))}" aria-label="어항 전체에 먹이 주기, 평균 배부름 ${Math.round(avg(t))}, 먹이 ${S.food}번 남음"`)}
+  ${B(`${ic('food')}<span>${cnt(S.food)}</span>`, 'feed', 'fab', `style="left:6px;${V('fish.full', () => (t.fish.length ? ringBg(avg(t)) : ''))}" aria-label="어항 전체에 먹이 주기, 평균 배부름 ${Math.round(avg(t))}, 먹이 ${S.food}번 남음"`)}
   ${U.menu ? B('', 'menu', 'veil', 'aria-label="메뉴 닫기"') + FAN.map(([i, l, a], n) => { const r = (181 + n * 14.3) * Math.PI / 180; return B(ic(i) + l, a, 'fab fan' + (i === 'moon' ? ' go' : ''), `style="left:${458 + Math.cos(r) * 156 - 19}px;top:${248 + Math.sin(r) * 156 - 19}px"`); }).join('') : ''}
   ${B(ic(U.menu ? 'close' : 'menu'), 'menu', 'fab go', 'style="right:6px" aria-label="메뉴"')}`;
 };
@@ -581,7 +613,7 @@ const tipBox = (t) => {
   if (U.tip === 'algae') {
     const w = t.fish.filter((f) => F[f.k].clean), ks = [...new Set(w.map((f) => f.k))]; h = `이끼 ${Math.round(t.algae)}% ${lb(mossL(t), mossL(t) ? '많음' : LN[0])}`;
     L = `<p>유리에 끼는 초록 막이에요. 수질 점수에는 안 들어가요.</p><p>빛이 밝고 질산염이 많으면 늘어요. 내일은 <b>${Math.round(moss(t))}%</b>예요.</p><div>${B('유리 닦기', 'wipe', t.algae > 15 ? 'go' : '', t.algae > 15 ? '' : 'disabled')}</div>`;
-    Rr = w.length ? `<h5>청소 생물 ${w.length}마리</h5>${ks.map((k) => `<div class="tr">${pic(k, 24)}<span>${F[k].name} <b class="n">${w.filter((f) => f.k === k).length}마리</b></span><b class="lb0">${F[k].clean >= 2 ? '많이 먹음' : F[k].clean >= 1 ? '잘 먹음' : '조금 먹음'}</b></div>`).join('')}` : '<h5>청소 생물이 없어요</h5><p>오토싱, 체리새우, 얼룩말달팽이가 이끼를 먹어요.</p>';
+    Rr = w.length ? `<h5>청소 생물 ${w.length}마리</h5>${ks.map((k) => `<div class="tr">${pic(k, 24)}<span><span class="nn">${el(F[k].name)}<b class="n">${w.filter((f) => f.k === k).length}마리</b></span></span><b class="lb0">${F[k].clean >= 2 ? '많이 먹음' : F[k].clean >= 1 ? '잘 먹음' : '조금 먹음'}</b></div>`).join('')}` : '<h5>청소 생물이 없어요</h5><p>오토싱, 체리새우, 얼룩말달팽이가 이끼를 먹어요.</p>';
   } else if (!p) {
     const s = score(t), g = grade(s); h = `수질 점수 ${s}점`;
     L = `<p>${lb(0)} 물고기가 편해요. 점수를 빼지 않아요</p><p>${lb(1)} 조금 벗어났어요. 스트레스가 오르기 시작해요. <b>-${PT[1]}점</b></p><p>${lb(2)} 많이 벗어났어요. 스트레스가 크게 오르고, 쌓이면 건강이 줄어요. <b>-${PT[2]}점</b></p><p class="nt">85점부터 좋음, 60점부터 주의, 그 아래는 위험이에요. 범위는 이 어항 물고기에 맞춰져요.</p>`;
@@ -593,7 +625,7 @@ const tipBox = (t) => {
     L = `<p>${ABOUT[p.k][0]}</p>${g.a > g.b ? '<p class="t2"><b>모두에게 맞는 범위가 없어요. 어항을 나누는 게 좋아요.</b></p>' : `<p>${lb(0)} ${safe(g)}</p><p>${lb(1)} ${mid}</p><p>${lb(2)} ${bad}</p>`}<p class="nt">${ABOUT[p.k][1]}</p>`;
     /* 같은 종은 마릿수로 묶고 힘든 순서로 놓는다. 5종부터는 한 줄로 줄인다 */
     const many = ks.length > 4;
-    Rr = ks.length ? `<h5>${t.fish.length}마리 ${bad2.length && bad2[0][1] < t.fish.length ? '중 ' + bad2.map(([v, n]) => `<span class="t${v}">${LN[v]} ${n}마리</span>`).join(', ') : `${t.fish.length > 1 ? '모두 ' : ''}<span class="t${l}">${LN[l]}</span>`}</h5>${ks.map(([k, n, x]) => { const nm = `${F[k].name} <b class="n">${many ? '×' + num(k) : num(k) + '마리'}</b>`, sf = safe({ ...p, ...n }); return `<div class="tr${many ? ' sm1' : ''}">${pic(k, many ? 18 : 24)}<span>${nm}${many ? '' : `<br><small>안전 ${sf}</small>`}</span>${many ? `<small>${tox ? sf.replace(' 이하', '') : sf.replace(' 이상', '')}</small>` : ''}${lb(x)}</div>`; }).join('')}` : '<h5>아직 물고기가 없어요</h5><p>지금은 기본 범위로 보여줘요. 물고기를 넣으면 그 물고기에 맞게 바뀌어요.</p>';
+    Rr = ks.length ? `<h5>${t.fish.length}마리 ${bad2.length && bad2[0][1] < t.fish.length ? '중 ' + bad2.map(([v, n]) => `<span class="t${v}">${LN[v]} ${n}마리</span>`).join(', ') : `${t.fish.length > 1 ? '모두 ' : ''}<span class="t${l}">${LN[l]}</span>`}</h5>${ks.map(([k, n, x]) => { const nm = `<span class="nn">${el(F[k].name)}<b class="n">${many ? '×' + num(k) : num(k) + '마리'}</b></span>`, sf = safe({ ...p, ...n }); return `<div class="tr${many ? ' sm1' : ''}">${pic(k, many ? 18 : 24)}<span>${nm}${many ? '' : `<small>안전 ${sf}</small>`}</span>${many ? `<small>${tox ? sf.replace(' 이하', '') : sf.replace(' 이상', '')}</small>` : ''}${lb(x)}</div>`; }).join('')}` : '<h5>아직 물고기가 없어요</h5><p>지금은 기본 범위로 보여줘요. 물고기를 넣으면 그 물고기에 맞게 바뀌어요.</p>';
   }
   return `<button class="veil" data-a="tip:" aria-label="설명 닫기"></button><div class="tip" role="dialog" aria-label="수질 설명"><div class="hd"><h3>${h}</h3>${B(ic('close'), 'tip:', 'x', 'aria-label="설명 닫기"')}</div>${p ? week(p, t) : U.tip === 'algae' ? week(ALG, t) : ''}<div class="tc${kinds(t).length > 4 && p ? ' wide' : ''}${U.tip === 'score' ? '' : ' low'}"><div>${L}</div><div class="sc">${Rr}</div></div></div>`;
 };
@@ -622,7 +654,7 @@ function fitN(t, k, n) { const o = issues(k, { ...t, fish: [...t.fish, ...Array(
 const lack = (t, k) => Math.max(0, F[k].min - t.fish.filter((f) => f.k === k).length); // 무리를 이루기에 모자란 수
 const inUse = (k, g) => (F[k] ? S.tanks.reduce((n, t) => n + t.fish.filter((f) => f.k === k && (g == null || f.g === +g)).length, 0) : EQ[k] ? S.tanks.filter((t) => t.eq[k]).length : S.tanks.reduce((n, t) => n + t.deco.filter((d) => d[0] === k && (g == null || d[3] === +g)).length, 0));
 /* 수량과 합계. 상점의 모든 상품이 같은 모양을 쓴다 */
-const qtyBox = (k, extra = '') => `<div class="qt">${B('−', 'qty:-1', '', `aria-label="수량 줄이기" ${U.qty < 2 ? 'disabled' : ''}`)}<b aria-label="수량">${U.qty}</b>${B('+', 'qty:1', '', `aria-label="수량 늘리기" ${U.qty >= 20 ? 'disabled' : ''}`)}${extra}<span>합계 <b>${price(k) * U.qty} G</b></span></div>`;
+const qtyBox = (k, extra = '') => `<div class="qt">${B('−', 'qty:-1', '', `aria-label="수량 줄이기" ${U.qty < 2 ? 'disabled' : ''}`)}<b aria-label="수량">${U.qty}</b>${B('+', 'qty:1', '', `aria-label="수량 늘리기" ${U.qty >= 20 ? 'disabled' : ''}`)}${extra}<span>합계 <b>${num(price(k) * U.qty)} G</b></span></div>`;
 /* 상점 옆에 붙는 보관함: 지금 탭에 맞는 것만 한 줄씩. 보관은 바로 쓸 수 있는 수, 사용 중은 어항에 있는 수 */
 function sideBox(k) {
   const L = [];
@@ -631,35 +663,35 @@ function sideBox(k) {
   if (k === 'equip') Object.keys(EQ).forEach((x) => L.push([x, EQ[x], '', S.gear.filter((g) => g.k === x).length, inUse(x)]));
   if (k === 'use') GOODS.use.forEach((x) => L.push([x[0], x[1], '', S[x[0]], '-']));
   const cur = k === 'sell' ? S.bag.find((f) => f.id == U.sel)?.k || String(U.sel).split('.')[0] : U.sel, R2 = L.filter((x) => x[3] || +x[4]);
-  return `<div class="side" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${B(ic('close'), 'side', 'x', 'aria-label="보관함 닫기"')}</div><div class="sh"><span></span><i>보관</i><i>사용 중</i></div><div class="sb">${R2.map((x) => `<div class="sl${x[0] === cur ? ' cur' : ''}${x[3] ? '' : ' no'}"><span>${x[1]} <small>${x[2]}</small></span><b>${x[3]}</b><i>${x[4]}</i></div>`).join('') || '<p>가진 것이 없어요</p>'}</div></div>`;
+  return `<div class="side" role="region" aria-label="보관함"><div class="hd"><h3>보관함</h3>${B(ic('close'), 'side', 'x', 'aria-label="보관함 닫기"')}</div><div class="sh"><span></span><i>보관</i><i>사용 중</i></div><div class="sb">${R2.map((x) => `<div class="sl${x[0] === cur ? ' cur' : ''}${x[3] ? '' : ' no'}"><span>${x[1]} <small>${x[2]}</small></span><b>${cnt(x[3])}</b><i>${x[4]}</i></div>`).join('') || '<p>가진 것이 없어요</p>'}</div></div>`;
 }
 const have = (k) => S.gear.some((g) => g.k === k);
 function shop() {
   const k = U.shop, t = T(), tabs = [['use', 'food', '용품', 'tab:use'], ['equip', 'gear', '장비', 'tab:equip'], ['deco', 'deco', '꾸미기', 'tab:deco'], ['fish', 'fish', '물고기', 'tab:fish'], ['sell', 'sell', '팔기', 'tab:sell']];
-  const it = (id, p, n, s) => B(`${p}<span>${n}</span><small>${s}</small>`, 'sel:' + id, U.sel == id ? 'sel' : '');
+  const it = (id, p, n, s) => B(`${p}${el(n)}${el(s, 'small')}`, 'sel:' + id, U.sel == id ? 'sel' : '');
   let g = '', d = '';
   if (k === 'fish') {
-    g = db.fish.map((f) => it(f.id, pic(f.id, 30), f.name, V('fish.price', () => f.price + ' G'))).join(''); const f = F[U.sel] || db.fish[0], n = S.bag.filter((x) => x.k === f.id).length, need = lack(t, f.id), o = fitN(t, f.id, U.qty);
-    const rows = S.tanks.map((x, i) => { const w = fitN(x, f.id, U.qty), me = i === S.ti; return B(`<span>${x.name}</span><b class="t${w.length ? 1 : 0}">${w.length ? `문제 ${w.length}개${me && w.length > 1 ? (U.why ? ' ▴' : ' ▾') : ''}` : '잘 맞음'}</b>`, 'fit:' + i, 'ft' + (me ? ' me' : ''), `aria-pressed="${me}" aria-label="${x.name}, ${w.length ? '문제 ' + w.length + '개' : '잘 맞음'}"`); }).join('');
-    d = `<div class="dh">${pic(f.id, 42)}<div><h4>${f.name}</h4><small>${f.count} · ${f.vol}L 이상</small></div></div><div class="mid"><small>${f.temp.join('~')}°C${V('fish.ph', () => ` · pH ${f.ph}`)}${V('fish.gh', () => ` · 경도 ${f.gh}`)}</small>${rows}${o.length ? `<div class="wy">${(U.why ? o : o.slice(0, 1)).map((x) => `<div>${x}</div>`).join('')}</div>` : ''}</div>
-    <div class="buy">${qtyBox(f.id, need > 1 && need !== U.qty ? B(`부족한 만큼 ${need}`, 'qty:' + need + ':1') : '')}${n ? B(`보유 ${n}마리 중 ${Math.min(n, U.qty)}마리 넣기`, 'putown:' + f.id, '', `aria-label="보유분 ${t.name}에 넣기"`) : ''}<div class="acts">${B('사서 보관', 'buy:' + f.id)}${B(`사서 ${t.name}에`, `buy:${f.id}:put`, 'go')}</div></div>`;
+    g = db.fish.map((f) => it(f.id, pic(f.id, 30), f.name, V('fish.price', () => won(f.price) + ' G'))).join(''); const f = F[U.sel] || db.fish[0], n = S.bag.filter((x) => x.k === f.id).length, need = lack(t, f.id), o = fitN(t, f.id, U.qty);
+    const rows = S.tanks.map((x, i) => { const w = fitN(x, f.id, U.qty), me = i === S.ti; return B(`${el(x.name)}<b class="t${w.length ? 1 : 0}">${w.length ? `문제 ${w.length}개${me && w.length > 1 ? (U.why ? ' ▴' : ' ▾') : ''}` : '잘 맞음'}</b>`, 'fit:' + i, 'ft' + (me ? ' me' : ''), `aria-pressed="${me}" aria-label="${x.name}, ${w.length ? '문제 ' + w.length + '개' : '잘 맞음'}"`); }).join('');
+    d = `<div class="dh">${pic(f.id, 42)}<div><h4 class="c2">${f.name}</h4><small>${f.count} · ${f.vol}L 이상</small></div></div><div class="mid"><small>${f.temp.join('~')}°C${V('fish.ph', () => ` · pH ${f.ph}`)}${V('fish.gh', () => ` · 경도 ${f.gh}`)}</small>${rows}${o.length ? `<div class="wy">${(U.why ? o : o.slice(0, 1)).map((x) => `<div>${x}</div>`).join('')}</div>` : ''}</div>
+    <div class="buy">${qtyBox(f.id, need > 1 && need !== U.qty ? B(`부족한 만큼 ${need}`, 'qty:' + need + ':1') : '')}${n ? B(`보유분 넣기 <small>${Math.min(n, U.qty)}/${cnt(n)}마리</small>`, 'putown:' + f.id, '', `aria-label="보유분 ${t.name}에 넣기"`) : ''}<div class="acts">${B('사서 보관', 'buy:' + f.id)}${B('사서 넣기', `buy:${f.id}:put`, 'go', `aria-label="사서 ${t.name}에 넣기"`)}</div></div>`;
   } else if (k === 'deco') {
-    g = Object.entries(ITEM).map(([id, x]) => it(id, dimg(id, 34), x.n, x.p + ' G')).join(''); const id = ITEM[U.sel] ? U.sel : 'val', x = ITEM[id], sz = [0, 1, 2].filter((z) => own(id, z)), z = sz.includes(U.sz) ? U.sz : sz[0], un = x.plant ? '포기' : '개';
-    d = `<div class="dh">${dimg(id, 32)}<div><h4>${x.n}</h4><small>${x.plant ? PL[id].one.split('.')[0] : '숨을 곳을 만들어 줘요'}</small></div></div><div class="mid">${x.plant ? stages(id) + `<div class="kv">${V('plants.days', () => `<span>한 단계 <b>약 ${PL[id].days}일</b></span>`)}${V('plants.speed', () => `<span>질산염 <b>하루 -${clear(id, t)}</b></span>`)}</div>` : ''}${tankStep(`보관 ${own(id)} · ${t.name} ${t.deco.filter((q) => q[0] === id).length}${un}`)}<small class="nb">배치를 취소하면 구매한 상품은 보관함에 남아요</small></div>
-    <div class="buy">${qtyBox(id)}${sz.length ? `<div class="qt ow">${x.plant && sz.length > 1 ? sz.map((q) => B(`${GN[q]} ${own(id, q)}`, 'gz:' + q, q === z ? 'on' : '', `aria-pressed="${q === z}"`)).join('') : ''}${B(x.plant && sz.length > 1 ? '보유분 배치' : `보유 ${x.plant ? GN[z] + ' ' : ''}배치`, `use:${id}:${z}`, 'w', `aria-label="보유분 ${t.name}에 배치"`)}</div>` : ''}<div class="acts">${B('사서 보관', 'buy:' + id)}${B('사서 배치', `buy:${id}:put`, 'go', `aria-label="사서 ${t.name}에 배치"`)}</div></div>`;
+    g = Object.entries(ITEM).map(([id, x]) => it(id, dimg(id, 34), x.n, won(x.p) + ' G')).join(''); const id = ITEM[U.sel] ? U.sel : 'val', x = ITEM[id], sz = [0, 1, 2].filter((z) => own(id, z)), z = sz.includes(U.sz) ? U.sz : sz[0], un = x.plant ? '포기' : '개';
+    d = `<div class="dh">${dimg(id, 32)}<div><h4 class="c2">${x.n}</h4><small>${x.plant ? PL[id].one.split('.')[0] : '숨을 곳을 만들어 줘요'}</small></div></div><div class="mid">${x.plant ? stages(id) + `<div class="kv">${V('plants.days', () => `<span>한 단계 <b>약 ${PL[id].days}일</b></span>`)}${V('plants.speed', () => `<span>질산염 <b>하루 -${clear(id, t)}</b></span>`)}</div>` : ''}${tankStep(`${el(t.name)}<b>${t.deco.filter((q) => q[0] === id).length}${un}</b>`)}<div class="pr"><span class="el">보관함</span><b>${num(own(id))}${un}</b></div><small class="nb">배치를 취소하면 구매한 상품은 보관함에 남아요</small></div>
+    <div class="buy">${qtyBox(id)}${sz.length ? `<div class="qt ow">${x.plant && sz.length > 1 ? sz.map((q) => B(`${GN[q]} ${cnt(own(id, q))}`, 'gz:' + q, q === z ? 'on' : '', `aria-pressed="${q === z}"`)).join('') : ''}${B(x.plant && sz.length > 1 ? '보유분 배치' : `보유 ${x.plant ? GN[z] + ' ' : ''}배치`, `use:${id}:${z}`, 'w', `aria-label="보유분 ${t.name}에 배치"`)}</div>` : ''}<div class="acts">${B('사서 보관', 'buy:' + id)}${B('사서 배치', `buy:${id}:put`, 'go', `aria-label="사서 ${t.name}에 배치"`)}</div></div>`;
   } else if (k === 'sell') {
-    g = S.bag.map((f) => it(f.id, pic(f.k, 38), F[f.k].name, '건강 ' + Math.round(f.health))).join('') + groups('plant').map(([id, n, st]) => it(id + '.' + n, dimg(id, 30, n), ITEM[id].n, `${GN[n]} ${st}`)).join('')  || '<p class="sh">보관함에 팔 것이 없어요</p>';
+    g = S.bag.map((f) => it(f.id, pic(f.k, 38), F[f.k].name, '건강 ' + Math.round(f.health))).join('') + groups('plant').map(([id, n, st]) => it(id + '.' + n, dimg(id, 30, n), ITEM[id].n, `${GN[n]} ${cnt(st)}`)).join('')  || '<p class="sh">보관함에 팔 것이 없어요</p>';
     const ks = [...new Set(t.fish.map((f) => f.k))], tk = (k) => t.fish.filter((f) => f.k === k && !f.fav).sort((a, b) => fishPay(b) - fishPay(a)), tp = ks.find((k) => 'tk.' + k === U.sel); /* 어항의 물고기도 바로 판다. 관심을 누른 물고기는 팔리지 않는다 */
-    g = `<p class="sh">보관함</p>${g}<div class="sh">${tankStep(`<b>${t.name}</b>`)}</div>` + (ks.map((k) => it('tk.' + k, pic(k, 38), F[k].name, `${t.fish.filter((f) => f.k === k).length}마리`)).join('') || '<p class="sh">물고기가 없어요</p>');
+    g = `<p class="sh">보관함</p>${g}<div class="sh">${tankStep(el(t.name, 'b'))}</div>` + (ks.map((k) => it('tk.' + k, pic(k, 38), F[k].name, `${t.fish.filter((f) => f.k === k).length}마리`)).join('') || '<p class="sh">물고기가 없어요</p>');
     const pg = groups('plant').find(([id, n]) => id + '.' + n === U.sel) || (!tp && !S.bag.length && groups('plant')[0]), f = !pg && !tp && (S.bag.find((x) => x.id == U.sel) || S.bag[0]);
-    d = tp ? `<div class="pic">${pic(tp, 60)}</div><h4>${F[tp].name}</h4><small>건강할수록 비싸게 팔려요</small><div class="kv"><span>${t.name}</span><b>${t.fish.filter((f) => f.k === tp).length}마리</b></div>${tk(tp).length ? B(`1마리 ${fishPay(tk(tp)[0])} G 팔기`, 'sell:' + tk(tp)[0].id, 'go') : '<small style="margin-top:auto">모두 관심 물고기라 팔 수 없어요</small>'}` : (pg ? `<div class="pic">${dimg(pg[0], 40, pg[1])}</div><h4>${ITEM[pg[0]].n}</h4><small>${GN[pg[1]]} · 클수록 비싸게 팔려요</small><div class="kv"><span>보관함</span><b>${pg[2]}개</b></div>${NOSELL}${B(`${plantPay(pg[0], pg[1])} G 팔기`, `sellp:${pg[0]}:${pg[1]}`, 'go')}` : f ? `<div class="pic">${pic(f.k, 60)}</div><h4>${F[f.k].name}</h4><small>건강할수록 비싸게 팔려요</small>${NOSELL}${B(V('fish.price', () => fishPay(f) + ' G ') + '팔기', 'sell:' + f.id, 'go')}` : `<small>팔 물고기가 없어요</small>${NOSELL}`);
+    d = tp ? `<div class="pic">${pic(tp, 60)}</div><h4 class="c2">${F[tp].name}</h4><small>건강할수록 비싸게 팔려요</small><div class="kv"><span>${t.name}</span><b>${t.fish.filter((f) => f.k === tp).length}마리</b></div>${tk(tp).length ? B(`1마리 ${num(fishPay(tk(tp)[0]))} G 팔기`, 'sell:' + tk(tp)[0].id, 'go') : '<small style="margin-top:auto">모두 관심 물고기라 팔 수 없어요</small>'}` : (pg ? `<div class="pic">${dimg(pg[0], 40, pg[1])}</div><h4 class="c2">${ITEM[pg[0]].n}</h4><small>${GN[pg[1]]} · 클수록 비싸게 팔려요</small><div class="kv"><span>보관함</span><b>${num(pg[2])}개</b></div>${NOSELL}${B(`${num(plantPay(pg[0], pg[1]))} G 팔기`, `sellp:${pg[0]}:${pg[1]}`, 'go')}` : f ? `<div class="pic">${pic(f.k, 60)}</div><h4 class="c2">${F[f.k].name}</h4><small>건강할수록 비싸게 팔려요</small>${NOSELL}${B(V('fish.price', () => num(fishPay(f)) + ' G ') + '팔기', 'sell:' + f.id, 'go')}` : `<small>팔 물고기가 없어요</small>${NOSELL}`);
   } else {
-    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic(UI2[id]), n, k === 'equip' ? (t.eq[id] ? `Lv ${t.eq[id].lv}` : have(id) ? '보관 중' : '없음') : `${S[id]}개`)).join('');
+    const L = GOODS[k]; g = L.map(([id, n]) => it(id, ic(UI2[id]), n, k === 'equip' ? (t.eq[id] ? `Lv ${t.eq[id].lv}` : have(id) ? '보관 중' : '없음') : `${cnt(S[id])}개`)).join('');
     const x = L.find((y) => y[0] === U.sel) || L[0], e = k === 'equip' && t.eq[x[0]], max = e && e.lv >= 3;
-    const info = k !== 'equip' ? `<div class="kv"><span>가진 개수</span><b>${S[x[0]]}</b></div>${x[0] === 'food' ? '<small>1묶음에 5개예요</small>' : ''}` : `${tankStep(`${t.name} · <b>${e ? `Lv ${e.lv}${max ? ' 최고' : ' → ' + (e.lv + 1)}` : '설치 안 됨'}</b>`)}<small>어항마다 1개만 설치할 수 있어요</small>`;
-    d = `<h4>${x[1]}</h4><small>${x[2]}</small>${info}${k === 'equip' && !e && have(x[0]) ? B('꾸미기에서 넣기', 'tray:equip', 'go') : k === 'use' ? `<div class="buy">${qtyBox(x[0])}${B('사기', 'buy:' + x[0], 'go')}</div>` : B(max ? '최고 단계' : `${x[3]} G ${e ? '올리기' : '사기'}`, 'buy:' + x[0], 'go', max ? 'disabled' : '')}`;
+    const info = k !== 'equip' ? `<div class="kv"><span>가진 개수</span><b>${num(S[x[0]])}</b></div>${x[0] === 'food' ? '<small>1묶음에 5개예요</small>' : ''}` : `${tankStep(`${el(t.name)}<b>${e ? `Lv ${e.lv}${max ? ' 최고' : ' → ' + (e.lv + 1)}` : '설치 안 됨'}</b>`)}<small>어항마다 1개만 설치할 수 있어요</small>`;
+    d = `<h4>${x[1]}</h4><small>${x[2]}</small>${info}${k === 'equip' && !e && have(x[0]) ? B('꾸미기에서 넣기', 'tray:equip', 'go') : k === 'use' ? `<div class="buy">${qtyBox(x[0])}${B('사기', 'buy:' + x[0], 'go')}</div>` : B(max ? '최고 단계' : `${num(x[3])} G ${e ? '올리기' : '사기'}`, 'buy:' + x[0], 'go', max ? 'disabled' : '')}`;
   }
-  return `<div class="pan">${rail(tabs, k, B(`보관함 ${S.bag.length + S.own.length + S.gear.length}`, 'side', 'bg2' + (U.side ? ' on' : ''), `aria-expanded="${!!U.side}"`) + `<span class="gd"><b>${gold()}</b>${S.spent ? `<small>${S.spent > 0 ? '쓴 돈' : '번 돈'} ${Math.abs(S.spent)}</small>` : ''}</span>`)}<div class="con"><div class="split sp${U.side ? ' sd' : ''}"><div class="items sc">${g}</div><div class="det">${d}</div>${U.side ? sideBox(k) : ''}</div></div></div>`;
+  return `<div class="pan">${rail(tabs, k, B(`보관함<small>${cnt(S.bag.length + S.own.length + S.gear.length)}</small>`, 'side', 'bg2' + (U.side ? ' on' : ''), `aria-label="보관함 ${S.bag.length + S.own.length + S.gear.length}개" aria-expanded="${!!U.side}"`) + `<span class="gd"><b>${gold()}</b>${S.spent ? `<small>${S.spent > 0 ? '−' : '+'}${won(Math.abs(S.spent))}</small>` : ''}</span>`)}<div class="con"><div class="split sp${U.side ? ' sd' : ''}"><div class="items sc">${g}</div><div class="det">${d}</div>${U.side ? sideBox(k) : ''}</div></div></div>`;
 }
 /* 파는 값. 장식품, 장비, 용품은 값이 정해지지 않아 아직 팔 수 없다 */
 const fishPay = (f) => Math.round(F[f.k].price * 0.5 * f.health / 100), plantPay = (k, g) => Math.round(ITEM[k].p * [0.3, 0.5, 0.8][g]);
@@ -701,18 +733,17 @@ function boxCard(x) {
     L2 = `<b class="t${G.length ? 1 : 0}">${G.length ? '안 맞음' : '잘 맞음'}</b> ${G.length ? G[0][0] + ', ' + G[0][1][0] + (G.length > 1 ? ` 외 ${G.length - 1}` : '') : F[id].one.split('.')[0]}`;
     b = put(!fits(t, id) ? '자리 부족' : '', t.name + '에 넣기') + B('팔기', 'tosell:' + bagOf(id, g)[0].id);
   } else if (ty === 'own') {
-    const pl = ITEM[id].plant; d = pl ? sec('특징', line(PL[id].one.split('.')[0])) + sec('상태', row('크기', GN[g]) + row('보관', n) + row('사용 중', inUse(id, g) + '포기') + row('필요한 빛', PL[id].light)) : sec('장식품', row('보관', n) + row('사용 중', inUse(id) + '개')); if (!pl) d += sec('팔기', line('값이 미정이라 아직 못 팔아요')); L2 = pl ? PL[id].one.split('.')[0] : '물고기가 숨을 곳이 돼요'; uses = inUse(id, pl ? g : null); b = put('', '배치하기') + (pl ? B('팔기', `tosell:${id}.${g}`) : '');
+    const pl = ITEM[id].plant; d = pl ? sec('특징', line(PL[id].one.split('.')[0])) + sec('키우기', row('필요한 빛', PL[id].light)) : sec('특징', line('물고기가 숨을 곳이 돼요')); if (!pl) d += sec('팔기', line('값이 미정이라 아직 못 팔아요')); L2 = pl ? PL[id].one.split('.')[0] : '물고기가 숨을 곳이 돼요'; uses = inUse(id, pl ? g : null); b = put('', '배치하기') + (pl ? B('팔기', `tosell:${id}.${g}`) : '');
   } else if (ty === 'gear') { const k = S.gear[+id].k; d = sec('효과', line(GOODS.equip.find((y) => y[0] === k)[2])) + sec(t.name, row('상태', t.eq[k] ? `Lv ${t.eq[k].lv} 설치됨` : '설치할 수 있음', t.eq[k] ? 't1' : 't0')) + sec('팔기', line('값이 미정이라 아직 못 팔아요')); L2 = `${t.name} · ${t.eq[k] ? `Lv ${t.eq[k].lv} 설치됨` : '설치할 수 있음'}`; uses = inUse(k); b = put('', t.eq[k] ? '교체하기' : '설치하기'); }
   else {
     /* 용품은 다른 화면으로 가지 않고 여기서 바로 쓴다. 쓰기 전에 점수가 어떻게 바뀌는지 먼저 보여준다 */
-    d = sec('효과', line(GOODS.use.find((y) => y[0] === id)[2])) + sec('보관', row('남은 개수', n));
+    d = sec('효과', line(GOODS.use.find((y) => y[0] === id)[2]));
     const ks = Object.keys(PLAN).filter((k) => PLAN[k].item === id).sort();
     b = (id === 'food' ? B('먹이 주기', 'usefood', 'go') : ks.map((k) => B(ks.length > 1 ? UN[k] : '쓰기', 'quick:' + k, 'go', `aria-label="${PLAN[k].n}"`)).join('')) + B('더 사기', 'find2:' + id);
   }
-  return `<div class="bd2${U.bm ? ' op' : ''}" role="region" aria-label="${x[3]} 상세 정보"><div class="bn"><b>${x[3]}</b>${sizeOf(x) ? `<small>${sizeOf(x)}</small>` : ''}<span>보관 ${ty === 'gear' ? 1 : x[4]}${uses ? ` · 사용 ${uses}` : ''}</span>${B(U.bm ? '닫기' : '자세히 ▴', 'bmore', '', `aria-expanded="${!!U.bm}"`)}</div>${U.bm ? `<div class="bs2">${d}</div>` : `<div class="bl">${L2}</div>`}<div class="ba">${b}</div></div>`;
+  return `<div class="bd2${U.bm ? ' op' : ''}" role="region" aria-label="${x[3]} 상세 정보"><div class="hd">${el(x[3], 'b')}${B(ic('close'), 'bmore', 'x', 'aria-label="자세히 닫기"')}</div><div class="tgs">${sizeOf(x) ? `<span class="tg g3">${sizeOf(x)}</span>` : ''}${ty === 'gear' ? `<span class="tg g3">${x[4]}</span>` : ''}<span class="tg g3">보관 ${num(ty === 'gear' ? 1 : x[4])}</span>${uses ? `<span class="tg g3">사용 중 ${num(uses)}</span>` : ''}</div>${U.bm ? `<div class="bs2">${d}</div>` : `<div class="bl">${L2}</div>`}<div class="ba">${b}</div></div>`;
 }
 /* 꾸미기 띠에 나오는 것: 보관함과 같은 목록에서 용품만 뺀다. 수초, 장식품, 물고기, 장비 순서 */
-const cnt = (n) => (n > 999 ? '999+' : n); // 칸에 들어가는 개수는 세 자리까지만
 const SK = { all: '전체', plant: '수초', item: '장식품', fish: '물고기', equip: '장비' };
 const bagStrip = (k) => { const O = ['plant', 'item', 'fish', 'equip']; return boxItems().filter((x) => O.includes(x[1]) && (k === 'all' || x[1] === k)).sort((a, b) => O.indexOf(a[1]) - O.indexOf(b[1])); };
 /* 다 쓴 칸은 비워 두고 뒤의 것을 당기지 않는다. 연달아 누를 때 옆의 것이 눌리지 않게 */
@@ -721,9 +752,9 @@ function boxView() {
   const all = boxItems(), M = new Map(all.map((x) => [oid(x), x])); M.forEach((x, k) => { if (!U.ord.some((o) => o[0] === k)) U.ord.push([k, x[1]]); });
   const L = U.ord.filter((o) => U.box === 'all' || BG[o[1]] === U.box).map((o) => M.get(o[0])), sel = U.bm && L.find((x) => x && x[0] === U.bs), blank = Math.max(15, Math.ceil(L.length / 3) * 3) - L.length; if (!sel) U.bm = 0;
   const t = T(), p = U.pick, o = p && (p[0] === 'deco' ? t.deco[p[1]] : p[0] === 'fish' ? t.fish.find((f) => f.id === +p[1]) : t.eq[p[1]]); if (p && !o) U.pick = null;
-  const pk = !o ? '' : `<div class="pk"><b>${p[0] === 'deco' ? ITEM[o[0]].n : p[0] === 'fish' ? F[o.k].name : EQ[p[1]]}</b>${p[0] === 'deco' && ITEM[o[0]].plant ? `<div class="seg" role="group" aria-label="키 고정">${TN.map((n, i) => B(n, 'limit:' + i, i === tg(o) ? 'on' : '', `aria-pressed="${i === tg(o)}"`)).join('')}</div>` : ''}${B('빼기', 'takeout')}</div>`;
+  const pk = !o ? '' : `<div class="pk"><b class="el">${p[0] === 'deco' ? ITEM[o[0]].n : p[0] === 'fish' ? F[o.k].name : EQ[p[1]]}</b>${p[0] === 'deco' && ITEM[o[0]].plant ? `<div class="seg" role="group" aria-label="키 고정">${TN.map((n, i) => B(n, 'limit:' + i, i === tg(o) ? 'on' : '', `aria-pressed="${i === tg(o)}"`)).join('')}</div>` : ''}${B('빼기', 'takeout')}</div>`;
   return scene(1) + `<div class="stat bs">${tankCombo()}${U.hist.length ? B(ic('undo'), 'edo:-1', 'ud', 'aria-label="한 단계 되돌리기"') : ''}${U.redo.length ? B(ic('redo'), 'edo:1', 'ud', 'aria-label="다시 실행"') : ''}</div>${pk}<div class="bx" role="region" aria-label="보관함"><div class="bt"><div role="tablist" aria-label="보관함 종류">${BT.map(([k, n]) => B(n, 'box:' + k, U.box === k ? 'on' : '', `role="tab" aria-selected="${U.box === k}"`)).join('')}</div>${closeBtn()}</div>
-  <div class="slots sc">${L.map((x) => { if (!x) return '<span class="slot"></span>'; const no = x[1] === 'fish' && issues(x[0].split('.')[1], T()).length; return B(`${x[2]}<span>${x[3]}</span>${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[4]}</i>${no ? '<b class="wn">!</b>' : ''}`, 'tap:' + x[0], 'slot k-' + x[1] + (x === sel || (!sel && x[0] === 'use.' + U.use) ? ' sel' : ''), `data-l="${x[0]}" aria-label="${x[3]} ${sizeOf(x)} ${x[4]}${no ? ', 이 어항과 안 맞음' : ''}. 누르면 바로 쓰기"`); }).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
+  <div class="slots sc">${L.map((x) => { if (!x) return '<span class="slot"></span>'; const no = x[1] === 'fish' && issues(x[0].split('.')[1], T()).length; return B(`${x[2]}${el(x[3])}${x[5] < 0 ? '' : `<em>${'<u></u>'.repeat(x[5] + 1)}</em>`}<i>${x[1] === 'equip' ? x[4] : cnt(x[4])}</i>${no ? '<b class="wn">!</b>' : ''}`, 'tap:' + x[0], 'slot k-' + x[1] + (x === sel || (!sel && x[0] === 'use.' + U.use) ? ' sel' : ''), `data-l="${x[0]}" aria-label="${x[3]} ${sizeOf(x)} ${x[4]}${no ? ', 이 어항과 안 맞음' : ''}. 누르면 바로 쓰기"`); }).join('')}${'<span class="slot"></span>'.repeat(blank)}</div>
   ${sel ? boxCard(sel) : useBar()}</div>`;
 }
 /* 수집 단계: 발견, 함께 살기, 7일 건강하게 */
@@ -739,7 +770,7 @@ function dexPlant() {
   const L = db.plants.filter((x) => (U.dexf === '함께' ? has(x.id) : U.dexf === '미발견' ? !S.pseen[x.id] : 1)), x = PL[U.dexp], st = pstars(x.id);
   const d = st[0] ? `<div class="dh">${dimg(x.id, 34, S.pseen[x.id].g)}<div><h4>${x.name}</h4>${V('plants.one', () => `<small>${x.one.split('.')[0]}</small>`)}</div></div>${marks(st, ['발견', '무성하게', '나누기'])}<div class="cg">${cell('plants.light', '빛', x.light)}${cell('plants.speed', '자라는 속도', x.speed)}${cell('plants.days', '한 단계', `약 ${x.days}일`)}${cell('plants.speed', '질산염 줄임', `하루 최대 ${clear(x.id, T())}`)}${cell('plants.co2', '이산화탄소', x.co2)}${cell('plants.layer', '어울리는 층', x.layer)}${cell('plants.temp', '온도', x.temp && x.temp + '°C')}${cell('plants.ph', 'pH', x.ph)}${cell('plants.height', '키', x.height)}</div>${V('plants.sci', () => `<small>학명: ${x.sci}</small>`)}${V('plants.src', () => `<small>출처: ${srcs(x)}</small>`)}`
     : `<div class="pic"><span style="filter:brightness(0);opacity:.28">${dimg(x.id, 30)}</span></div><h4>???</h4><small>상점에서 새싹을 데려오면 정보가 열려요.</small>${B('상점에서 보기', 'find2:' + x.id, 'go')}`;
-  return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.plants.length)}<div class="items sc">${L.map((y) => { const q = pstars(y.id); return B(`<span${q[0] ? '' : ' style="filter:brightness(0);opacity:.28"'}>${dimg(y.id, 30, q[0] ? S.pseen[y.id].g : 1)}</span><span>${q[0] ? y.name : '???'}</span><small>${q.map((z) => (z ? '●' : '○')).join(' ')}</small>`, 'dexp:' + y.id, y.id === U.dexp ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
+  return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.plants.length)}<div class="items sc">${L.map((y) => { const q = pstars(y.id); return B(`<span${q[0] ? '' : ' style="filter:brightness(0);opacity:.28"'}>${dimg(y.id, 30, q[0] ? S.pseen[y.id].g : 1)}</span>${el(q[0] ? y.name : '???')}<small>${q.map((z) => (z ? '●' : '○')).join(' ')}</small>`, 'dexp:' + y.id, y.id === U.dexp ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
 }
 function dex() {
   if (U.dexk === 'plant') return dexPlant();
@@ -747,7 +778,7 @@ function dex() {
   const L = db.fish.filter((f) => (U.dexf === '함께' ? has(f.id) : U.dexf === '미발견' ? !S.seen[f.id] : 1)), f = F[U.dex], ok = S.seen[f.id], st = stars(f.id);
   const d = ok ? `<div class="dh">${pic(f.id, 46)}<div><h4>${f.name}</h4>${V('fish.one', () => `<small>${f.one.split('.')[0]}</small>`)}</div></div>${marks(st, ['발견', '함께', '7일 건강'])}<div class="cg">${cell('fish.temp', '온도', f.temp.join('~') + '°C')}${cell('fish.ph', 'pH', f.ph)}${cell('fish.gh', '경도', f.gh && f.gh + ' dGH')}${cell('fish.o2', '산소', f.o2 + ' mg/L 이상')}${cell('fish.count', '무리', f.count)}${cell('fish.vol', '공간', f.vol + 'L 이상')}${cell('fish.tough', '나쁜 물 견딤', f.tough)}${f.clean ? cell('fish.clean', '이끼 청소', f.clean >= 2 ? '많이 먹음' : f.clean >= 1 ? '잘 먹음' : '조금 먹음') : cell('fish.size', '크기', f.size)}</div>${V('fish.eat', () => `<small>먹이: ${f.eat}</small>`)}${V('fish.home', () => `<small>고향: ${f.home}${f.clean ? V('fish.size', () => ` · 크기: ${f.size}`) : ''}</small>`)}${V('fish.sci', () => `<small>학명: ${f.sci}</small>`)}${V('fish.src', () => `<small>출처: ${srcs(f)}</small>`)}`
     : `<div class="pic">${pic(f.id, 60, 1)}</div><h4>???</h4><small>상점에서 데려오면 정보가 열려요.</small>${B('상점에서 보기', 'find:' + f.id, 'go')}`;
-  return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.fish.length)}<div class="items sc">${L.map((x) => { const s = stars(x.id); return B(`${pic(x.id, 30, !s[0])}<span>${s[0] ? x.name : '???'}</span><small>${s.map((y) => (y ? '●' : '○')).join(' ')}</small>`, 'dex:' + x.id, x.id === U.dex ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
+  return dexHead() + `<div class="split wd"><div class="wl">${dexLine(n, db.fish.length)}<div class="items sc">${L.map((x) => { const s = stars(x.id); return B(`${pic(x.id, 30, !s[0])}${el(s[0] ? x.name : '???')}<small>${s.map((y) => (y ? '●' : '○')).join(' ')}</small>`, 'dex:' + x.id, x.id === U.dex ? 'sel' : ''); }).join('')}</div></div><div class="det">${d}</div></div></div></div>`;
 }
 const shotBox = () => `<div class="veil"></div><div class="shot" role="dialog" aria-label="캡쳐한 사진"><div class="hd"><h3>캡쳐했어요</h3>${B(ic('close'), 'shotx', 'x', 'aria-label="사진 닫기"')}</div><img src="${U.shot}" alt="${T().name} 사진"><div class="acts">${B('저장', 'save')}${B('공유하기', 'share', 'go')}</div></div>`;
 /* 물고기 관리의 상세 칸. f가 없으면 종 전체를 보여주고, 막대는 그중 가장 나쁜 값이다 */
@@ -755,12 +786,12 @@ const fishDet = (k, G, f, t) => {
   const s = F[k], many = G.length > 1, m = f ? mood(f, t) : Math.max(...G.map((x) => mood(x, t))), v = (x, hiBad) => (f ? f[x] : (hiBad ? Math.max : Math.min)(...G.map((y) => y[x])));
   const bar = (n, key, x, b) => V(key, () => `<div class="mb"><span>${n}</span>${br(x, b)}<b>${Math.round(x)}</b></div>`), full = v('full'), is = [full < R.hungry ? '배고파요' : '', ...issues(k, t, 1), ...hurts(k, t)].filter(Boolean);
   const at = f ? G.indexOf(f) : -1, go = (d) => 'one:' + (G[at + d]?.id ?? 0);
-  return `<div class="det"><div class="hd">${pic(k, 40)}<h4>${s.name}</h4>${f ? B(`<svg class="i" viewBox="-9 -9 18 18" aria-hidden="true"><path d="${HT}" ${f.fav ? 'fill="#d8344a" stroke="#d8344a"' : ''}/></svg>`, 'fav:' + f.id, 'hb', `aria-pressed="${!!f.fav}" aria-label="관심"`) : ''}</div>
+  return `<div class="det"><div class="hd">${pic(k, 40)}<h4 class="c2">${s.name}</h4>${f ? B(`<svg class="i" viewBox="-9 -9 18 18" aria-hidden="true"><path d="${HT}" ${f.fav ? 'fill="#d8344a" stroke="#d8344a"' : ''}/></svg>`, 'fav:' + f.id, 'hb', `aria-pressed="${!!f.fav}" aria-label="관심"`) : ''}</div>
   <div class="st">${many ? B(ic('back'), at < 0 ? 'one:' + G.at(-1).id : go(-1), '', 'aria-label="이전 물고기"') : ''}<span>${f ? `${many ? `<b>${at + 1}번</b> / ${G.length} · ` : ''}${many ? (stopped(f) ? '성장 멈춤' : `${FG[f.g]} ${f.days}일`) : grown(f)}` : `<b>전체 ${G.length}마리</b>`}</span>${many ? B(ic('next'), go(1), '', 'aria-label="다음 물고기"') : ''}</div>
   ${bar(f ? '건강' : '최저 건강', 'fish.health', v('health'), hi(v('health')))}${bar(f ? '배부름' : '최저 배부름', 'fish.full', full, fl(full))}${bar(f ? '스트레스' : '최고 스트레스', 'fish.stress', v('stress', 1), lo(v('stress', 1)))}
   <div class="kv rg"><span>${s.temp.join('~')}°C</span>${V('fish.ph', () => `<span>pH ${s.ph}</span>`)}${V('fish.gh', () => `<span>경도 ${s.gh}</span>`)}</div>
   <div class="mo t${is.length ? Math.max(1, m) : m}"><b>${is.join(', ') || '편안하게 지내요'}</b></div>
-  ${f ? `<div class="acts">${S.tanks.map((x, i) => (i === S.ti ? '' : B(x.name + '로', `move:${f.id}:${i}`, issues(k, t).length ? '' : 'go'))).join('')}${B('보관함으로', `move:${f.id}:bag`)}</div><div class="acts">${B(`먹이 (${S.food})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('도감 보기', 'dexof:' + k)}</div>`
+  ${f ? `<div class="acts">${S.tanks.map((x, i) => (i === S.ti ? '' : B(el(x.name + '로'), `move:${f.id}:${i}`, issues(k, t).length ? '' : 'go'))).join('')}${B('보관함으로', `move:${f.id}:bag`)}</div><div class="acts">${B(`먹이 (${cnt(S.food)})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('도감 보기', 'dexof:' + k)}</div>`
     : `<div class="acts">${B(m ? '힘든 1마리' : '한 마리씩', 'one:' + [...G].sort((a, b) => mood(b, t) - mood(a, t) || b.stress - a.stress)[0].id, m ? 'go' : '')}${B('도감 보기', 'dexof:' + k)}</div>`}</div>`;
 };
 const HEART = ' <b style="color:#d8344a" aria-label="관심">♥</b>', grown = (f) => (stopped(f) ? '성장 멈춤' : `${FG[f.g]} · ${f.days}일째`);
@@ -778,19 +809,19 @@ const VIEW = {
     const bad = X.filter((x) => x.l).sort((x, y) => y.l - x.l), M = bad.length ? bad : X.filter((x) => ['nh3', 'no2', 'no3'].includes(x.k)), O = X.filter((x) => !M.includes(x)), lab = (x) => `aria-label="${x.n} ${x.w}. 뜻 보기"`;
     const use = ['bact', ...(shown('tanks.ph') ? ['phdn', 'phup'] : []), ...(shown('tanks.gh') ? ['ghup'] : [])], nm = { bact: '박테리아제' }, on1 = use.includes(U.plan);
     return care('water', `<b class="t${cause(t)[1]}">${s}점 · ${cause(t)[0]}</b>${B(ic('tip'), 'tip:score', 'ti', 'aria-label="점수와 주의, 위험의 뜻"')}`, `<div class="wq"><div class="wl">
-    ${P ? `<div class="why plan"><div><b>${P.n}</b><br><span>${s2 === s ? `${s}점 그대로` : `${s}점 → <b class="t${cause(q)[1]}">${s2}점 · ${cause(q)[0]}</b>`}${P.item ? ` · ${S[P.item] - 1}개 남음` : ''}</span></div>${B('취소', 'plan:')}${B('확정', 'apply', 'go')}</div>`
+    ${P ? `<div class="why plan"><div><b>${P.n}</b><span class="el">${s2 === s ? `${s}점 그대로` : `${s}점 → <b class="t${cause(q)[1]}">${s2}점 · ${cause(q)[0]}</b>`}${P.item ? ` · ${num(S[P.item] - 1)}개 남음` : ''}</span></div>${B('취소', 'plan:')}${B('확정', 'apply', 'go')}</div>`
       : hard() ? '' : `<div class="why ${a ? '' : 'good'}"><div><span>${a ? '지금 할 일' : '할 일 없음'}</span><br><b>${a ? a[0] : '물고기가 편한 물이에요'}</b></div>${a ? B(a[1], a[2], 'go') : ''}</div>`}
     <div class="sc">${M.map((x) => B(`<div class="kv"><span><b>${x.n}</b>${ic('tip')}</span><b class="vl">${x.v}</b><b class="lb${x.l2} lbs">${x.w}</b></div><div class="wg">${x.g}<span>${x.s}</span></div>`, 'tip:' + x.k, 'wb' + (x.ch ? ' ch' : ''), lab(x))).join('')}</div>
-    <div class="acts wa">${B('물 갈기 25%', 'plan:change', U.plan === 'change' ? 'on' : '', `aria-pressed="${U.plan === 'change'}"`)}<div class="dd up">${B('용품 쓰기 ▴', 'dd:use', on1 ? 'on' : '', `aria-expanded="${U.dd === 'use'}"`)}${U.dd === 'use' ? `<div>${use.map((k) => B(`<span>${nm[k] || PLAN[k].n}<small>${AF[PLAN[k].item]}</small></span><small>${S[PLAN[k].item]}개</small>`, 'plan:' + k, U.plan === k ? 'on' : '')).join('')}</div>` : ''}</div></div></div>
+    <div class="acts wa">${B('물 갈기 25%', 'plan:change', U.plan === 'change' ? 'on' : '', `aria-pressed="${U.plan === 'change'}"`)}<div class="dd up">${B('용품 쓰기 ▴', 'dd:use', on1 ? 'on' : '', `aria-expanded="${U.dd === 'use'}"`)}${U.dd === 'use' ? `<div>${use.map((k) => B(`<span>${nm[k] || PLAN[k].n}<small>${AF[PLAN[k].item]}</small></span><small>${cnt(S[PLAN[k].item])}개</small>`, 'plan:' + k, U.plan === k ? 'on' : '')).join('')}</div>` : ''}</div></div></div>
     <div class="wr"><h5>괜찮은 항목 ${O.length}개</h5>${O.map((x) => B(`<span>${x.n}</span><b>${x.v}</b>`, 'tip:' + x.k, 'ws' + (x.ch ? ' ch' : ''), lab(x))).join('')}</div></div>`) + (U.tip ? tipBox(t) : '');
   },
   fishes: () => {
     const t = T(), L = [...t.fish].sort(U.sort === '이름 순' ? (a, b) => F[a.k].name.localeCompare(F[b.k].name) : U.sort === '관심 먼저' ? (a, b) => !!b.fav - !!a.fav || mood(b, t) - mood(a, t) : U.sort === '배고픈 순' ? (a, b) => a.full - b.full : (a, b) => mood(b, t) - mood(a, t) || b.stress - a.stress);
     /* 왼쪽은 종 목록, 오른쪽은 고른 종의 상세. 상점, 도감과 같은 구조 */
     const ks = [...new Set(L.map((f) => f.k))], k = ks.includes(U.gk) ? U.gk : ks[0], G = t.fish.filter((f) => f.k === k).sort((a, b) => a.id - b.id), f1 = G.length === 1 ? G[0] : G.find((f) => f.id === U.one);
-    const row = (x) => { const g = L.filter((f) => f.k === x), m = Math.max(...g.map((f) => mood(f, t))), n = g.filter((f) => mood(f, t) === m).length; return B(`${pic(x, 34)}<span><b>${F[x].name}</b>${g.some((f) => f.fav) ? HEART : ''}<br><small>${g.length}마리</small></span><b class="lb${m} lbs">${MW[m]}${m && g.length > 1 ? ` ${n}마리` : ''}</b>`, 'fgrp:' + x, 'gl' + (x === k ? ' sel' : ''), `aria-pressed="${x === k}"`); };
+    const row = (x) => { const g = L.filter((f) => f.k === x), m = Math.max(...g.map((f) => mood(f, t))), n = g.filter((f) => mood(f, t) === m).length; return B(`${pic(x, 34)}<span><span class="nn">${el(F[x].name, 'b')}${g.some((f) => f.fav) ? HEART : ''}</span><small>${g.length}마리</small></span><b class="lb${m} lbs">${MW[m]}${m && g.length > 1 ? ` ${n}마리` : ''}</b>`, 'fgrp:' + x, 'gl' + (x === k ? ' sel' : ''), `aria-pressed="${x === k}"`); };
     return care('fishes', `<b>${t.fish.length}마리</b><span>자리 ${room(t)}%</span>`, ks.length ? `<div class="split fs"><div class="wl"><div class="sc">${ks.map(row).join('')}</div>
-    <div class="acts wa"><div class="dd up">${B(U.sort + ' ▴', 'dd:sort', '', `aria-expanded="${U.dd === 'sort'}"`)}${U.dd === 'sort' ? `<div>${['상태 나쁜 순', '배고픈 순', '관심 먼저', '이름 순'].map((x) => B(x, 'sort:' + x, x === U.sort ? 'on' : '')).join('')}</div>` : ''}</div>${B(`전체 먹이 (${S.food})`, 'feed', hungry(t) ? 'go' : '')}</div></div>${fishDet(k, G, f1, t)}</div>` : `<p style="margin:8px">물고기가 없어요.</p>${B('상점에서 데려오기', 'tab:fish', 'go')}`);
+    <div class="acts wa"><div class="dd up">${B(U.sort + ' ▴', 'dd:sort', '', `aria-expanded="${U.dd === 'sort'}"`)}${U.dd === 'sort' ? `<div>${['상태 나쁜 순', '배고픈 순', '관심 먼저', '이름 순'].map((x) => B(x, 'sort:' + x, x === U.sort ? 'on' : '')).join('')}</div>` : ''}</div>${B(`전체 먹이 (${cnt(S.food)})`, 'feed', hungry(t) ? 'go' : '')}</div></div>${fishDet(k, G, f1, t)}</div>` : `<p style="margin:8px">물고기가 없어요.</p>${B('상점에서 데려오기', 'tab:fish', 'go')}`);
   },
   equip: () => {
     const t = T(), e = t.eq, c = (k, b, a) => `<div class="card" ${U.eq === k ? 'style="border-color:var(--ink)"' : ''}><div class="en"><b>${EQ[k]}</b><small>${e[k] ? 'Lv ' + e[k].lv : '설치 안 됨'}</small></div><div class="es">${e[k] ? b() : ''}</div><div class="acts">${e[k] ? a() + (have(k) ? B('교체', 'eqin:' + k, '', `aria-label="${EQ[k]} 교체"`) : '') + B('해제', 'eqout:' + k, '', `aria-label="${EQ[k]} 해제"`) : have(k) ? B('보관함에서 설치', 'eqin:' + k, 'go', `aria-label="${EQ[k]} 설치"`) : B('상점에서 사기', 'up:' + k)}</div></div>`;
@@ -808,7 +839,7 @@ const VIEW = {
     const pad = d ? `<div class="pad" style="${d[1] > 330 ? 'left:46' : 'right:8'}px">${ar('u', '뒤로 보내기', d[2] <= YMIN, '1/2')}${ar('l', '왼쪽으로', d[1] <= 30, '2/1')}${ar('r', '오른쪽으로', d[1] >= 450, '2/3')}${ar('d', '앞으로 가져오기', d[2] >= YMAX, '3/2')}</div>` : '';
     const nm = (b, s) => `<div class="nm"><b>${b}</b>${s ? `<small>${s}</small>` : ''}</div>`;
     const more = pl ? `<div class="dd r">${B('⋯', 'dd:bulk', '', `aria-label="이 수초 더보기" aria-expanded="${U.dd === 'bulk'}"`)}${U.dd === 'bulk' ? `<div>${d[3] === 2 ? B('다듬기', 'trim') : ''}${t.deco.some((o) => o[0] === d[0] && tg(o) !== tg(d)) ? B('같은 품종 키 맞추기', 'limitall') : ''}${B('같은 품종 모아 심기', 'random:1')}${B('같은 품종 모두 빼기', 'clear:1')}</div>` : ''}</div>` : '';
-    const wk = H ? nm(ITEM[H.k].n, `${ITEM[H.k].plant ? GN[H.g] + ' · ' : ''}${cnt(own(H.k, H.g))}${ITEM[H.k].plant ? '포기' : '개'} 남음`) + B('끝', 'unhold', 'go', 'aria-label="그만 놓기"')
+    const wk = H ? nm(ITEM[H.k].n, `${ITEM[H.k].plant ? GN[H.g] + ' · ' : ''}${num(own(H.k, H.g))}${ITEM[H.k].plant ? '포기' : '개'} 남음`) + B('끝', 'unhold', 'go', 'aria-label="그만 놓기"')
       : d ? nm(ITEM[d[0]].n, pl ? `${GN[d[3]]} · ${left(t, d)}` : LAYER[layer(d[2])][0]) + (pl ? `<div class="seg" role="group" aria-label="키 고정">${TN.map((n, i) => B(n, 'limit:' + i, i === tg(d) ? 'on' : '', `aria-pressed="${i === tg(d)}"`)).join('')}</div>` : '') + B('빼기', 'takeout') + more
         : p ? (p[0] === 'fish' ? nm(F[t.fish.find((f) => f.id === +p[1]).k].name) : nm(EQ[p[1]], 'Lv ' + t.eq[p[1]].lv)) + B('빼기', 'takeout') : '';
     const L = k === 'equip' ? Object.keys(EQ).map((g) => { const n = S.gear.filter((x) => x.k === g).length, i = t.eq[g]; return B(`${ic(UI2[g])}<span>${EQ[g]}</span>${i ? '<i>설치</i>' : n ? `<i>${cnt(n)}</i>` : ''}`, 'gear:' + g, 'dc k-equip' + (i ? ' on' : ''), `aria-label="${EQ[g]}, ${i ? '설치됨. 누르면 빼기' : n ? '누르면 설치' : '없음'}" ${i || n ? '' : 'disabled'}`); }).join('')
@@ -822,7 +853,7 @@ const VIEW = {
     const r = U.rep; if (!r) return VIEW.home();
     const ch = r.w.filter((x) => x[1] !== x[2]).sort((a, b) => b[3] - a[3]), eq = r.w.filter((x) => x[1] === x[2]).map((x) => x[0]), bad = r.w.some((x) => x[3] === 2), g2 = grade(r.s[1])[1];
     /* 바뀐 것만 나쁜 순서로. 위험이 있으면 수질 관리가 진한 버튼이 된다 */
-    return scene() + `<div class="veil"></div><div class="rep"><h5>${S.day}일차 아침 · 자동 저장됨</h5><p class="rs">수질 ${r.s[0]}점 → <b class="t${g2}">${r.s[1]}점</b></p><div class="g">${ch.map(([n, a, b, l]) => `<div class="kv"><span>${n}</span><span>${a} → <b class="t${l}">${b}</b></span></div>`).join('')}</div>${eq.length ? `<p class="sv">그대로: ${eq.join(', ')}</p>` : ''}<p>${r.t}</p>${r.g ? `<p class="t0"><b>자랐어요: ${r.g}</b></p>` : ''}<div class="acts">${B('수질 관리', 'open:water', bad ? 'go' : '')}${B('어항 보기', 'home', bad ? '' : 'go')}</div></div>`;
+    return scene() + `<div class="veil"></div><div class="rep"><h5>${S.day}일차 아침 · 자동 저장됨</h5><p class="rs">수질 ${r.s[0]}점 → <b class="t${g2}">${r.s[1]}점</b></p><div class="g">${ch.map(([n, a, b, l]) => `<div class="pr">${el(n)}<span>${a} → <b class="t${l}">${b}</b></span></div>`).join('')}</div>${eq.length ? `<p class="sv">그대로: ${eq.join(', ')}</p>` : ''}<p>${r.t}</p>${r.g ? `<div class="tgs"><b>자랐어요</b>${r.g.split(', ').slice(0, 3).map((x) => `<span class="tg g0 el">${x}</span>`).join('')}${r.g.split(', ').length > 3 ? `<span class="tg g0">+${r.g.split(', ').length - 3}</span>` : ''}</div>` : ''}<div class="acts">${B('수질 관리', 'open:water', bad ? 'go' : '')}${B('어항 보기', 'home', bad ? '' : 'go')}</div></div>`;
   },
 };
 const LIST = [
@@ -865,7 +896,7 @@ const snap = () => JSON.stringify({ ...S, gold: String(S.gold) }), restore = (j)
 function undoBar() { const u = U.und; if (!u) return; const ms = u.t - Date.now(); if (ms <= 0) { U.und = null; return; } bar(u.m, ms, u.b); }
 function trade(s0, m, b = '되돌리기', next = null) { U.und = { s: s0, m, b, next, t: Date.now() + 5000 }; undoBar(); }
 const quiet = () => { clearTimeout(tt); $('.toast')?.remove(); }; // 눈에 바로 보이는 일은 글로 알리지 않는다
-const pay = (n) => { if (S.gold < n) { toast(`골드가 부족해요. ${n - S.gold} G가 더 필요해요`); return false; } S.gold -= n; S.spent += n; return true; }, earn = (n) => { S.gold += n; S.spent -= n; };
+const pay = (n) => { if (S.gold < n) { toast(`골드가 부족해요. ${num(n - S.gold)} G가 더 필요해요`); return false; } S.gold -= n; S.spent += n; return true; }, earn = (n) => { S.gold += n; S.spent -= n; };
 /* 꾸미기 기록: 바꾸기 직전 상태를 쌓아 두고 한 단계씩 오간다 */
 const edNow = () => JSON.stringify([snap(), U.pick]), step = () => { U.und = null; $('.toast.ub')?.remove(); U.hist.push(edNow()); if (U.hist.length > 50) U.hist.shift(); U.redo = []; };
 const to = (v, x = {}) => { if (v !== 'box' && v !== 'deco') { U.hist = []; U.redo = []; U.pick = null; } Object.assign(U, { v, menu: 0, dd: '', hold: null, drg: null, dw: 1, bub: 0, sum: 0, plan: '', tip: '', bs: '', bm: 0, ord: [], shot: '', ep: '', use: '', ask: 0, bk: null, why: 0, side: 0 }, x); show(); };
@@ -957,12 +988,12 @@ const A = {
   buy(k, put) {
     const n = EQ[k] ? 1 : U.qty, cost = price(k) * n, s0 = snap(), t = T(); if (!pay(cost)) return; let nm, u = '개';
     if (F[k]) {
-      const L = Array.from({ length: n }, () => mk(k, 1)), fresh = S.seen[k] ? '' : '. 도감에 새로 등록!'; S.bag.push(...L); S.seen[k] = 1; const said = `${F[k].name} ${n}마리를 ${cost} G에 샀어요${fresh}`;
-      if (!put) { show(); return trade(s0, said, '구매 취소'); } if (!roomFor(t, k)) { show(); return trade(s0, `${said}. 자리가 없어 보관함에 뒀어요`, '구매 취소'); }
+      const L = Array.from({ length: n }, () => mk(k, 1)), fresh = S.seen[k] ? '' : ' · 도감에 새로 등록!'; S.bag.push(...L); S.seen[k] = 1; const said = `−${num(cost)} G · ${F[k].name} ${n}마리${fresh}`;
+      if (!put) { show(); return trade(s0, said, '구매 취소'); } if (!roomFor(t, k)) { show(); return trade(s0, `자리가 없어 보관함에 뒀어요 · ${said}`, '구매 취소'); }
       const s1 = snap(), m = A.enter(L.map((f) => f.id), S.ti); to('home'); return trade(s1, `${F[k].name} ${m}마리, ${t.name}에 넣었어요${m < n ? `. ${n - m}마리는 보관함에 있어요` : ''}`, '넣기 취소', { s: s0, m: said, b: '구매 취소' });
     }
     if (ITEM[k]) {
-      const g = ITEM[k].plant ? 0 : 1; for (let i = 0; i < n; i++) S.own.push([k, g, 0]); if (g === 0) meet(k, 0); const said = `${ITEM[k].n} ${n}${g ? '개' : '포기'}, ${cost} G에 샀어요`;
+      const g = ITEM[k].plant ? 0 : 1; for (let i = 0; i < n; i++) S.own.push([k, g, 0]); if (g === 0) meet(k, 0); const said = `−${num(cost)} G · ${ITEM[k].n} ${n}${g ? '개' : '포기'}`;
       if (put) { A.use(k, g); return trade(s0, said, '구매 취소'); } show(); return trade(s0, said, '구매 취소');
     }
     if (EQ[k]) { if (t.eq[k]) { t.eq[k].lv++; nm = `${EQ[k]} 단계를 올렸어요`; } else { S.gear.push({ k, lv: 1, on: 1, dirt: 0, mode: '밝게' }); nm = `${EQ[k]}, 보관함에 넣었어요`; } } else { S[k] += (k === 'food' ? 5 : 1) * n; nm = `${GOODS.use.find((x) => x[0] === k)[1]} ${(k === 'food' ? 5 : 1) * n}개를 샀어요`; }
@@ -970,7 +1001,7 @@ const A = {
   },
   putown(k) { const s0 = snap(), L = S.bag.filter((f) => f.k === k).sort((a, b) => b.health - a.health).slice(0, U.qty); if (!L.length || full(T(), k)) return; const n = A.enter(L.map((f) => f.id), S.ti); to('home'); trade(s0, `${F[k].name} ${n}마리, ${T().name}에 넣었어요`); },
   undo() { const u = U.und; if (!u) return; U.und = null; restore(u.s); const inShop = U.v === 'deco' && U.ret; U.hist = []; U.redo = []; if (inShop) goBack(); else if (['fish', 'deco'].includes(U.v)) to('home'); else show(); if (u.next) trade(u.next.s, u.next.m, u.next.b); else toast('되돌렸어요'); },
-  sell(id) { const s0 = snap(), f = pull(id), p = fishPay(f); earn(p); if (!String(U.sel).startsWith('tk.')) U.sel = S.bag[0]?.id; else if (!T().fish.some((x) => 'tk.' + x.k === U.sel)) U.sel = S.bag[0]?.id ?? ''; show(); trade(s0, `${F[f.k].name}, ${p} G에 팔았어요`); },
+  sell(id) { const s0 = snap(), f = pull(id), p = fishPay(f); earn(p); if (!String(U.sel).startsWith('tk.')) U.sel = S.bag[0]?.id; else if (!T().fish.some((x) => 'tk.' + x.k === U.sel)) U.sel = S.bag[0]?.id ?? ''; show(); trade(s0, `+${num(p)} G · ${F[f.k].name} 팔았어요`); },
   dex(k) { U.dex = k; show(); }, dexof(k) { to('dex', { dex: k, dexk: 'fish', dexf: '전체', bk: U.bub ? [U.v, U.bk, U.bub] : from('fishes') }); }, dexk(k) { U.dexk = k; U.dexf = '전체'; U.dd = ''; show(); }, dexp(k) { U.dexp = k; show(); },
   dexf(k) { U.dexf = k; U.dd = ''; const pf = U.dexk === 'plant', l = pf ? db.plants.find((x) => (k === '미발견' ? !S.pseen[x.id] : k === '함께' ? S.tanks.some((t) => t.deco.some((d) => d[0] === x.id)) : 1)) : db.fish.find((f) => (k === '미발견' ? !S.seen[f.id] : k === '함께' ? stars(f.id)[1] : 1)); if (l) U[pf ? 'dexp' : 'dex'] = l.id; show(); }, find(k) { to('shop', { shop: 'fish', sel: k, bk: from('dex') }); },
   /* 꾸미기: 완료하면 한꺼번에 저장하고, 취소하면 들어올 때 상태로 모두 되돌린다 */
@@ -1047,7 +1078,7 @@ const A = {
   },
   /* 다듬기: 무성 → 보통, 잘라낸 것은 새싹 1개로 보관함에 */
   trim() { const d = T().deco[U.pick[1]]; step(); d[3] = 1; d[4] = 0; S.own.push([d[0], 0, 0]); S.pseen[d[0]].cut = 1; show(); toast(`${ITEM[d[0]].n}, 다듬어서 새싹 1개를 얻었어요`); },
-  sellp(k, g) { if (!own(k, +g)) return; const s0 = snap(), p = plantPay(k, g); fetchOwn(k, g); earn(p); show(); trade(s0, `${ITEM[k].n} ${GN[g]}, ${p} G에 팔았어요`); },
+  sellp(k, g) { if (!own(k, +g)) return; const s0 = snap(), p = plantPay(k, g); fetchOwn(k, g); earn(p); show(); trade(s0, `+${num(p)} G · ${ITEM[k].n} ${GN[g]} 팔았어요`); },
   clear(one) {
     U.sp = one ? T().deco[U.pick[1]][0] : ''; const k = U.tray, n = mine(k).length; if (!n) return; step();
     mine(k).forEach(store); T().deco = T().deco.filter((d) => !scope(d[0], k)); U.pick = null; show(); toast(`${U.sp ? ITEM[U.sp].n : KN[k][0]} ${n}${U.sp ? '포기' : KN[k][1]}, 보관함에 넣었어요`); U.sp = '';
