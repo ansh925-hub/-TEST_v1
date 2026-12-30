@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>피싱토리 와이어프레임 v0.53</title>
+<title>피싱토리 와이어프레임 v0.54</title>
 <meta name="claude:search" content="어항 게임 피싱토리의 하드모드 와이어프레임. 선으로 그린 어항에서 물고기와 장비를 직접 누르고 수질, 먹이, 장비, 꾸미기, 상점, 도감을 관리한다. 하루가 지나면 수질과 물고기 상태가 바뀐다. Playable aquarium management wireframe.">
 <style>
 :root{color-scheme:light;--ink:#22303d;--mut:#566574;--pap:#fbfcfd;--soft:#e8edf2;--line:#b9c4ce;--ok:#1d7a5a;--warn:#a85a00;--bad:#b8261b}
@@ -189,11 +189,12 @@ h1{font-size:19px;margin:0 4px 10px}
 .f .st[data-k^="own."],.f button.slot[data-l^="own."]{touch-action:none}
 .ep{position:absolute;width:150px;background:var(--pap);border:1px solid var(--ink);border-radius:9px;padding:5px 7px 7px 9px;display:flex;flex-direction:column;gap:3px}.ep .hd{min-height:20px;gap:5px}.ep .hd span{margin-left:auto;color:var(--mut);font-size:11.500px}.ep .hd small{color:var(--mut)}.f .ep .x{border-color:transparent;background:none;width:20px;min-height:20px;padding:0}.ep .kv{font-size:12px}.ep .acts{margin-top:2px!important}.f .ep .acts button{min-height:24px}
 .ep-filter{right:60px;top:52px}.ep-heater{left:48px;top:84px}.ep-light{left:177px;top:40px}.ep-air{left:277px;bottom:66px}
+.ep .hd small{margin-right:auto}.ep .er{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:26px}.f .ep .er button:not(.swi){padding:0 14px}.f .ep .er button{min-height:26px}.f .ep .swi{display:flex;align-items:center;gap:6px;border:0;background:none;padding:0 4px 0 0;font-weight:600;color:var(--mut)}.f .ep .swi.on{color:var(--ink)}.swi i{position:relative;flex:none;width:32px;height:18px;border-radius:9px;background:#9aa7b3;transition:background .15s}.swi.on i{background:var(--ok)}.swi i::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .15s}.swi.on i::after{transform:translateX(14px)}
 </style>
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.53</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.54</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -348,6 +349,7 @@ const IC = {
   food: 'M7 9h10l1 11H6zM9 9V6h6v3M10 14h.1M14 14h.1M12 17h.1', menu: 'M4 7h16M4 12h16M4 17h16', close: 'M6 6l12 12M18 6L6 18', back: 'M14 6l-6 6 6 6',
   care: 'M12 4c4 5 6 7 6 10a6 6 0 0 1-12 0c0-3 2-5 6-10zM9 14a3 3 0 0 0 3 3', deco: 'M12 21V10M12 13C7 13 5 10 5 6c5 0 7 3 7 7zM12 16c4 0 6-2 6-6-4 0-6 2-6 6z',
   shop: 'M5 9h14l-1 11H6zM9 9V7a3 3 0 0 1 6 0v2', book: 'M12 7c-2-2-5-2-8-2v13c3 0 6 0 8 2 2-2 5-2 8-2V5c-3 0-6 0-8 2zM12 7v13', moon: 'M18 14A7 7 0 0 1 10 5a8 8 0 1 0 8 9z',
+  cog: 'M18.4 10.4L21.1 10.6L21.1 13.4L18.4 13.6L17.7 15.4L19.4 17.4L17.4 19.4L15.4 17.7L13.6 18.4L13.4 21.1L10.6 21.1L10.4 18.4L8.6 17.7L6.6 19.4L4.6 17.4L6.3 15.4L5.6 13.6L2.9 13.4L2.9 10.6L5.6 10.4L6.3 8.6L4.6 6.6L6.6 4.6L8.6 6.3L10.4 5.6L10.6 2.9L13.4 2.9L13.6 5.6L15.4 6.3L17.4 4.6L19.4 6.6L17.7 8.6zM12 9.200a2.800 2.800 0 1 0 .1 0z',
   fish: 'M4 12c3-5 9-6 13-1l4-3v8l-4-3c-4 5-10 4-13-1zM8 11h.1', gear: 'M5 8h9M18 8h1M5 16h1M10 16h9M14 6v4M10 14v4', sell: 'M4 12l8-8h8v8l-8 8zM16 8h.1', all: 'M5 5h5v5H5zM14 5h5v5h-5zM5 14h5v5H5zM14 14h5v5h-5z', heart: 'M12 20C5 15 4 11 5 8c2-4 6-2 7 1 1-3 5-5 7-1 1 3 0 7-7 12z', q: 'M9 9c0-4 6-4 6 0 0 2-3 2-3 5M12 18h.1',
 };
 const ic = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
@@ -460,12 +462,13 @@ const sumBox = (t) => {
   ${a && !hard() ? `<div class="sa"><span>${a[0]}</span>${B(a[1], a[2], 'go')}</div>` : ''}</div>`;
 };
 const askBox = () => { const w = U.ask === 'save', x = w ? SV.man : SV[U.ask], at = `${x.day}일차 ${x.at || '아침'}`; return `<div class="veil"></div><div class="rep" role="dialog" aria-label="${w ? '덮어쓰기 확인' : '불러오기 확인'}"><p><b>${w ? `${at} 저장을 지금으로 바꿀까요?` : `${at}으로 돌아갈까요?`}</b></p><p>${w ? '전에 저장한 것은 사라져요.' : '저장하지 않은 일은 모두 사라져요.'}</p><div class="acts">${B('취소', 'ask')}${w ? B('바꾸기', 'keep', 'go') : B('돌아가기', 'load:' + U.ask, 'go')}</div></div>`; };
-/* 어항에서 장비를 누르면 그 옆에 지금 상태만 작게 보여준다. 설정은 '관리'를 눌러야 넘어간다 */
+/* 어항에서 장비를 누르면 그 옆에 지금 상태와 전원만 작게 보여준다. 나머지 설정은 톱니바퀴를 눌러야 넘어간다 */
 const eqPop = (t) => {
   const k = U.ep, e = t.eq[k]; if (!e) return ''; const w = (x) => { const q = W.find((y) => y.k === x), l = lv(q, t[x], t); return [q.n, val(q), l, LN[l]]; }, g = rate(t);
   const [n, v, l, m] = { filter: () => { return ['막힘', `${Math.round(e.dirt)}%`, lo(e.dirt), LN[lo(e.dirt)]]; }, heater: () => w('temp'), air: () => w('o2'), light: () => ['수초', '', g >= 1 ? 0 : 1, g >= 1 ? '잘 자라요' : g ? '느리게 자라요' : '안 자라요'] }[k]();
-  return `<div class="ep ep-${k}" role="dialog" aria-label="${EQ[k]} 상태"><div class="hd"><b>${EQ[k]}</b><small>Lv ${e.lv}</small><span>${k === 'light' ? e.mode : e.on ? '켜짐' : '꺼짐'}</span>${B(ic('close'), 'epx', 'x', 'aria-label="닫기"')}</div>
-  <div class="kv"><span>${n} ${v ? `<b>${v}</b>` : ''}</span><b class="t${l}">${m}</b></div><div class="acts">${k === 'filter' ? B('청소', 'clean') : ''}${B('관리', 'eqgo:' + k, '', `aria-label="${EQ[k]} 관리로 가기"`)}</div></div>`;
+  const o = k === 'light' ? e.mode !== '끄기' : !!e.on;
+  return `<div class="ep ep-${k}" role="dialog" aria-label="${EQ[k]} 상태"><div class="hd"><b>${EQ[k]}</b><small>Lv ${e.lv}</small>${B(ic('cog'), 'eqgo:' + k, 'x', `aria-label="${EQ[k]} 설정"`)}${B(ic('close'), 'epx', 'x', 'aria-label="닫기"')}</div>
+  <div class="kv"><span>${n} ${v ? `<b>${v}</b>` : ''}</span><b class="t${l}">${m}</b></div><div class="er">${B(`<i></i>${o ? '켜짐' : '꺼짐'}`, 'pwr:' + k, 'swi' + (o ? ' on' : ''), `role="switch" aria-checked="${o}" aria-label="${EQ[k]} 전원"`)}${k === 'filter' ? B('청소', 'clean') : ''}</div></div>`;
 };
 const hud = () => {
   const t = T(), s = score(t), g = grade(s), al = alertOf(t);
@@ -751,7 +754,7 @@ const VIEW = {
   },
 };
 const LIST = [
-  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위 칸을 누르면 어항 요약이 뜨고, 요약의 줄을 누르면 자세한 화면으로 가요. 히터의 온도계는 지금 물 온도를 막대와 숫자로 보여줘요. 어항의 장비를 누르면 지금 상태가 작게 뜨고, 관리를 눌러야 장비 화면으로 가요.'],
+  ['home', '어항', '물고기를 누르면 상세정보와 관심 아이콘이 떠요. 누른 채 아이콘으로 끌어도 돼요. 물을 누르면 물결이 퍼지고 물고기가 반응해요. 오른쪽 위 칸을 누르면 어항 요약이 뜨고, 요약의 줄을 누르면 자세한 화면으로 가요. 히터의 온도계는 지금 물 온도를 막대와 숫자로 보여줘요. 어항의 장비를 누르면 지금 상태가 작게 뜨고 거기서 켜고 끌 수 있어요. 톱니바퀴를 누르면 장비 화면으로 가요.'],
   ['menu', '메뉴', '메뉴를 누르면 부채꼴로 펼쳐져요. 왼쪽 아래에 저장이 나와요. 하루가 시작될 때 자동으로 저장되고, 원할 때 직접 저장할 수도 있어요. 두 저장은 서로 덮어쓰지 않아요.'],
   ['fish', '물고기 상태', '물고기 위의 i 아이콘을 누르면 떠요. 잘 맞는 어항이 있으면 옮기기 버튼이 진해져요.'],
   ['water', '수질 관리', '왼쪽에 지금 할 일과 문제가 크게, 오른쪽에 괜찮은 항목이 작게 나와요. 항목을 누르면 주의와 위험의 뜻, 최근 7일 변화, 물고기마다 다른 안전 범위가 떠요. 테두리 친 곳이 안전 범위, 세모가 지금 값이에요. 하드모드에서는 버튼을 누르면 바로 실행돼요. 기본모드에서는 할 일과 예상 변화를 먼저 보여주고, 확정해야 실행돼요.'],
@@ -861,6 +864,8 @@ const A = {
     const b = score(t); toast(`${P.n} 완료. ${a === b ? `${b}점 그대로` : `${a}점 → ${b}점`} · ${cause(t)[0]}`);
   },
   clean() { const t = T(); t.eq.filter.dirt = 8; show(); toast('여과기를 청소했어요. 내일부터 수질이 좋아져요'); },
+  /* 팝업의 전원. 조명은 끄기 전 밝기를 기억했다가 다시 켤 때 쓴다 */
+  pwr(k) { const e = T().eq[k]; if (k !== 'light') return A.power(k); if (e.mode === '끄기') return A.light(e.was || '밝게'); e.was = e.mode; A.light('끄기'); },
   power(k) { const e = T().eq[k]; e.on = e.on ? 0 : 1; if (k === 'air') T().o2 = clamp(T().o2 + (e.on ? 0.9 : -0.9) * e.lv, 2, 9.5); show(); },
   temp(d) { if (!on(T().eq.heater)) return toast('히터가 꺼져 있어요'); T().temp = clamp(T().temp + +d, 18, 32); show(); }, light(m) { T().eq.light.mode = m; show(); }, up(k) { to('shop', { shop: 'equip', sel: k, bk: from('equip') }); },
   move(id, i) {
