@@ -229,6 +229,7 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 .toast{max-width:330px;overflow:hidden;text-overflow:ellipsis}.f .toast>span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal;word-break:keep-all}
 .f button .el{color:inherit}.f .bx button.slot.sel i:not(.i){color:var(--ink);background:#ffffffb0}.f .wl .wa .dd>div{left:auto;right:0;min-width:146px}.f .wl .wa .dd:first-child>div{left:0;right:auto}.f .wl .wa .dd>div button{min-height:31px}.mvr{margin-bottom:5px}.rep{left:84px;right:84px}
 .kv>*{min-width:0}.acts button{min-width:0}
+.det .mo.tgs{align-content:flex-start}
 /* v0.64 일지, 수질 자리 고정, 3구간 막대, 장비 */
 .jr{list-style:none;margin:0;padding:2px 0 0;flex:1}.jr li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:7px;padding:5px 0;border-bottom:1px dashed var(--line)}.jr li>span{font-size:10.500px;color:var(--mut);line-height:16px;white-space:nowrap}.jr p{margin:0;font-size:12px;line-height:16px;word-break:keep-all;overflow-wrap:anywhere}
 .tale{background:#fdf3d8;border-radius:8px;padding:6px 9px;margin-top:6px}.tale b{font-size:10.500px;color:#7a5300}.tale p{margin:1px 0 0;font-size:12px;line-height:16px;word-break:keep-all}.tale.lk{background:#e8edf1}.tale.lk b,.tale.lk p{color:var(--mut)}
@@ -268,7 +269,7 @@ button.slot.k-fish,.f .dk .dc.k-fish{background:#cfe4f6}button.slot.k-plant,.f .
 </head>
 <body>
 <div class="wrap" id="wrap">
-  <div class="top"><h1>피싱토리 와이어프레임 v0.64</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
+  <div class="top"><h1>피싱토리 와이어프레임 v0.65</h1><div id="mode" role="group" aria-label="게임 모드"><button data-mode="hard" aria-pressed="true">하드모드</button><button data-mode="base" aria-pressed="false">기본모드</button></div></div>
   <div id="slot"><div class="box" id="box"></div></div>
   <div class="cap"><div><h2 id="name"></h2><p id="desc"></p></div><button id="big">크게 보기</button></div>
   <div class="list" id="list"></div>
@@ -832,17 +833,19 @@ function dex() {
 }
 const shotBox = () => `<div class="veil"></div><div class="shot" role="dialog" aria-label="캡쳐한 사진"><div class="hd"><h3>캡쳐했어요</h3>${B(ic('close'), 'shotx', 'x', 'aria-label="사진 닫기"')}</div><img src="${U.shot}" alt="${T().name} 사진"><div class="acts">${B('저장', 'save')}${B('공유하기', 'share', 'go')}</div></div>`;
 /* 물고기 관리의 상세 칸. f가 없으면 종 전체를 보여주고, 막대는 그중 가장 나쁜 값이다 */
+/* 여러 마리를 볼 때 막대는 평균이다. 평균만 보면 한 마리가 힘든 것이 묻히므로, 힘든 물고기가 몇 마리인지 태그로 따로 알린다 */
 const fishDet = (k, G, f, t) => {
-  const s = F[k], many = G.length > 1, m = f ? mood(f, t) : Math.max(...G.map((x) => mood(x, t))), v = (x, hiBad) => (f ? f[x] : (hiBad ? Math.max : Math.min)(...G.map((y) => y[x])));
-  const bar = (n, key, x, b) => V(key, () => `<div class="mb"><span>${n}</span><div class="br"><i style="width:${x}%;background:hsl(${tone(x, ...VT[b].slice(1))} 62% 38%)"></i></div><b>${Math.round(x)}</b></div>`), full = v('full'), is = [full < R.hungry ? '배고파요' : '', ...issues(k, t, 1), ...hurts(k, t)].filter(Boolean);
+  const s = F[k], many = G.length > 1, m = f ? mood(f, t) : Math.max(...G.map((x) => mood(x, t))), v = (x) => (f ? f[x] : G.reduce((a, y) => a + y[x], 0) / G.length);
+  const bar = (n, key, x, b) => V(key, () => `<div class="mb"><span>${n}</span><div class="br"><i style="width:${x}%;background:hsl(${tone(x, ...VT[b].slice(1))} 62% 38%)"></i></div><b>${Math.round(x)}</b></div>`), full = v('full'), is = [f && full < R.hungry ? '배고파요' : '', ...issues(k, t, 1), ...hurts(k, t)].filter(Boolean);
+  const weak = f ? [] : [['health', '건강 낮음', -1], ['full', '배고픔', -1], ['stress', '스트레스', 1]].map(([x, n, d]) => { const [, , wn, bd] = VT[x], L = G.map((y) => y[x]).filter((y) => (y - wn) * d > 0), e = d < 0 ? Math.min(...L) : Math.max(...L); return L.length ? tagOf((e - bd) * d > 0 ? 2 : 1, `${n} ${num(L.length)}마리`) : ''; }).filter(Boolean);
   const at = f ? G.indexOf(f) : -1, go = (d) => 'one:' + (G[at + d]?.id ?? 0);
   return `<div class="det"><div class="hd">${pic(k, 40)}<div class="nh"><h4 class="c2">${s.name}</h4>${f ? heartRow(f) : ''}</div></div>
-  <div class="st">${many ? B(ic('back'), at < 0 ? 'one:' + G.at(-1).id : go(-1), '', 'aria-label="이전 물고기"') : ''}<span>${f ? `${many ? `<b>${at + 1}번</b> / ${G.length} · ` : ''}${many ? (stopped(f) ? '성장 멈춤' : `${FG[f.g]} ${f.days}일`) : grown(f)}` : `<b>전체 ${G.length}마리</b>`}</span>${many ? B(ic('next'), go(1), '', 'aria-label="다음 물고기"') : ''}</div>
-  ${bar(f ? '건강' : '최저 건강', 'fish.health', v('health'), 'health')}${bar(f ? '배부름' : '최저 배부름', 'fish.full', full, 'full')}${bar(f ? '스트레스' : '최고 스트레스', 'fish.stress', v('stress', 1), 'stress')}
+  <div class="st">${many ? B(ic('back'), at < 0 ? 'one:' + G.at(-1).id : go(-1), '', 'aria-label="이전 물고기"') : ''}<span>${f ? `${many ? `<b>${at + 1}번</b> / ${G.length} · ` : ''}${many ? (stopped(f) ? '성장 멈춤' : `${FG[f.g]} ${f.days}일`) : grown(f)}` : `<b>전체 ${num(G.length)}마리 평균</b>`}</span>${many ? B(ic('next'), go(1), '', 'aria-label="다음 물고기"') : ''}</div>
+  ${bar('건강', 'fish.health', v('health'), 'health')}${bar('배부름', 'fish.full', full, 'full')}${bar('스트레스', 'fish.stress', v('stress'), 'stress')}
   <div class="kv rg"><span>${s.temp.join('~')}°C</span>${V('fish.ph', () => `<span>pH ${s.ph}</span>`)}${V('fish.gh', () => `<span>경도 ${s.gh}</span>`)}</div>
-  <div class="mo t${is.length ? Math.max(1, m) : m}"><b>${is.join(', ') || '편안하게 지내요'}</b></div>
+  ${weak.length || (!f && is.length) ? `<div class="mo tgs">${((A) => A.slice(0, 3).join('') + (A.length > 3 ? tagOf(1, `+${A.length - 3}`) : ''))([...weak, ...is.map((x) => tagOf(x.includes('위험') ? 2 : 1, x))])}</div>` : `<div class="mo t${is.length ? Math.max(1, m) : m}"><b>${is.join(', ') || '편안하게 지내요'}</b></div>`}
   ${f ? `<div class="acts">${S.tanks.map((x, i) => (i === S.ti ? '' : B(el(x.name + '로'), `move:${f.id}:${i}`, issues(k, t).length ? '' : 'go'))).join('')}${B('보관함으로', `move:${f.id}:bag`)}</div><div class="acts">${B(`먹이 (${cnt(S.food)})`, 'feedone:' + f.id, f.full < R.hungry ? 'go' : '')}${B('일지 보기', 'dexof:' + k)}</div>`
-    : `<div class="acts">${B(m ? '힘든 1마리' : '한 마리씩', 'one:' + [...G].sort((a, b) => mood(b, t) - mood(a, t) || b.stress - a.stress)[0].id, m ? 'go' : '')}${B('일지 보기', 'dexof:' + k)}</div>`}</div>`;
+    : `<div class="acts">${B(m ? '힘든 물고기' : '한 마리씩', 'one:' + [...G].sort((a, b) => mood(b, t) - mood(a, t) || b.stress - a.stress)[0].id, m ? 'go' : '')}${B('일지 보기', 'dexof:' + k)}</div>`}</div>`;
 };
 const grown = (f) => (stopped(f) ? '성장 멈춤' : `${FG[f.g]} · ${f.days}일째`);
 const VIEW = {
