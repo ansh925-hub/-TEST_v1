@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2027-01-01T02:31:47.209Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T15:44:59.946Z",
+  "date": "2027-01-02",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "city": "서울",
-        "temperature": -9.7,
-        "condition": "맑음",
-        "max": -6.4,
-        "min": -12.5,
+        "temperature": -7.3,
+        "condition": "구름 조금",
+        "max": -4.4,
+        "min": -8.9,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "city": "서울",
-        "pm10": 10.4,
+        "pm10": 28.2,
         "pm10Grade": "좋음",
-        "pm25": 8.9,
-        "pm25Grade": "좋음"
+        "pm25": 26.3,
+        "pm25Grade": "보통"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "baseDate": "2026-12-31",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "items": [
           {
@@ -115,7 +115,9 @@
       }
     },
     "newsDomestic": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP 429: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko",
+      "failedAt": "2027-01-01T15:44:59.946Z",
       "updatedAt": "2027-01-01T02:31:47.209Z",
       "data": {
         "items": [
@@ -142,26 +144,26 @@
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2027-01-01T02:31:47.209Z",
+      "updatedAt": "2027-01-01T15:44:59.946Z",
       "data": {
         "items": [
           {
-            "title": "At least 60 dead after avalanche buries Kashmir village",
-            "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T01:43:18.000Z"
+            "publishedAt": "2027-01-01T15:39:51.000Z"
           },
           {
-            "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-            "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+            "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+            "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T01:08:55.000Z"
+            "publishedAt": "2027-01-01T15:21:46.000Z"
           },
           {
-            "title": "South Africans turn to drones to help tackle sky-high crime rate",
-            "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+            "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+            "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T00:38:44.000Z"
+            "publishedAt": "2027-01-01T14:39:55.000Z"
           }
         ]
       }
