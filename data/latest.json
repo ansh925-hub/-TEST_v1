@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2027-01-02T02:29:56.171Z",
+  "generatedAt": "2027-01-02T14:23:47.241Z",
   "date": "2027-01-02",
   "sources": {
     "weather": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "city": "서울",
-        "temperature": -6.5,
-        "condition": "대체로 맑음",
-        "max": -3.8,
+        "temperature": -8.2,
+        "condition": "맑음",
+        "max": -4.3,
         "min": -9.7,
         "precipitationChance": 0
       }
     },
     "air": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "city": "서울",
-        "pm10": 24.6,
+        "pm10": 10.1,
         "pm10Grade": "좋음",
-        "pm25": 18.2,
-        "pm25Grade": "보통"
+        "pm25": 9.2,
+        "pm25Grade": "좋음"
       }
     },
     "fx": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "baseDate": "2026-12-31",
         "rates": {
@@ -52,7 +52,7 @@
     },
     "indicesUS": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "items": [
           {
@@ -84,7 +84,7 @@
     },
     "indicesKR": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "items": [
           {
@@ -116,52 +116,52 @@
     },
     "newsDomestic": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "items": [
           {
-            "title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hR0JSSU5LV1BZVHJleEY2RW5vOGNmaFNUaXJDVXIwMnNxQnhJNkNQSkFmc2xWakhLeFZzaTFNOTMyeTR4SHFFbU16UkN5d3FneHp4YUxvMWFLQjg?oc=5",
+            "title": "“귀가 자꾸 간질간질”…나도 모르게 귀지 쌓이게 하는 습관 3가지",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qTDRiTTQtbDlEampsaVRZVXhJQ2lpSDBERHZtMWdjZ3BNMWdxLVdwVzl5eFpCVloxYk9sdXJWanFOZw?oc=5",
+            "source": "코메디닷컴",
+            "publishedAt": "2027-01-02T13:02:00.000Z"
+          },
+          {
+            "title": "서울·강원 아파트값 격차 10년 새 2배 이상",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LUwwZS14eVlKbjlnUm1pemJjUXdRUkhuYTBJdXpjYlNhal92c1ZTVGxjUjNsSHZhVXZZSnQtM0E2dXkyNGFxZFJyRDRBSnVER0FHWlZ3eEc0MFVpX2hMNlJDS1p1b0ZpSWV0YU5B?oc=5",
             "source": "KBS 뉴스",
-            "publishedAt": "2027-01-02T02:12:00.000Z"
+            "publishedAt": "2027-01-02T12:57:00.000Z"
           },
           {
-            "title": "'열애설' 박보영·공명, 데이트만 네 차례 포착..BH 측 \"확인 중\" [공식입장]",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNE1yNGpuMVExVU5veXdPM1IwVEtibGZQRXY0TmxUTGFpcEIxY3JUU0FDeEJra3FPNzdnODJIMTRWdWRMSGhYTTFrTDJpYXZ6M0g1S0doSnh6ZnNnVFZIeE13dldLRG5OZ2w0c2VmQnNFT2tyOUJiS2JFWWJLaDhzX281UmJkaHB3R2xyblR6dw?oc=5",
-            "source": "조선일보",
-            "publishedAt": "2027-01-02T02:08:00.000Z"
-          },
-          {
-            "title": "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00RXR3RjRCZVFaTHZBNmgyVHF6eGRDbm5KWnphejA5TDNVOGRRZDJ6cDNnNFdkdDQxRlc5OXF1bzhmbE53Z0k5Z3liZzJNS2dMVWlNZ1JB?oc=5",
-            "source": "지디넷코리아",
-            "publishedAt": "2027-01-02T02:00:12.000Z"
+            "title": "뉴 월드 에테르넘 서버는 모든 플랫폼에서 2027년 1월 31일에 종료됩니다.",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVDdYaUFkcXY4UnFlWjZEUkY4TjN0ZlgwT2FQQlRLeHJRdHZJTWZjM3hVMzZrLXlvNURZQmF6TVFvZnR0bzRxOW1rREtDWU9JeU5Oa3UweWJoOEc0SHV2azUyS2FaMURJZzFfenhrWTI3MVoyaGIwQ2RYUllpbktuVDN6U28xbi0waVRuLVo3dDNvZUwyWm44QURPMERHUXlodmZ5Nk5tZXhHaVRJNnZ2UUFWNWdnSWxmRzdfUG5R?oc=5",
+            "source": "GameGPU",
+            "publishedAt": "2027-01-02T12:52:48.000Z"
           }
         ]
       }
     },
     "newsWorld": {
       "ok": true,
-      "updatedAt": "2027-01-02T02:29:56.171Z",
+      "updatedAt": "2027-01-02T14:23:47.241Z",
       "data": {
         "items": [
           {
-            "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-            "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T23:42:46.000Z"
+            "publishedAt": "2027-01-02T14:05:09.000Z"
           },
           {
-            "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+            "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T22:20:53.000Z"
+            "publishedAt": "2027-01-02T13:42:07.000Z"
           },
           {
-            "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-            "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+            "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+            "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News",
-            "publishedAt": "2027-01-01T21:48:47.000Z"
+            "publishedAt": "2027-01-02T13:33:15.000Z"
           }
         ]
       }
