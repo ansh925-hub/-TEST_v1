@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>피싱토리 와이어프레임 v0.6</title>
+<meta name="claude:search" content="낚시와 어항 게임 피싱토리의 클릭형 와이어프레임. 어항을 돌보고 상점에서 물고기를 사고팔아 보고 번호 설명을 읽는다. 회색 상자로 그린 뼈대 화면이며 보이는 정보와 숨긴 정보 목록도 있다. Clickable game UI wireframe.">
+<meta name="description" content="낚시와 어항 게임 피싱토리의 화면 구성과 이동 흐름을 눌러 보며 확인하는 와이어프레임">
+<style>
+:root{color-scheme:light;--ink:#23272e;--mut:#5b636f;--line:#8a93a0;--soft:#e9ecf0;--mid:#d3d8df;--pap:#fff;--go:#1f5fd0;--warn:#9a4a00;--warnb:#fff0d9}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:var(--ink);font:16px/1.55 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid #ff9d00;outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 56px}
+.wrap>header h1{font-size:22px;margin:0}
+.wrap>header p{margin:2px 0 14px;color:var(--mut);font-size:15px}
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--mid);margin-bottom:16px}
+.tabs button{border:0;background:none;padding:10px 12px;min-height:44px;color:var(--mut);margin-bottom:-2px;border-bottom:3px solid transparent}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+.pick{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.pick select{flex:1 1 130px;min-width:0;font:inherit;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:6px;background:var(--pap);color:inherit}
+.tool{border:1px solid var(--line);background:var(--pap);border-radius:6px;min-height:44px;padding:0 14px}
+.tool[aria-pressed=true]{background:var(--ink);color:#fff}
+.box{position:relative;overflow:hidden;background:var(--pap);border:1px solid var(--ink)}
+.f{position:absolute;left:0;top:0;width:640px;height:360px;transform-origin:0 0;font-size:14px;line-height:1.4;background:var(--pap);user-select:none;-webkit-user-select:none}
+.note h2{font-size:18px;margin:18px 0 2px}.note p{margin:0 0 8px;color:var(--mut)}
+.note ol{list-style:none;padding:0;margin:0}.note li{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--mid)}
+.no{flex:none;width:22px;height:22px;border-radius:50%;background:var(--go);color:#fff;font:700 13px/22px sans-serif;text-align:center}
+.new{font-size:13px;font-weight:400;color:var(--warn);background:var(--warnb);padding:2px 8px;border-radius:4px;margin-left:6px;white-space:nowrap}
+#all section{margin-bottom:26px}#all h2{font-size:18px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.cardlink{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.cardlink>span{display:block;padding-top:5px}.cardlink .f{pointer-events:none}
+.tw{overflow-x:auto;background:var(--pap);border:1px solid var(--mid)}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:9px 12px;border-top:1px solid var(--mid);vertical-align:top;min-width:92px}th{border:0;color:var(--mut);font-weight:400}
+#info h2{font-size:18px;margin:22px 0 6px}#info p{margin:0 0 10px;color:var(--mut)}
+[hidden]{display:none!important}
+.full{position:fixed;inset:0;z-index:9;background:#111;overflow:hidden}
+.full .box{position:absolute;border:0;transform-origin:0 0}
+.full .exit{position:absolute;right:6px;top:6px;z-index:3;border:0;border-radius:22px;width:44px;height:44px;background:#000b;color:#fff;font-size:20px}
+/* 게임 화면 640x360 (게임 기준 320x180의 2배) */
+.f button{border:1.5px solid var(--ink);background:var(--pap);border-radius:4px;min-height:44px;min-width:44px;padding:4px 10px;font-size:14px;line-height:1.25;position:relative}
+.f .go{background:var(--go);border-color:var(--go);color:#fff}
+.f .on{background:var(--ink);color:#fff}
+.f h3{margin:0;font-size:18px}.f h4{margin:10px 0 4px;font-size:14px}.f p{margin:0 0 6px}
+.f small{font-size:13px;color:var(--mut);display:block}.f .go small,.f .on small{color:inherit}
+.main{position:absolute;inset:0;overflow:hidden}
+.sky{position:absolute;left:0;right:0;top:0;height:74px;border-width:0 0 2px;border-bottom:2px solid var(--ink)}
+.scene{background:repeating-linear-gradient(135deg,#f3f4f6 0 14px,#eceef1 14px 28px)}
+.hud{position:absolute;z-index:1;left:10px;right:10px;top:8px;display:flex;justify-content:space-between;gap:6px}
+.row{display:flex;gap:6px;align-items:center}
+.gold{border:1.5px solid var(--ink);background:var(--soft);border-radius:4px;height:44px;padding:0 10px;display:flex;align-items:center}
+.ph{border:1.5px dashed var(--line);background:linear-gradient(to top right,transparent 49.3%,var(--mid) 49.3% 50.7%,transparent 50.7%),linear-gradient(to bottom right,transparent 49.3%,var(--mid) 49.3% 50.7%,transparent 50.7%),var(--pap);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--ink)}
+.ph b{background:var(--pap);padding:0 4px;font-weight:400}
+.f .fishb{position:absolute;padding:0;width:66px;height:44px;border:1.5px dashed var(--ink)}
+.f .bad{border:2px solid var(--warn)}
+.bub{position:absolute;right:-8px;top:-10px;width:20px;height:20px;border-radius:50%;background:var(--warn);color:#fff;font:700 14px/20px sans-serif}
+.todo{position:absolute;left:10px;bottom:10px;width:262px;background:var(--pap);border:1.5px solid var(--ink);border-radius:4px;padding:8px 10px}
+.todo .row{margin-top:6px}
+.shopb{position:absolute!important;right:10px;top:88px;width:62px;height:56px}
+.act{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}.act button{width:62px;height:56px;padding:2px}
+.sheet{position:absolute;right:0;top:0;bottom:0;width:300px;background:var(--pap);border-left:1.5px solid var(--ink);display:flex;flex-direction:column;z-index:2}
+.sheet>header{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 12px;border-bottom:1.5px solid var(--mid)}.sheet h3{flex:1}
+.in{flex:1;overflow:auto;padding:8px 12px;touch-action:pan-y}
+.sheet>footer{display:flex;gap:6px;padding:8px 12px;border-top:1.5px solid var(--mid)}.sheet>footer button{flex:1}
+.why{background:var(--warnb);border-left:4px solid var(--warn);padding:7px 9px;margin-bottom:8px}.why button{margin-top:6px}
+.f .li{display:flex;width:100%;align-items:center;gap:8px;text-align:left;margin-bottom:6px}.li>span{flex:1}
+.tag{flex:none!important;font-size:13px;border:1px solid var(--line);border-radius:3px;padding:1px 5px}.tag.w{color:var(--warn);border-color:var(--warn)}
+.kv{display:flex;gap:10px;padding:3px 0;border-top:1px solid var(--soft)}.kv span{color:var(--mut);flex:none;width:84px}
+.bar{height:12px;border:1.5px solid var(--ink);flex:1;background:var(--pap)}.bar i{display:block;height:100%;background:var(--line)}
+.meter{display:flex;align-items:center;gap:8px;margin:5px 0}.meter>span:first-child{width:52px}
+.f summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline}
+.page{padding:60px 12px 12px;height:100%;overflow:auto}
+.page>.hud{align-items:center}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.cards button{padding:6px 4px;min-height:98px}.cards .ph{height:42px;margin:0 6px 4px}
+.mid{position:absolute;left:0;right:0;bottom:14px;text-align:center}.mid p{display:inline-block;background:var(--pap);border:1.5px solid var(--ink);border-radius:4px;padding:5px 14px;margin-bottom:8px;font-size:16px}
+.mid .go{min-width:190px;height:54px;font-size:17px}
+.bob{position:absolute;left:380px;width:70px;height:36px}
+.f:has(.page) .toast{top:auto;bottom:14px}.toast button{min-height:44px;background:none;color:#fff;border-color:#fff;margin-left:10px}
+.toast{position:absolute;z-index:4;left:50%;top:60px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:4px;padding:8px 14px;white-space:nowrap}
+.showno [data-n]::after{content:attr(data-n);position:absolute;z-index:3;left:-7px;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--go);color:#fff;font:700 12px/20px sans-serif;text-align:center;box-shadow:0 0 0 2px #fff}
+.showno [data-n]:not(button):not(.todo):not(.hud):not(.sky):not(.abs):not(.bobx){position:relative}
+.showno .sky::after{left:300px!important;top:3px!important}.showno .in [data-n]::after{left:-12px;top:0;width:18px;height:18px;line-height:18px}
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <header>
+    <h1>피싱토리 와이어프레임 v0.6</h1>
+    <p>1차는 어항과 상점이에요. 돈은 무한이고 실제로 사고팔 수 있어요. 새로고침하면 처음으로 돌아가요. 그림, 색, 숫자는 임시예요.</p>
+  </header>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-tab="play">눌러보기</button>
+    <button role="tab" data-tab="all">전체 화면</button>
+    <button role="tab" data-tab="info">정보 목록</button>
+  </div>
+  <div id="play">
+    <div class="pick">
+      <select id="sel" aria-label="화면 고르기"></select>
+      <button class="tool" id="nob" aria-pressed="true">번호</button>
+      <button class="tool" id="big">크게 보기</button>
+    </div>
+    <div id="slot"><div class="box" id="box"></div></div>
+    <div class="note" id="note"></div>
+  </div>
+  <div id="all" hidden></div>
+  <div id="info" hidden></div>
+</div>
+<div class="full" id="full" hidden><button class="exit" id="exit" aria-label="크게 보기 닫기">✕</button></div>
+<script type="application/json" id="data">{"db":{"player":{"day":12,"energyMax":50,"gold":320,"goldInfinite":true,"food":8,"plant":2},"tanks":[{"id":"t1","name":"어항 1","vol":60,"temp":26,"flow":"약","light":"밝게","no3":32,"ph":7,"fish":["guppy","guppy","guppy","platy","platy","platy","betta"]},{"id":"t2","name":"어항 2","vol":20,"temp":26,"flow":"약","light":"은은하게","no3":5,"ph":7,"fish":[]}],"fish":[{"id":"betta","name":"베타","one":"혼자 있는 걸 좋아하는 멋쟁이","min":1,"count":"1마리","mate":"혼자","vol":20,"temp":[24,28],"price":120,"full":60,"days":4,"sci":"Betta splendens","size":"약 6~7cm","home":"태국","eat":"작은 벌레, 전용 사료","ph":"6.0~7.5"},{"id":"guppy","name":"구피","one":"꼬리가 화려한 수다쟁이","min":3,"count":"3마리 이상","mate":"플래티","vol":40,"temp":[22,28],"price":30,"full":70,"days":9,"sci":"Poecilia reticulata","size":"약 3~6cm","home":"남아메리카 북부","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"platy","name":"플래티","one":"누구와도 잘 지내는 순둥이","min":3,"count":"3마리 이상","mate":"구피","vol":40,"temp":[20,28],"price":35,"full":70,"days":7,"sci":"Xiphophorus maculatus","size":"약 4~6cm","home":"중앙아메리카","eat":"무엇이든 잘 먹음","ph":"7.0~8.0"},{"id":"danio","name":"제브라다니오","one":"쉬지 않고 달리는 줄무늬","min":6,"count":"6마리 이상","mate":"빠르게 헤엄치는 친구","vol":40,"temp":[18,24],"price":20,"full":60,"days":0,"sci":"Danio rerio","size":"약 4~5cm","home":"남아시아","eat":"작은 벌레, 사료","ph":"6.5~7.5"}]},"fields":[{"key":"player.day","name":"며칠째","where":"공통 상단","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"player.energy","name":"체력","where":"공통 상단, 하루","show":false,"hiddenOn":"2026-12-27","reason":"낚시할 때만 쓰여서 낚시와 함께 보류","suggest":""},{"key":"player.gold","name":"골드","where":"상점","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.vol","name":"어항 물의 양","where":"물 돌보기, 어항 고르기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.temp","name":"어항 온도","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.flow","name":"물살","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.light","name":"조명","where":"물 돌보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"tanks.no3","name":"질산염 수치","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"'물이 더러워졌어요' 문장이 같은 뜻을 이미 알려 줌"},{"key":"tanks.ph","name":"어항 pH","where":"물 돌보기 > 자세한 수치","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"},{"key":"fish.one","name":"한 줄 소개","where":"물고기 정보, 가방","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.count","name":"몇 마리가 좋은지","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.mate","name":"누구와 어울리는지","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.vol","name":"필요한 물의 양","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.temp","name":"좋아하는 온도","where":"물고기 정보","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.place","name":"만나는 장소","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.when","name":"만나는 시간","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.rare","name":"희귀도","where":"물고기 정보","show":false,"hiddenOn":"2026-12-27","reason":"낚시를 나중으로 미룸","suggest":""},{"key":"fish.price","name":"상점 가격","where":"물고기 정보, 상점","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.full","name":"배부름","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.days","name":"함께한 날","where":"물고기 상태","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.sci","name":"학명","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.size","name":"실제 크기","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":""},{"key":"fish.home","name":"고향","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 진행에 영향이 없음"},{"key":"fish.eat","name":"실제 먹이","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"게임 먹이는 한 종류라 헷갈릴 수 있음"},{"key":"fish.ph","name":"맞는 pH","where":"물고기 정보 > 더 알아보기","show":true,"hiddenOn":"","reason":"","suggest":"플레이어가 바꿀 수 있는 행동이 없음"}]}</script>
+<script>
+'use strict';
+const { db, fields } = JSON.parse(document.getElementById('data').textContent);
+const $ = (s, r = document) => r.querySelector(s);
+const P = db.player, T = db.tanks, bag = ['danio'];
+let ti = 0; // 지금 보는 어항
+T.forEach((t, i) => { t.dirty = i === 0; });
+const F = Object.fromEntries(db.fish.map((f) => [f.id, f]));
+// 숨긴 정보면 빈칸을 돌려준다. 화면은 반드시 이 함수를 거쳐 정보를 보여 준다.
+const shown = (key) => fields.find((f) => f.key === key).show;
+const V = (key, html) => (shown(key) ? html() : '');
+const B = (label, go, cls = '', n = '', aria = '') =>
+  `<button data-go="${go}" class="${cls}"${n ? ` data-n="${n}"` : ''}${aria ? ` aria-label="${aria}"` : ''}>${label}</button>`;
+const ph = (t, style = '') => `<div class="ph" style="${style}"><b>${t}</b></div>`;
+const kv = (key, name, val) => V(key, () => `<div class="kv"><span>${name}</span><div>${val()}</div></div>`);
+const bar = (name, pct, txt) => `<div class="meter"><span>${name}</span><div class="bar"><i style="width:${pct}%"></i></div><span>${txt}</span></div>`;
+
+/* 어항과 물고기가 맞는지 판정 */
+function fit(id, t, inside) {
+  const f = F[id], out = [], others = [...t.fish];
+  if (inside) others.splice(others.indexOf(id), 1);
+  const same = others.filter((x) => x === id).length + 1;
+  if (shown('fish.temp') && shown('tanks.temp')) {
+    if (t.temp > f.temp[1]) out.push('물이 조금 더워요');
+    if (t.temp < f.temp[0]) out.push('물이 조금 추워요');
+  }
+  if (id === 'betta' ? others.length : others.includes('betta')) out.push(id === 'betta' ? '혼자 있는 게 편해요' : '베타와 함께 있어요');
+  if (same < f.min) out.push(`친구가 ${f.min - same}마리 더 필요해요`);
+  if (t.vol < f.vol) out.push('공간이 좁아요');
+  return out;
+}
+const fitRow = (id, t, go) => {
+  const o = fit(id, t, t.fish.includes(id));
+  const body = `<span><b>${t.name}</b><small>${o.join(', ') || '모두 잘 맞아요'}</small></span><span class="tag ${o.length ? 'w' : ''}">${o.length ? '아쉬워요' : '좋아요'}</span>`;
+  return go ? `<button class="li" data-go="${go}">${body}</button>` : `<div class="li" style="padding:4px 0">${body}</div>`;
+};
+
+/* 공통 조각 */
+const sky = (n) => ph('창밖 경치 (배경 그림)', '').replace('class="ph"', 'class="ph sky"').replace('<div', n ? `<div data-n="${n}"` : '<div');
+const back = B('← 어항으로', 'tank');
+const stat = (n) => B([V('player.day', () => `${P.day}일차`), V('player.energy', () => `체력 ${P.energy}`)].filter(Boolean).join(' · ') || '하루', 'day', '', n);
+const gold = (n) => V('player.gold', () => `<div class="gold"${n ? ` data-n="${n}"` : ''} aria-label="골드 무한">${P.goldInfinite ? '∞' : P.gold} G</div>`);
+const sheet = (title, body, foot = '', back = '') =>
+  `<div class="sheet"><header>${back ? B('←', back, '', '', '뒤로') : ''}<h3>${title}</h3>${B('✕', 'close', '', '', '닫기')}</header><div class="in">${body}</div>${foot ? `<footer>${foot}</footer>` : ''}</div>`;
+const spots = [[40, 92], [372, 92], [480, 130], [40, 156], [128, 186], [372, 164], [190, 110], [290, 130], [460, 190], [290, 200], [120, 124], [400, 214]];
+/* 지금 돌볼 일. 베타 때문에 불편한 친구들은 베타 한 건으로 묶는다 */
+function todos(t) {
+  const out = [...new Set(t.fish)].flatMap((id) => {
+    const o = fit(id, t, true).filter((x) => x !== '베타와 함께 있어요');
+    return o.length ? [{ id, text: `${F[id].name}: ${o[0]}`, label: '옮기기', go: 'move:' + id }] : [];
+  });
+  if (t.dirty) out.push({ text: '물이 조금 더러워졌어요', label: '물 돌보기', go: 'water' });
+  return out;
+}
+const tabs = (n) => T.map((t, i) => B(t.name + (todos(t).length ? ` · 할 일 ${todos(t).length}` : ''), i ? 'tank2' : 'tank', i === ti ? 'on' : '', i ? '' : n)).join('');
+const home = () => (ti ? 'tank2' : 'tank');
+function tankBase(n = {}, over = '') {
+  const t = T[ti], td = todos(t), bad = td.map((x) => x.id);
+  const fish = t.fish.slice(0, spots.length).map((id, i) => `<button class="fishb ph ${bad.includes(id) ? 'bad' : ''}" data-go="fish:${id}" ${n.fish && id === 'betta' ? `data-n="${n.fish}"` : ''} style="left:${spots[i][0]}px;top:${spots[i][1]}px"><b>${F[id].name.replace('제브라', '')}</b>${bad.includes(id) ? '<i class="bub">!</i>' : ''}</button>`).join('');
+  return `<div class="main scene">${sky(n.sky)}${fish}<div class="hud"><div class="row">${tabs(n.tabs)}</div>${over ? '' : `<div class="row">${B('감상', 'view', '', n.view)}${stat(n.stat)}</div>`}</div>${over || B('상점', 'shop', 'shopb', n.shop) + care(td, n.todo) + actions(n.act)}</div>`;
+}
+const care = (td, n) => {
+  const no = n ? ` data-n="${n}"` : '';
+  if (td[0]) return `<div class="todo"${no}><b>${td[0].text}</b><div class="row">${B(td[0].label, td[0].go, 'go')}${td[1] ? B(`${td.length - 1}건 더`, 'todo') : ''}</div></div>`;
+  if (T[ti].fish.length) return `<div class="todo"${no}><b>모두 편안하게 지내요</b></div>`;
+  return `<div class="todo"${no}><b>아직 비어 있어요</b><small>어울리는 물고기를 데려오세요.</small><div class="row">${bag.length ? B('가방에서 넣기', 'bag', 'go') : B('상점에서 사기', 'shop', 'go')}</div></div>`;
+};
+const actions = (n) => `<div class="act">${B(`먹이<small>${P.food}개</small>`, 'do:feed', '', n)}${B('물', 'water')}${B('꾸미기', 'deco')}${B(`가방<small>${bag.length}마리</small>`, 'bag')}</div>`;
+const lake = (body, on = true) => `<div class="main scene">${ph('호수 배경', 'position:absolute;left:0;right:0;top:120px;bottom:0;border-width:1.5px 0 0;align-items:flex-start')}<div class="hud"><div class="row">${back}<h3 class="gold">오두막 앞 호수</h3></div>${on ? stat() : ''}</div>${body}</div>`;
+const shopTop = (on) => `<div class="hud"><div class="row">${B('← 어항으로', home())}${B('사기', 'shop', on === 0 ? 'on' : '', 1)}${B('팔기', 'sell', on === 1 ? 'on' : '')}</div><div class="row">${B(`가방 ${bag.length}마리`, 'bag', '', on === 0 ? 4 : '')}${gold(on === 0 ? 2 : '')}</div></div>`;
+const good = (id) => { const t = T.find((x) => !fit(id, x).length); return t ? `${t.name}에 잘 맞아요` : '맞는 어항이 없어요'; };
+const buyPrice = (id) => V('fish.price', () => `${F[id].price} G`), sellPrice = (id) => V('fish.price', () => `${F[id].price / 2} G`);
+
+/* 화면 목록: id, 묶음, 이름, 하는 일, 번호 설명, 그리기 */
+const S = [
+  ['start', '시작', '첫 화면', '바로 이어서 하게 해요.', ['저장된 게임이 있으면 이어하기를 가장 크게', '새로 시작은 기존 저장이 있을 때 한 번 더 물어보기', '설정은 게임 안에서도 하루 화면으로 들어갈 수 있음'], () =>
+    `<div class="main scene">${ph('제목 그림', 'position:absolute;left:170px;top:36px;width:300px;height:120px')}<div style="position:absolute;left:220px;top:180px;width:200px;display:grid;gap:8px">${B('이어하기', 'tank', 'go', 1)}${B('새로 시작', 'say:지금 저장된 게임이 지워져요', '', 2)}${B('설정', 'settings', '', 3)}</div></div>`, 1],
+  ['tank', '어항', '어항 (메인)', '물고기를 보고, 지금 할 일 하나를 바로 처리해요.', ['경치는 어항 뒤 배경 그림 한 장. 낮, 노을, 밤으로 바꿀 수 있음', '어항 바꾸기. 할 일이 있으면 숫자로 표시', '누르면 버튼을 숨기고 경치와 어항만 보기', '날짜. 누르면 하루 마치기', '상점은 돌보기 버튼과 떨어뜨려 따로 두기', '문제가 있는 물고기만 느낌표', '가장 급한 할 일 하나와 해결 버튼', '자주 쓰는 돌보기 버튼 4개'], () => { ti = 0; return tankBase({ sky: 1, tabs: 2, view: 3, stat: 4, shop: 5, fish: 6, todo: 7, act: 8 }); }],
+  ['tank2', '어항', '빈 어항', '물고기가 없을 때 다음 행동을 알려 줘요.', ['가방에 물고기가 있으면 넣기, 없으면 상점으로 안내'], () => { ti = 1; return tankBase({ todo: 1 }); }],
+  ['todo', '어항', '할 일 목록', '남은 할 일을 급한 순서로 보여 줘요.', ['할 일마다 해결 버튼이 하나씩'], () =>
+    tankBase({}, sheet(`할 일 ${todos(T[ti]).length}건`, todos(T[ti]).map((x, i) => `<div class="why"${i ? '' : ' data-n="1"'}><b>${x.text}</b><br>${B(x.label, x.go, 'go')}</div>`).join('') || '<p data-n="1" style="padding-left:9px">지금은 할 일이 없어요.</p>'))],
+  ['fish', '어항', '물고기 상태', '이 물고기가 왜 불편한지와 해결 방법을 보여 줘요.', ['불편한 이유와 해결 버튼이 맨 위', '상태는 막대로만', '자세한 정보는 따로 보기'], (id = 'betta') => {
+    const f = F[id], o = T[ti].fish.includes(id) ? fit(id, T[ti], true) : [];
+    return tankBase({}, sheet(f.name, `<div ${o.length ? 'class="why"' : ''} data-n="1"><b>${o.join('<br>') || '잘 지내고 있어요'}</b>${o.length ? '<br>' + B('옮기기', 'move:' + id, 'go') : ''}</div><div data-n="2" style="padding-left:9px">${V('fish.full', () => bar('배부름', f.full, f.full + '%'))}</div>${V('fish.days', () => `<small>함께한 지 ${f.days}일</small>`)}`, B('정보 보기', 'card:' + id, '', 3) + B('어항 옮기기', 'move:' + id)));
+  }],
+  ['move', '어항', '어항 고르기', '넣기 전에 어울리는지 미리 알려 줘요.', ['어항마다 맞는지와 이유를 함께 표시', '안 맞아도 막지 않고 넣을 수 있음'], (id = 'betta', from = 'tank') =>
+    tankBase({}, sheet(`${F[id].name}, 어디로?`, `<div data-n="1">${T.map((t, i) => (from === 'bag' || i !== ti ? fitRow(id, t, `do:put:${id}:${from}:${i}`) : '')).join('')}${from === 'bag' ? '' : B('가방에 넣기', `do:put:${id}:tank:bag`, 'li')}</div><small data-n="2" style="padding-left:9px">맞지 않아도 넣을 수 있어요. 나중에 다시 옮기면 돼요.</small>`, '', from === 'bag' ? 'bag' : 'fish:' + id))],
+  ['water', '어항', '물 돌보기', '물 갈기를 두 번 안에 끝내요.', ['물 상태와 물 갈기를 맨 위에', '온도는 버튼으로 1도씩', '전문 수치는 접어 두기'], () => {
+    const t = T[ti], deep = kv('tanks.no3', '질산염', () => t.no3 + ' mg/L') + kv('tanks.ph', 'pH', () => t.ph) + kv('tanks.vol', '물의 양', () => t.vol + ' L');
+    return tankBase({}, sheet('물 돌보기', `<div class="${t.dirty ? 'why' : ''}" data-n="1" style="margin-bottom:8px;padding-left:9px"><b>${t.dirty ? '물이 조금 더러워졌어요' : '물이 깨끗해요'}</b><br>${B('물 갈기', 'do:clean', t.dirty ? 'go' : '')}</div>${V('tanks.temp', () => `<h4>온도</h4><div class="row" data-n="2">${B('−', 'do:temp:-1', '', '', '온도 내리기')}<b style="padding:0 12px">${t.temp}°C</b>${B('+', 'do:temp:1', '', '', '온도 올리기')}</div>`)}${V('tanks.flow', () => `<h4>물살</h4><div class="row">${['약', '중', '강'].map((x) => B(x, 'do:set:flow:' + x, x === t.flow ? 'on' : '')).join('')}</div>`)}${V('tanks.light', () => `<h4>조명</h4><div class="row">${['밝게', '은은하게', '끄기'].map((x) => B(x, 'do:set:light:' + x, x === t.light ? 'on' : '')).join('')}</div>`)}${deep ? `<details data-n="3"><summary>자세한 수치</summary>${deep}</details>` : ''}`));
+  }],
+  ['deco', '어항', '꾸미기', '수초를 끌어서 옮겨요.', ['꾸미는 동안에는 다른 버튼을 모두 숨김', '취소와 저장은 양 끝에 떨어뜨려 실수 방지'], () =>
+    `<div class="main scene">${ph('수초', 'position:absolute;left:90px;top:190px;width:80px;height:140px')}${ph('수초', 'position:absolute;left:420px;top:210px;width:80px;height:120px')}<div class="hud"><div class="row">${B('취소', 'tank')}${B(`수초 놓기 · ${P.plant}개`, 'say:수초를 놓았어요', '', 1)}${B('하나 빼기', 'say:수초를 뺐어요')}</div>${B('저장', 'tank', 'go', 2)}</div></div>`],
+  ['bag', '어항', '가방', '산 물고기를 어항에 넣어요.', ['누르면 어항 고르기로 바로 이동', '비었을 때도 상점으로 갈 수 있음'], () =>
+    tankBase({}, sheet(`가방 ${bag.length}마리`, bag.map((id, i) => `<button class="li" data-go="move:${id}:bag"${i ? '' : ' data-n="1"'}>${ph('그림', 'width:54px;height:36px')}<span><b>${F[id].name}</b>${V('fish.one', () => `<small>${F[id].one}</small>`)}</span></button>`).join('') || '<p data-n="1" style="padding-left:9px">비어 있어요. 상점에서 물고기를 살 수 있어요.</p>', B('상점 가기', 'shop', '', 2)))],
+  ['shop', '상점', '상점: 사기', '어항에 맞는 물고기를 골라 바로 사요.', ['사기와 팔기를 나눔', '돈은 1차에서 무한', '누르면 바로 사고 5초 동안 되돌리기. 맞는 어항도 미리 알려 줌', '산 물고기는 가방으로. 여기서 바로 어항에 넣으러 감'], () =>
+    `<div class="main"><div class="page">${shopTop(0)}<div class="cards">${db.fish.map((f, i) => B(`${ph('그림')}${f.name}<small>${good(f.id)}</small>${buyPrice(f.id)}`, 'do:buy:' + f.id, '', i ? '' : 3)).join('')}${B(`${ph('그림')}먹이<small>${P.food}개 있어요</small>10 G`, 'do:buy:food')}${B(`${ph('그림')}수초<small>${P.plant}개 있어요</small>40 G`, 'do:buy:plant')}</div></div></div>`],
+  ['sell', '상점', '상점: 팔기', '가방에 있는 물고기만 팔아요.', ['사기와 팔기를 나눔', '바로 팔리고 5초 동안 되돌리기. 어항 속 물고기는 가방으로 옮긴 뒤 팔아서 실수를 막음'], () =>
+    `<div class="main"><div class="page">${shopTop(1)}${bag.length ? `<div class="cards">${bag.map((id, i) => B(`${ph('그림')}${F[id].name}<br>${sellPrice(id)}`, 'do:sell:' + i, '', i ? '' : 2)).join('')}</div>` : '<p data-n="2" style="padding:10px 14px">가방이 비어 있어요. 어항의 물고기를 눌러 가방에 넣으면 여기서 팔 수 있어요.</p>'}</div></div>`],
+  ['lake', '나중에',  '낚시: 던지기 전', '버튼 하나로 낚시를 시작해요.', ['엄지가 닿는 아래쪽에 큰 버튼 하나', '쓰는 체력을 버튼 안에 표시'], () =>
+    lake(`<div class="mid"><p data-n="1">찌를 던져 보세요</p><br>${B('던지기 · 체력 5', 'wait', 'go', 2)}</div>`)],
+  ['wait', '나중에',  '낚시: 기다리는 중', '찌만 보게 해요.', ['찌가 화면 가운데', '기다리는 동안 버튼은 눌리지 않는 모양'], () =>
+    lake(`${ph('찌', 'position:absolute;left:290px;top:170px;width:60px;height:36px').replace('<div', '<div data-n="1"').replace('class="ph"', 'class="ph bobx"')}<div class="mid"><p>찌를 지켜보세요</p><br>${B('기다리는 중', 'say:찌가 잠길 때까지 기다려요', '', 2)}</div>`, false)],
+  ['bite', '나중에',  '낚시: 입질', '지금 눌러야 한다는 걸 바로 알게 해요.', ['느낌표와 문구, 버튼이 동시에 바뀜', '소리를 꺼도 알 수 있게 진동도 함께 (제안)'], () =>
+    lake(`<div style="position:absolute;left:313px;top:170px;font-size:48px;font-weight:700;line-height:1">!</div><div class="mid"><p data-n="1"><b>지금이에요!</b></p><br>${B('당기기', 'catch', 'go', 2)}</div>`, false)],
+  ['miss', '나중에',  '낚시: 놓침', '부담 없이 다시 하게 해요.', ['실망시키지 않는 짧은 말과 다시 던지기'], () =>
+    lake(`<div class="mid"><p>아쉽게 놓쳤어요</p><br>${B('다시 던지기 · 체력 5', 'wait', 'go', 1)}</div>`)],
+  ['catch', '나중에',  '낚시: 잡았어요', '잡은 기쁨을 먼저 보여 주고 다음 행동을 골라요.', ['물고기 그림을 크게', '어항마다 맞는지 바로 표시', '계속 낚시하려면 가방에 담기'], () =>
+    lake(sheet('잡았어요!', `<div data-n="1">${ph(F.danio.name, 'height:76px;margin-bottom:6px')}</div>${V('fish.one', () => `<p>${F.danio.one}</p>`)}<div data-n="2">${T.map((t) => fitRow('danio', t, `say:${t.name}에 넣었어요>${t === T[0] ? 'tank' : 'tank2'}`)).join('')}</div>`, B('가방에 담고 계속', 'lake', 'go', 3)), false)],
+  ['book', '나중에', '도감 목록', '모은 물고기와 빈칸을 보여 줘요.', ['몇 종을 찾았는지', '못 만난 물고기는 물음표로'], () =>
+    `<div class="main"><div class="page"><div class="hud"><div class="row">${back}<h3>물고기 도감</h3></div><div class="gold" data-n="1">8종 중 4종 발견</div></div><div class="cards">${db.fish.map((f) => B(ph('그림') + f.name, 'card:' + f.id)).join('')}${[0, 1, 2, 3].map((i) => B('<b style="font-size:26px">?</b><small>아직 못 만났어요</small>', 'say:아직 만나지 못한 물고기예요', '', i ? '' : 2)).join('')}</div></div></div>`],
+  ['card', '어항', '물고기 정보', '키우는 데 필요한 정보를 먼저 보여 줘요.', ['한 줄 소개', '함께 살려면 필요한 것', '내 어항과 맞는지', '게임에 영향이 없는 정보는 접어 두기'], (id = 'danio') => {
+    const f = F[id];
+    const deep = kv('fish.sci', '학명', () => `<em>${f.sci}</em>`) + kv('fish.size', '크기', () => f.size) + kv('fish.home', '고향', () => f.home) + kv('fish.eat', '먹이', () => f.eat) + kv('fish.ph', 'pH', () => f.ph);
+    const meet = kv('fish.place', '장소', () => f.place) + kv('fish.when', '시간', () => f.when) + kv('fish.rare', '희귀도', () => f.rare);
+    const live = kv('fish.count', '몇 마리', () => f.count) + kv('fish.mate', '누구와', () => f.mate) + kv('fish.vol', '공간', () => f.vol + ' L 이상') + kv('fish.temp', '온도', () => f.temp.join('~') + '°C');
+    return tankBase({}, sheet(f.name, `${V('fish.one', () => `<p data-n="1" style="padding-left:9px">${f.one}</p>`)}${live ? `<div data-n="2"><h4 style="padding-left:9px">함께 살려면</h4>${live}</div>` : ''}<div data-n="3"><h4 style="padding-left:9px">내 어항과 맞을까요?</h4>${T.map((t) => fitRow(id, t)).join('')}</div>${kv('fish.price', '상점 가격', () => f.price + ' G')}${meet ? `<h4>만나려면</h4>${meet}` : ''}${deep ? `<details data-n="4"><summary style="padding-left:9px">더 알아보기</summary>${deep}</details>` : ''}`, '', 'fish:' + id));
+  }],
+  ['day', '하루와 설정', '하루 마치기', '자면 무엇이 바뀌는지 알고 결정해요.', ['자고 나면 생기는 일', '되돌릴 수 없어서 버튼은 하나만 크게'], () =>
+    tankBase({}, sheet(V('player.day', () => P.day + '일차') || '하루', `${V('player.energy', () => bar('체력', P.energy / P.energyMax * 100, `${P.energy}/${P.energyMax}`))}<p data-n="1" style="padding-left:9px">하루가 지나면 물고기는 배가 고파지고 물도 조금 더러워져요.</p>${B('설정', 'settings')}`, B('자고 다음 날로', 'do:sleep', 'go', 2)))],
+  ['settings', '하루와 설정', '설정', '꼭 필요한 것만 둬요.', ['소리와 진동을 따로 끄기', '저장은 자동, 마지막 저장 시간만 표시'], () =>
+    `<div class="main scene">${sheet('설정', `<div data-n="1">${['배경 음악', '효과음', '진동'].map((x) => `<div class="li"><span style="padding-left:9px">${x}</span>${B('켜짐', `say:${x} 설정을 바꿨어요`, 'on')}</div>`).join('')}</div><p data-n="2" style="padding:8px 0 0 9px">자동 저장 · 방금 전</p>`, B('첫 화면으로', 'start'))}</div>`, 1],
+  ['view', '어항', '감상하기', '버튼을 모두 숨기고 경치와 어항만 봐요.', ['경치를 크게. 멀리서 본 그림 한 장으로 시작', '어항은 그대로 움직임', '화면 아무 곳이나 누르면 돌아가기'], () =>
+    `<div class="main scene">${ph('창밖 경치 (배경 그림)', 'position:absolute;left:40px;top:20px;width:560px;height:170px').replace('<div', '<div data-n="1"').replace('class="ph"', 'class="ph abs"')}${ph('어항과 물고기', 'position:absolute;left:130px;top:160px;width:380px;height:150px;border:2px solid var(--ink)').replace('<div', '<div data-n="2"').replace('class="ph"', 'class="ph abs"')}<button data-go="${home()}" data-n="3" aria-label="어항으로 돌아가기" style="position:absolute;left:220px;bottom:3px;width:200px;border:0;background:none">아무 곳이나 누르면 돌아가요</button></div>`, 1],
+];
+const order = ['시작', '어항', '상점', '하루와 설정', '나중에'];
+S.sort((a, b) => order.indexOf(a[1]) - order.indexOf(b[1]));
+const by = Object.fromEntries(S.map((s) => [s[0], s]));
+const num = (s) => String(S.indexOf(s) + 1).padStart(2, '0');
+
+let cur = 'tank', prev = 'tank', timer, tt, no = true, bigOn = false;
+const box = $('#box');
+const draw = (key) => { const [id, ...a] = key.split(':'); return `<div class="f">${by[id][5](...a)}</div>`; };
+const scale = (el, w) => { const k = w / 640; el.style.height = 360 * k + 'px'; el.firstElementChild.style.transform = `scale(${k})`; };
+
+/* 사고팔기와 돌보기: 상태를 바꾸는 동작 */
+const save = () => JSON.stringify([bag, T.map((t) => ({ ...t })), P]);
+const load = (j) => { const [b, t, p] = JSON.parse(j); bag.splice(0, bag.length, ...b); t.forEach((x, i) => Object.assign(T[i], x)); Object.assign(P, p); };
+const DO = {
+  buy(k) { if (k === 'food') P.food++; else if (k === 'plant') P.plant++; else bag.push(k); show(); return k === 'food' ? '먹이를 샀어요' : k === 'plant' ? '수초를 샀어요' : `${F[k].name}, 가방에 넣었어요`; },
+  sell(i) { const [k] = bag.splice(i, 1); show(); return `${F[k].name}, ${sellPrice(k) || '상점'}에 팔았어요`; },
+  put(id, from, to) {
+    const src = from === 'bag' ? bag : T[ti].fish, i = src.indexOf(id); if (i < 0) return '';
+    src.splice(i, 1); if (to === 'bag') bag.push(id); else { T[to].fish.push(id); ti = +to; }
+    go(home()); return `${F[id].name}, ${to === 'bag' ? '가방' : T[to].name}에 넣었어요`;
+  },
+  feed() { if (!T[ti].fish.length) return ['이 어항에는 물고기가 없어요']; if (!P.food) return ['먹이가 없어요. 상점에서 살 수 있어요']; P.food--; show(); return '모두에게 먹이를 줬어요'; },
+  clean() { T[ti].dirty = false; show(); return '물이 깨끗해졌어요'; },
+  temp(d) { T[ti].temp = Math.max(18, Math.min(30, T[ti].temp + +d)); show(); return ''; },
+  set(k, v) { T[ti][k] = v; show(); return ''; },
+  sleep() { P.day++; T.forEach((t) => { if (t.fish.length) t.dirty = true; }); go(home()); return ['다음 날 아침이에요']; },
+};
+function toast(msg, undo) {
+  clearTimeout(tt); $('.toast', box)?.remove();
+  const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = msg;
+  if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.onclick = () => { load(undo[0]); ti = undo[1]; go(undo[2]); }; d.append(b); }
+  box.firstElementChild.append(d); tt = setTimeout(() => d.remove(), undo ? 5000 : 1800);
+}
+function go(key) {
+  if (!key) return;
+  if (key.startsWith('do:')) {
+    const [, f, ...a] = key.split(':'), before = [save(), ti, cur], m = DO[f](...a);
+    if (Array.isArray(m)) toast(m[0]); else if (m) toast(m, before);
+    return;
+  }
+  if (key.startsWith('say:')) {
+    const [msg, next] = key.slice(4).split('>'); if (next) go(next); toast(msg); return;
+  }
+  if (key === 'close') key = prev === 'tank' ? home() : prev;
+  const id = key.split(':')[0]; if (!by[id]) return;
+  clearTimeout(timer);
+  if (['start', 'tank', 'tank2', 'lake', 'shop', 'sell', 'book'].includes(id)) prev = id;
+  else if (id === 'catch') prev = 'lake'; else if (id !== 'settings') prev = 'tank';
+  cur = key; show();
+  try { history.replaceState(null, '', '#' + key); } catch { /* 주소를 바꿀 수 없는 미리보기 */ }
+  if (id === 'wait') timer = setTimeout(() => { go('bite'); timer = setTimeout(() => go('miss'), 3000); }, 2000);
+}
+function show() {
+  const s = by[cur.split(':')[0]];
+  box.innerHTML = draw(cur); box.classList.toggle('showno', no && !bigOn); $('#sel').value = s[0]; size();
+  $('#note').innerHTML = `<h2>${num(s)}. ${s[2]}${s[6] ? '<span class="new">새로 제안</span>' : ''}</h2><p>${s[3]}</p><ol>${s[4].map((t, i) => `<li><span class="no">${i + 1}</span><span>${t}</span></li>`).join('')}</ol>`;
+}
+function size() {
+  if (!bigOn) { box.style.cssText = ''; if (box.clientWidth) scale(box, box.clientWidth); return; }
+  const w = innerWidth, h = innerHeight, turn = h > w, k = Math.min((turn ? h : w) / 640, (turn ? w : h) / 360);
+  box.style.width = 640 * k + 'px'; scale(box, 640 * k);
+  const x = turn ? (w + 360 * k) / 2 : (w - 640 * k) / 2, y = turn ? (h - 640 * k) / 2 : (h - 360 * k) / 2;
+  box.style.left = '0'; box.style.top = '0'; box.style.transform = `translate(${x}px,${y}px)${turn ? ' rotate(90deg)' : ''}`;
+  // 닫기 버튼이 게임 화면의 버튼을 가리지 않게 화면 구석에 둔다
+  Object.assign($('#exit').style, turn ? { left: '6px', top: '6px', right: 'auto' } : { left: 'auto', top: '6px', right: '6px' });
+}
+function big(on) { bigOn = on; $('#full').hidden = !on; $('#wrap').hidden = on; (on ? $('#full') : $('#slot')).append(box); if (on) $('#full').append($('#exit')); show(); }
+function tab(k) {
+  document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === k));
+  ['play', 'all', 'info'].forEach((x) => { $('#' + x).hidden = x !== k; });
+  clearTimeout(timer); if (k === 'play') show(); if (k === 'all') sizeAll();
+}
+const sizeAll = () => document.querySelectorAll('#all .box').forEach((b) => scale(b, b.clientWidth));
+
+const groups = [...new Set(S.map((s) => s[1]))];
+$('#sel').innerHTML = groups.map((g) => `<optgroup label="${g}">${S.filter((s) => s[1] === g).map((s) => `<option value="${s[0]}">${num(s)}. ${s[2]}</option>`).join('')}</optgroup>`).join('');
+// 목록의 작은 화면은 그림이다. 안의 버튼이 키보드로 잡히지 않게 inert를 붙인다.
+$('#all').innerHTML = groups.map((g) => `<section><h2>${g}</h2><div class="grid">${S.filter((s) => s[1] === g).map((s) => `<div class="cardlink" role="button" tabindex="0" data-open="${s[0]}" style="cursor:pointer"><div class="box" inert>${(ti = 0, draw(s[0]))}</div><span>${num(s)}. ${s[2]}${s[6] ? '<span class="new">새로 제안</span>' : ''}</span></div>`).join('')}</div></section>`).join('');
+ti = 0;
+const rows = (list, last) => `<div class="tw"><table><tr><th>정보</th><th>화면</th><th>${last}</th></tr>${list.map((f) => `<tr><td>${f.name}</td><td>${f.where}</td><td>${(last === '이유' ? f.reason : f.suggest) || '-'}</td></tr>`).join('')}</table></div>`;
+const hid = fields.filter((f) => !f.show), vis = fields.filter((f) => f.show);
+$('#info').innerHTML = `<h2>숨긴 정보 ${hid.length}개</h2><p>원본에는 남아 있고 고객 화면에만 안 보여요.</p>${hid.length ? rows(hid, '이유') : '<p>아직 빼기로 한 정보가 없어요.</p>'}<h2>보이는 정보 ${vis.length}개</h2><p>오른쪽 칸이 적힌 것은 숨기자고 제안하는 정보예요.</p>${rows([...vis].sort((a, b) => !!b.suggest - !!a.suggest), '숨기자는 이유')}`;
+
+document.addEventListener('click', (e) => {
+  const o = e.target.closest('[data-open]'); if (o) { tab('play'); go(o.dataset.open); scrollTo(0, 0); return; }
+  const t = e.target.closest('[data-tab]'); if (t) return tab(t.dataset.tab);
+  const b = e.target.closest('#box [data-go]'); if (b) go(b.dataset.go); else if (cur === 'view' && e.target.closest('#box')) go(home());
+});
+addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && bigOn) big(false);
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset?.open) { e.preventDefault(); e.target.click(); }
+});
+$('#sel').onchange = (e) => go(e.target.value);
+$('#nob').onclick = (e) => { no = !no; e.currentTarget.setAttribute('aria-pressed', no); show(); };
+$('#big').onclick = () => big(true); $('#exit').onclick = () => big(false);
+addEventListener('resize', () => { size(); if (!$('#all').hidden) sizeAll(); });
+const h0 = decodeURIComponent(location.hash.slice(1)), [hs, ha] = h0.split(':');
+tab('play'); go(by[hs] && (!ha || F[ha]) ? h0 : 'tank');
+</script>
+</body>
+</html>
